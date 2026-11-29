@@ -9,3 +9,9 @@ Draft v0.5 — a platform-independent visual language for presentations, web int
 - [AI instructions](AGENTS.md): how to apply the system.
 
 Approved: monochromatic, white-first design; adaptive accents with lime as the default; light mode only. No dark-mode implementation or maintenance is required. Geist / Geist Mono and the Typeset prose scale are the working typography reference. Compact UI and slide typography, spacing and chart accessibility remain open.
+
+## Reusable library
+- [Dashboard 01 — web starter](templates/web/dashboard-01/README.md): full upstream block source and shared primitives adapted to the design system.
+- [Dashboard 01 — platform-neutral layout](layouts/dashboard-01.md)
+- [Dashboard 01 — Notion-native blueprint](templates/notion/dashboard-01.md)
+- [Machine-readable catalogue](library.json)

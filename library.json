@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "id": "dashboard-01",
+      "type": "layout",
+      "status": "selected-working-template",
+      "source": "https://ui.shadcn.com/blocks",
+      "upstreamCommit": "0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4",
+      "web": "templates/web/dashboard-01",
+      "notion": "templates/notion/dashboard-01.md",
+      "spec": "layouts/dashboard-01.md",
+      "theme": "light-only",
+      "accent": "adaptive",
+      "font": "Geist",
+      "components": [
+        "components/dashboard-01/app-sidebar.tsx",
+        "components/dashboard-01/chart-area-interactive.tsx",
+        "components/dashboard-01/section-cards.tsx",
+        "components/dashboard-01/site-header.tsx",
+        "components/dashboard-01/data-table.tsx",
+        "components/dashboard-01/nav-documents.tsx",
+        "components/dashboard-01/nav-main.tsx",
+        "components/dashboard-01/nav-secondary.tsx",
+        "components/dashboard-01/nav-user.tsx"
+      ],
+      "verification": "Source files retrieved and adapted; runtime build not executed"
+    }
+  ]
+}

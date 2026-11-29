@@ -1,0 +1,147 @@
+{
+  "repository": "https://github.com/shadcn-ui/ui",
+  "commit": "0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4",
+  "registry": "apps/v4/registry.json",
+  "item": "dashboard-01",
+  "base": "legacy new-york-v4 / Radix",
+  "license": "MIT",
+  "sourceFiles": [
+    {
+      "upstream": "apps/v4/registry/new-york-v4/blocks/dashboard-01/page.tsx",
+      "target": "app/dashboard/page.tsx"
+    },
+    {
+      "upstream": "apps/v4/registry/new-york-v4/blocks/dashboard-01/data.json",
+      "target": "app/dashboard/data.json"
+    },
+    {
+      "upstream": "apps/v4/registry/new-york-v4/blocks/dashboard-01/components/app-sidebar.tsx",
+      "target": "components/dashboard-01/app-sidebar.tsx"
+    },
+    {
+      "upstream": "apps/v4/registry/new-york-v4/blocks/dashboard-01/components/chart-area-interactive.tsx",
+      "target": "components/dashboard-01/chart-area-interactive.tsx"
+    },
+    {
+      "upstream": "apps/v4/registry/new-york-v4/blocks/dashboard-01/components/section-cards.tsx",
+      "target": "components/dashboard-01/section-cards.tsx"
+    },
+    {
+      "upstream": "apps/v4/registry/new-york-v4/blocks/dashboard-01/components/site-header.tsx",
+      "target": "components/dashboard-01/site-header.tsx"
+    },
+    {
+      "upstream": "apps/v4/registry/new-york-v4/blocks/dashboard-01/components/data-table.tsx",
+      "target": "components/dashboard-01/data-table.tsx"
+    },
+    {
+      "upstream": "apps/v4/registry/new-york-v4/blocks/dashboard-01/components/nav-documents.tsx",
+      "target": "components/dashboard-01/nav-documents.tsx"
+    },
+    {
+      "upstream": "apps/v4/registry/new-york-v4/blocks/dashboard-01/components/nav-main.tsx",
+      "target": "components/dashboard-01/nav-main.tsx"
+    },
+    {
+      "upstream": "apps/v4/registry/new-york-v4/blocks/dashboard-01/components/nav-secondary.tsx",
+      "target": "components/dashboard-01/nav-secondary.tsx"
+    },
+    {
+      "upstream": "apps/v4/registry/new-york-v4/blocks/dashboard-01/components/nav-user.tsx",
+      "target": "components/dashboard-01/nav-user.tsx"
+    },
+    {
+      "upstream": "apps/v4/registry/new-york-v4/ui/sidebar.tsx",
+      "target": "components/ui/sidebar.tsx"
+    },
+    {
+      "upstream": "apps/v4/registry/new-york-v4/ui/button.tsx",
+      "target": "components/ui/button.tsx"
+    },
+    {
+      "upstream": "apps/v4/registry/new-york-v4/ui/separator.tsx",
+      "target": "components/ui/separator.tsx"
+    },
+    {
+      "upstream": "apps/v4/registry/new-york-v4/ui/sheet.tsx",
+      "target": "components/ui/sheet.tsx"
+    },
+    {
+      "upstream": "apps/v4/registry/new-york-v4/ui/tooltip.tsx",
+      "target": "components/ui/tooltip.tsx"
+    },
+    {
+      "upstream": "apps/v4/registry/new-york-v4/ui/input.tsx",
+      "target": "components/ui/input.tsx"
+    },
+    {
+      "upstream": "apps/v4/registry/new-york-v4/ui/skeleton.tsx",
+      "target": "components/ui/skeleton.tsx"
+    },
+    {
+      "upstream": "apps/v4/registry/new-york-v4/ui/breadcrumb.tsx",
+      "target": "components/ui/breadcrumb.tsx"
+    },
+    {
+      "upstream": "apps/v4/registry/new-york-v4/ui/label.tsx",
+      "target": "components/ui/label.tsx"
+    },
+    {
+      "upstream": "apps/v4/registry/new-york-v4/ui/chart.tsx",
+      "target": "components/ui/chart.tsx"
+    },
+    {
+      "upstream": "apps/v4/registry/new-york-v4/ui/card.tsx",
+      "target": "components/ui/card.tsx"
+    },
+    {
+      "upstream": "apps/v4/registry/new-york-v4/ui/select.tsx",
+      "target": "components/ui/select.tsx"
+    },
+    {
+      "upstream": "apps/v4/registry/new-york-v4/ui/tabs.tsx",
+      "target": "components/ui/tabs.tsx"
+    },
+    {
+      "upstream": "apps/v4/registry/new-york-v4/ui/table.tsx",
+      "target": "components/ui/table.tsx"
+    },
+    {
+      "upstream": "apps/v4/registry/new-york-v4/ui/toggle-group.tsx",
+      "target": "components/ui/toggle-group.tsx"
+    },
+    {
+      "upstream": "apps/v4/registry/new-york-v4/ui/toggle.tsx",
+      "target": "components/ui/toggle.tsx"
+    },
+    {
+      "upstream": "apps/v4/registry/new-york-v4/ui/badge.tsx",
+      "target": "components/ui/badge.tsx"
+    },
+    {
+      "upstream": "apps/v4/registry/new-york-v4/ui/checkbox.tsx",
+      "target": "components/ui/checkbox.tsx"
+    },
+    {
+      "upstream": "apps/v4/registry/new-york-v4/ui/dropdown-menu.tsx",
+      "target": "components/ui/dropdown-menu.tsx"
+    },
+    {
+      "upstream": "apps/v4/registry/new-york-v4/ui/drawer.tsx",
+      "target": "components/ui/drawer.tsx"
+    },
+    {
+      "upstream": "apps/v4/registry/new-york-v4/ui/avatar.tsx",
+      "target": "components/ui/avatar.tsx"
+    },
+    {
+      "upstream": "apps/v4/registry/new-york-v4/ui/sonner.tsx",
+      "target": "components/ui/sonner.tsx"
+    },
+    {
+      "upstream": "apps/v4/registry/new-york-v4/hooks/use-mobile.ts",
+      "target": "hooks/use-mobile.ts"
+    }
+  ],
+  "note": "Local adaptations: import paths, palette, font mapping, flat cards, grayscale series, no dark mode, light-only toaster, workspace labels. Sample data is not production data."
+}
