@@ -1,4 +1,4 @@
-# Design handbook — v0.4 draft
+# Design handbook — v0.5 draft
 
 ## Approved direction
 - Combine white-first Swiss-style clarity with Graphite-style soft rounding.
@@ -14,7 +14,17 @@ The exact source theme is archived in references/shadcn-bbYRY1I.css. Active ligh
 - Lime is the default primary action color; the CSS accent role is neutral, not lime. When adapting the primary, update its foreground and relevant sidebar/interaction roles coherently.
 - Base radius 0.45rem (7.2px at a 16px root).
 - Five grayscale chart colors. Test contrast against white backgrounds and do not rely on color alone to distinguish series.
-- Typeface, spacing scale, iconography, shadow rules and detailed semantic status palette remain open.
+- Layout spacing scale, compact UI and slide typography, iconography, shadow rules and detailed semantic status palette remain open.
+
+## Typography (working reference)
+Source: user-provided shadcn/typeset CSS in typeset.css and screenshot showing Geist and Geist Mono. The stylesheet inherits its body font and refers to heading/mono variables; map these to Geist / Geist Mono in the implementing app. Do not assume the CSS itself installs fonts.
+- Body and headings: Geist; code: Geist Mono. Use a suitable system fallback where font installation is unavailable (platform fallback selection pending).
+- Long-form prose: 1em base, 1.125x below 48rem; 1x at 48rem and above or print; line height 1.75 and block rhythm 1.25em.
+- H1/H2/H3/H4 ratios: 1.75/1.25/1.125/1; weight 600; respective line heights 1.3/1.4/1.45/1.5.
+- H5/H6: 0.875/0.8125, weight 500, muted color, line height 1.5; H6 uppercase with 0.08em tracking.
+- Strong weight 600; links weight 500 and underlined; tables tabular numbers with 1.5 line height and thin row rules; captions 0.875em in muted color; code uses mono.
+- Use this relative hierarchy for documents and content, not as fixed pixel/point sizes for presentations or dense dashboards. The mobile multiplier is a web prose rule, not a universal requirement. Compact UI, slide scales and general layout spacing remain pending.
+- Preserve the original stylesheet, including its semantic mark highlight; adapt the visual implementation only when necessary.
 
 ## Platform adaptations (proposed)
 Web: apply the light CSS tokens, with justified accent overrides.
@@ -24,4 +34,6 @@ Notion: use native neutral styling and consistent page hierarchy; exact colors a
 
 ## Decision history
 2026-11-29: Approved Swiss/Graphite direction; imported candidate theme bbYRY1I with exact source CSS.
-2026-11-29: Approved adaptive accent strategy (B), with lime as default; removed dark mode from scope to reduce maintenance. Original source retained unchanged. Typography and additional specifications pending.
+2026-11-29: Approved adaptive accent strategy (B), with lime as default; removed dark mode from scope to reduce maintenance. Original source retained unchanged. Typography and additional specifications were pending.
+
+2026-11-29: Imported user-supplied Typeset stylesheet and captured Geist / Geist Mono as working typography choice. Prose hierarchy extracted; compact UI/slide sizing remains open.
