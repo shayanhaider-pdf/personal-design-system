@@ -1,10 +1,10 @@
 # Personal Design System
 
-Draft v0.3 — a platform-independent visual language for presentations, web interfaces, analytics, Notion and documents.
+Draft v0.4 — a platform-independent visual language for presentations, web interfaces, analytics, Notion and documents.
 
 - [Design handbook](DESIGN.md): approved principles and candidate specifications.
-- [Design tokens](tokens.json): exact light/dark reference values.
-- [Original CSS](references/shadcn-bbYRY1I.css): unmodified theme export.
+- [Design tokens](tokens.json): light-mode reference values and approved theme/accent policies.
+- [Original CSS](references/shadcn-bbYRY1I.css): unmodified historical theme export, including inactive dark mode.
 - [AI instructions](AGENTS.md): how to apply the system.
 
-The overall monochromatic direction is approved. The lime theme is a candidate reference; typography, spacing and chart accessibility still need review.
+Approved: monochromatic, white-first design; adaptive accents with lime as the default; light mode only. No dark-mode implementation or maintenance is required. Typography, spacing and chart accessibility remain open.
