@@ -15,3 +15,5 @@ Approved: monochromatic, white-first design; adaptive accents with lime as the d
 - [Dashboard 01 — platform-neutral layout](layouts/dashboard-01.md)
 - [Dashboard 01 — Notion-native blueprint](templates/notion/dashboard-01.md)
 - [Machine-readable catalogue](library.json)
+
+- [Beautiful HTML Templates](templates/presentations/README.md): 34 upstream presentation templates with HTML, design instructions and screenshots for slides or interactive web segments.

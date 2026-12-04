@@ -25,6 +25,26 @@
         "components/dashboard-01/nav-user.tsx"
       ],
       "verification": "Source files retrieved and adapted; runtime build not executed"
+    },
+    {
+      "id": "beautiful-html-templates",
+      "type": "external-template-library",
+      "status": "reference-library",
+      "source": "https://github.com/zarazhangrui/beautiful-html-templates",
+      "upstreamCommit": "e5e204fb1f3b06290846e7dcd7aceddabeceec8c",
+      "license": "MIT",
+      "path": "templates/presentations/beautiful-html-templates",
+      "templateCount": 34,
+      "screenshotCount": 102,
+      "catalogue": "templates/presentations/beautiful-html-templates/index.json",
+      "gallery": "templates/presentations/beautiful-html-templates/README.md",
+      "instructions": "templates/presentations/beautiful-html-templates/AGENTS.md",
+      "useCases": [
+        "HTML presentations",
+        "PowerPoint composition references",
+        "Interactive HTML segments"
+      ],
+      "notes": "Upstream library pinned as a Git submodule. Use as a reference, not blanket approval of its palettes or fonts."
     }
   ]
 }

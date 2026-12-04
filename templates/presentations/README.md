@@ -1,0 +1,18 @@
+# Presentation & interactive HTML template library
+
+[Beautiful HTML Templates](https://github.com/zarazhangrui/beautiful-html-templates/tree/e5e204fb1f3b06290846e7dcd7aceddabeceec8c) by Zara Zhang (MIT) is included as a pinned Git submodule at [beautiful-html-templates](./beautiful-html-templates). The pin comes from the supplied ZIP archive; its index.json matches the upstream commit. It contains all 34 HTML templates, 102 screenshots, design specifications, metadata, runtime and scripts.
+
+## Browse or use
+
+```bash
+git submodule update --init --recursive
+````
+
+- [Visual gallery](https://github.com/zarazhangrui/beautiful-html-templates/blob/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/README.md)
+- [Template index](https://github.com/zarazhangrui/beautiful-html-templates/blob/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/index.json)
+- [Agent instructions](https://github.com/zarazhangrui/beautiful-html-templates/blob/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/AGENTS.md)
+- [License](https://github.com/zarazhangrui/beautiful-html-templates/blob/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/LICENSE)
+
+For slides and HTML decks, choose a template using the index, inspect screenshots, read the selected design instructions and adapt the original HTML. For native PowerPoint, use the visual layout as a reference and recreate it with editable PowerPoint elements. For interactive web segments, borrow the relevant layout and interactions, adapting them to the host page. Do not apply a fixed 16:9 canvas to normal responsive web sections unless requested.
+
+These are external reference designs, not new approved personal design tokens. Preserve source attribution and the MIT license. Keep upstream source unchanged and put adaptations outside the submodule. Apply the personal design system where requested; use the upstream style directly when the user requests it.
