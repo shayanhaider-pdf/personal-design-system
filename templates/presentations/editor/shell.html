@@ -472,6 +472,7 @@ body { margin: 0; font-family: var(--font-body); background: var(--slide-bg-deep
       border: 1px dashed color-mix(in srgb, var(--deck-chrome-muted) 55%, transparent);
       background: linear-gradient(135deg, rgba(100, 116, 139, 0.2), rgba(148, 163, 184, 0.12));
     }
+    body:not(.deck-edit-mode) .slide-object-media-pick { display: none; }
     .slide-object-media-pick {
       font-size: 12px;
       padding: 8px 14px;
@@ -1023,6 +1024,25 @@ body { margin: 0; font-family: var(--font-body); background: var(--slide-bg-deep
     const el = root || document;
     el.querySelectorAll('[data-slide-object]').forEach((obj) => {
       ensureResizeHandles(obj);
+      const kind = obj.dataset.objectType;
+      const graphic = obj.querySelector('.slide-object-graphic');
+      if ((kind === 'image' || kind === 'video') && graphic && !graphic.querySelector('img, video')) {
+        graphic.classList.add('slide-object-graphic--empty');
+        if (!graphic.querySelector('.slide-object-media-pick')) {
+          const pick = document.createElement('button');
+          pick.type = 'button';
+          pick.className = 'slide-object-media-pick';
+          pick.textContent = kind === 'image' ? 'Choose or paste image…' : 'Choose local video…';
+          graphic.appendChild(pick);
+        }
+        if (!graphic.querySelector('input.slide-object-media-file')) {
+          const input = document.createElement('input');
+          input.type = 'file';
+          input.accept = kind + '/*';
+          input.className = 'slide-object-media-file';
+          graphic.appendChild(input);
+        }
+      }
       if (!obj.querySelector('.slide-object-delete')) {
         const del = document.createElement('button');
         del.type = 'button';
@@ -2091,7 +2111,12 @@ body { margin: 0; font-family: var(--font-body); background: var(--slide-bg-deep
       sc.style.cssText = 'position:absolute;left:0;top:0;transform-origin:0 0;';
       const cl = slideEl.cloneNode(true);
       cl.querySelectorAll('[id]').forEach((n) => n.removeAttribute('id'));
-      cl.querySelectorAll('script').forEach((n) => n.remove());
+      cl.removeAttribute('id');
+      cl.querySelectorAll('script, .slide-object-media-pick, input.slide-object-media-file').forEach((n) => n.remove());
+      cl.querySelectorAll('[data-edit-slot]').forEach((n) => {
+        n.removeAttribute('data-edit-slot');
+        n.removeAttribute('data-slot-type');
+      });
       cl.querySelectorAll('[data-slide-object]').forEach((n) => {
         n.removeAttribute('data-slide-object');
         n.removeAttribute('data-oid');
@@ -2975,7 +3000,7 @@ body { margin: 0; font-family: var(--font-body); background: var(--slide-bg-deep
           g.replaceChildren();
           vid = document.createElement('video');
           vid.setAttribute('controls', '');
-          vid.style.background = '#0f172a';
+          vid.style.background = 'var(--slide-bg-deep)';
           g.appendChild(vid);
         }
         vid.src = dataUrl;
@@ -3103,37 +3128,11 @@ body { margin: 0; font-family: var(--font-body); background: var(--slide-bg-deep
       te.style.fontSize = 'var(--body-size)';
       te.textContent = 'New text';
       wrap.appendChild(te);
-    } else if (kind === 'image') {
-      wrap.setAttribute('data-object-type', 'image');
-      wrap.style.height = '28%';
+    } else if (kind === 'image' || kind === 'video') {
+      wrap.setAttribute('data-object-type', kind);
+      wrap.style.height = kind === 'image' ? '28%' : '32%';
       const g = document.createElement('div');
       g.className = 'slide-object-graphic slide-object-graphic--empty';
-      const pick = document.createElement('button');
-      pick.type = 'button';
-      pick.className = 'slide-object-media-pick';
-      pick.textContent = '选择或粘贴图片…';
-      const finp = document.createElement('input');
-      finp.type = 'file';
-      finp.accept = 'image/*';
-      finp.className = 'slide-object-media-file';
-      g.appendChild(pick);
-      g.appendChild(finp);
-      wrap.appendChild(g);
-    } else if (kind === 'video') {
-      wrap.setAttribute('data-object-type', 'video');
-      wrap.style.height = '32%';
-      const g = document.createElement('div');
-      g.className = 'slide-object-graphic slide-object-graphic--empty';
-      const pick = document.createElement('button');
-      pick.type = 'button';
-      pick.className = 'slide-object-media-pick';
-      pick.textContent = '选择本地视频…';
-      const finp = document.createElement('input');
-      finp.type = 'file';
-      finp.accept = 'video/*';
-      finp.className = 'slide-object-media-file';
-      g.appendChild(pick);
-      g.appendChild(finp);
       wrap.appendChild(g);
     }
 

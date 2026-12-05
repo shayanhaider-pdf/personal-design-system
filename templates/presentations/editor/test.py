@@ -39,7 +39,6 @@ def static_check(source, directory):
 
 def browser_check(path, directory):
     from playwright.sync_api import sync_playwright
-    import base64
 
     with sync_playwright() as pw:
         browser = pw.chromium.launch(executable_path=os.environ.get("CHROME_PATH") or shutil.which("google-chrome") or shutil.which("chromium"))
@@ -91,6 +90,51 @@ def browser_check(path, directory):
         assert root.locator("[data-slide-object]").count() >= 2
         page.locator("#btnUndo").evaluate("el => el.click()")
         assert root.locator("[data-slide-object]").count() == 1
+        # Real pointer drag and width resize, with undo for both.
+        page.evaluate("window.scrollTo(0, 0)")
+        page.wait_for_timeout(350)
+        obj = root.locator('[data-oid="object-0"]')
+        def drag(handle, dx, dy):
+            box = handle.bounding_box()
+            assert box is not None, "Missing visible handle"
+            x, y = box["x"] + box["width"] / 2, box["y"] + box["height"] / 2
+            page.mouse.move(x, y)
+            page.mouse.down()
+            page.mouse.move(x + dx, y + dy, steps=8)
+            page.mouse.up()
+            page.wait_for_timeout(100)
+        before_left = obj.evaluate("el => el.style.left")
+        drag(obj.locator(".slide-object-move"), 100, 25)
+        assert obj.evaluate("el => el.style.left") != before_left
+        page.locator("#btnUndo").evaluate("el => el.click()")
+        assert obj.evaluate("el => el.style.left") == before_left
+        before_width = obj.evaluate("el => el.style.width")
+        drag(obj.locator('[data-resize-handle="e"]'), 80, 0)
+        assert obj.evaluate("el => el.style.width") != before_width
+        page.locator("#btnUndo").evaluate("el => el.click()")
+        assert obj.evaluate("el => el.style.width") == before_width
+        # Page deletion is reversible; thumbnails never participate in slot identity.
+        assert page.locator("#filmstripList [data-edit-slot]").count() == 0
+        page.get_by_role("button", name="Delete slide").last.evaluate("el => el.click()")
+        assert slides.count() == 1
+        page.locator("#btnUndo").evaluate("el => el.click()")
+        assert slides.count() == 2
+        # Add an image placeholder and replace it with a real uploaded SVG.
+        def add(kind):
+            page.locator("#btnAddElement").evaluate("el => el.click()")
+            page.locator(f'[data-add-kind="{kind}"]').evaluate("el => el.click()")
+        svg = b'<svg xmlns="http://www.w3.org/2000/svg" width="12" height="12"><rect width="12" height="12" fill="red"/></svg>'
+        media = {"name": "sample.svg", "mimeType": "image/svg+xml", "buffer": svg}
+        add("image")
+        image_obj = root.locator('[data-object-type="image"]').last
+        image_obj.locator('input[type="file"]').set_input_files(media)
+        image_obj.locator("img").wait_for()
+        assert image_obj.locator("img").get_attribute("src").startswith("data:image/svg+xml;base64,")
+        # A separate empty placeholder must remain usable after export and reopen.
+        add("image")
+        empty_obj = root.locator('[data-object-type="image"]').last
+        empty_oid = empty_obj.get_attribute("data-oid")
+        assert empty_obj.locator(".slide-object-media-pick").count() == 1
         # Test Save's browser draft without launching an OS picker.
         page.evaluate("window.showSaveFilePicker = async () => ({createWritable: async () => ({write:async()=>{},close:async()=>{}})})")
         page.locator("#btnSave").evaluate("el => el.click()")
@@ -108,9 +152,14 @@ def browser_check(path, directory):
         reopened.keyboard.press("e")
         with reopened.expect_file_chooser() as picker:
             reopened.locator('#deck [data-edit-slot="image-0"]').click()
-        picker.value.set_files({"name":"pixel.png","mimeType":"image/png","buffer":base64.b64decode(PIXEL)})
+        picker.value.set_files(media)
         reopened.wait_for_timeout(150)
-        assert reopened.locator('#deck [data-edit-slot="image-0"]').get_attribute("src").startswith("data:image/png;base64,")
+        assert reopened.locator('#deck [data-edit-slot="image-0"]').get_attribute("src").startswith("data:image/svg+xml;base64,")
+        restored_placeholder = reopened.locator(f'#deck [data-oid="{empty_oid}"]')
+        assert restored_placeholder.locator(".slide-object-media-pick").count() == 1
+        restored_placeholder.locator('input[type="file"]').set_input_files(media)
+        restored_placeholder.locator("img").wait_for()
+        assert restored_placeholder.locator("img").get_attribute("src").startswith("data:image/svg+xml;base64,")
         assert not errors, errors
         browser.close()
 
@@ -124,7 +173,7 @@ def main():
         path.write_text(source)
         print("Static contract and JavaScript syntax passed", flush=True)
         browser_check(path, directory)
-        print("Chromium editing, history, page operations, save, export and reopen passed")
+        print("Chromium editing, pointer drag/resize, media, history, page operations, save, export and reopen passed")
 
 
 if __name__ == "__main__":
