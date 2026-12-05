@@ -1,0 +1,3 @@
+# Curated slide reuse
+
+Read ../../../AGENTS.md, ../../../DESIGN.md and ../../../tokens.json first. Consult index.json, inspect the chosen original slide HTML and render it before adapting. Choose layouts by communication purpose, not by decorative variety. Use native editable PowerPoint elements for PPTX; use HTML for browser presentations. Apply the system's approved white-first, light-only, monochrome/adaptive accent and Geist principles by default. Keep upstream source styling as a preview reference only. Do not reintroduce deleted slides, full decks or the full upstream theme collection. Render and inspect the resulting presentation.

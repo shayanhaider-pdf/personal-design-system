@@ -17,3 +17,5 @@ Approved: monochromatic, white-first design; adaptive accents with lime as the d
 - [Machine-readable catalogue](library.json)
 
 - [Beautiful HTML Templates](templates/presentations/README.md): 34 upstream presentation templates with HTML, design instructions and screenshots for slides or interactive web segments.
+
+- [Curated individual slide layouts](templates/presentations/html-ppt-curated/README.md): 30 user-selected HTML slide references for editable PowerPoint and HTML.

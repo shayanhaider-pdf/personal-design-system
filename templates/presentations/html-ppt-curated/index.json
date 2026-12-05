@@ -1,0 +1,280 @@
+{
+  "schemaVersion": 1,
+  "source": "https://github.com/lewislulu/html-ppt-skill",
+  "upstreamCommit": "fd1629067909ff55b36b905476de4e5f26062a1f",
+  "license": "MIT",
+  "selection": "User-curated ZIP, 2026-12-05",
+  "slideCount": 30,
+  "slides": [
+    {
+      "id": "cover",
+      "category": "Opening",
+      "path": "templates/single-page/cover.html",
+      "formats": [
+        "HTML",
+        "PowerPoint composition reference"
+      ]
+    },
+    {
+      "id": "toc",
+      "category": "Opening",
+      "path": "templates/single-page/toc.html",
+      "formats": [
+        "HTML",
+        "PowerPoint composition reference"
+      ]
+    },
+    {
+      "id": "section-divider",
+      "category": "Opening",
+      "path": "templates/single-page/section-divider.html",
+      "formats": [
+        "HTML",
+        "PowerPoint composition reference"
+      ]
+    },
+    {
+      "id": "big-quote",
+      "category": "Text",
+      "path": "templates/single-page/big-quote.html",
+      "formats": [
+        "HTML",
+        "PowerPoint composition reference"
+      ]
+    },
+    {
+      "id": "bullets",
+      "category": "Text",
+      "path": "templates/single-page/bullets.html",
+      "formats": [
+        "HTML",
+        "PowerPoint composition reference"
+      ]
+    },
+    {
+      "id": "two-column",
+      "category": "Text",
+      "path": "templates/single-page/two-column.html",
+      "formats": [
+        "HTML",
+        "PowerPoint composition reference"
+      ]
+    },
+    {
+      "id": "three-column",
+      "category": "Text",
+      "path": "templates/single-page/three-column.html",
+      "formats": [
+        "HTML",
+        "PowerPoint composition reference"
+      ]
+    },
+    {
+      "id": "stat-highlight",
+      "category": "Data",
+      "path": "templates/single-page/stat-highlight.html",
+      "formats": [
+        "HTML",
+        "PowerPoint composition reference"
+      ]
+    },
+    {
+      "id": "kpi-grid",
+      "category": "Data",
+      "path": "templates/single-page/kpi-grid.html",
+      "formats": [
+        "HTML",
+        "PowerPoint composition reference"
+      ]
+    },
+    {
+      "id": "table",
+      "category": "Data",
+      "path": "templates/single-page/table.html",
+      "formats": [
+        "HTML",
+        "PowerPoint composition reference"
+      ]
+    },
+    {
+      "id": "chart-line",
+      "category": "Data",
+      "path": "templates/single-page/chart-line.html",
+      "formats": [
+        "HTML",
+        "PowerPoint composition reference"
+      ]
+    },
+    {
+      "id": "chart-pie",
+      "category": "Data",
+      "path": "templates/single-page/chart-pie.html",
+      "formats": [
+        "HTML",
+        "PowerPoint composition reference"
+      ]
+    },
+    {
+      "id": "chart-radar",
+      "category": "Data",
+      "path": "templates/single-page/chart-radar.html",
+      "formats": [
+        "HTML",
+        "PowerPoint composition reference"
+      ]
+    },
+    {
+      "id": "flow-diagram",
+      "category": "Process & planning",
+      "path": "templates/single-page/flow-diagram.html",
+      "formats": [
+        "HTML",
+        "PowerPoint composition reference"
+      ]
+    },
+    {
+      "id": "process-steps",
+      "category": "Process & planning",
+      "path": "templates/single-page/process-steps.html",
+      "formats": [
+        "HTML",
+        "PowerPoint composition reference"
+      ]
+    },
+    {
+      "id": "mindmap",
+      "category": "Process & planning",
+      "path": "templates/single-page/mindmap.html",
+      "formats": [
+        "HTML",
+        "PowerPoint composition reference"
+      ]
+    },
+    {
+      "id": "timeline",
+      "category": "Process & planning",
+      "path": "templates/single-page/timeline.html",
+      "formats": [
+        "HTML",
+        "PowerPoint composition reference"
+      ]
+    },
+    {
+      "id": "roadmap",
+      "category": "Process & planning",
+      "path": "templates/single-page/roadmap.html",
+      "formats": [
+        "HTML",
+        "PowerPoint composition reference"
+      ]
+    },
+    {
+      "id": "gantt",
+      "category": "Process & planning",
+      "path": "templates/single-page/gantt.html",
+      "formats": [
+        "HTML",
+        "PowerPoint composition reference"
+      ]
+    },
+    {
+      "id": "todo-checklist",
+      "category": "Process & planning",
+      "path": "templates/single-page/todo-checklist.html",
+      "formats": [
+        "HTML",
+        "PowerPoint composition reference"
+      ]
+    },
+    {
+      "id": "pros-cons",
+      "category": "Decisions",
+      "path": "templates/single-page/pros-cons.html",
+      "formats": [
+        "HTML",
+        "PowerPoint composition reference"
+      ]
+    },
+    {
+      "id": "image-single",
+      "category": "Visual",
+      "path": "templates/single-page/image-single.html",
+      "formats": [
+        "HTML",
+        "PowerPoint composition reference"
+      ]
+    },
+    {
+      "id": "image-full-bleed",
+      "category": "Visual",
+      "path": "templates/single-page/image-full-bleed.html",
+      "formats": [
+        "HTML",
+        "PowerPoint composition reference"
+      ]
+    },
+    {
+      "id": "image-text-split",
+      "category": "Visual",
+      "path": "templates/single-page/image-text-split.html",
+      "formats": [
+        "HTML",
+        "PowerPoint composition reference"
+      ]
+    },
+    {
+      "id": "image-gallery",
+      "category": "Visual",
+      "path": "templates/single-page/image-gallery.html",
+      "formats": [
+        "HTML",
+        "PowerPoint composition reference"
+      ]
+    },
+    {
+      "id": "image-compare",
+      "category": "Visual",
+      "path": "templates/single-page/image-compare.html",
+      "formats": [
+        "HTML",
+        "PowerPoint composition reference"
+      ]
+    },
+    {
+      "id": "image-hero",
+      "category": "Visual",
+      "path": "templates/single-page/image-hero.html",
+      "formats": [
+        "HTML",
+        "PowerPoint composition reference"
+      ]
+    },
+    {
+      "id": "image-grid",
+      "category": "Visual",
+      "path": "templates/single-page/image-grid.html",
+      "formats": [
+        "HTML",
+        "PowerPoint composition reference"
+      ]
+    },
+    {
+      "id": "cta",
+      "category": "Closing",
+      "path": "templates/single-page/cta.html",
+      "formats": [
+        "HTML",
+        "PowerPoint composition reference"
+      ]
+    },
+    {
+      "id": "thanks",
+      "category": "Closing",
+      "path": "templates/single-page/thanks.html",
+      "formats": [
+        "HTML",
+        "PowerPoint composition reference"
+      ]
+    }
+  ]
+}

@@ -1,5 +1,9 @@
 # Presentation & interactive HTML template library
 
+## Curated individual slide library
+
+Use [html-ppt-curated](html-ppt-curated/README.md) as the first choice for individual PowerPoint and HTML slide layouts. Contains the 30 user-selected original HTML slides, a visual gallery and a machine-readable index. The broader library below remains an optional reference.
+
 [Beautiful HTML Templates](https://github.com/zarazhangrui/beautiful-html-templates/tree/e5e204fb1f3b06290846e7dcd7aceddabeceec8c) by Zara Zhang (MIT) is included as a pinned Git submodule at [beautiful-html-templates](./beautiful-html-templates). The pin comes from the supplied ZIP archive; its index.json matches the upstream commit. It contains all 34 HTML templates, 102 screenshots, design specifications, metadata, runtime and scripts.
 
 ## Browse or use

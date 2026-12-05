@@ -45,6 +45,24 @@
         "Interactive HTML segments"
       ],
       "notes": "Upstream library pinned as a Git submodule. Use as a reference, not blanket approval of its palettes or fonts."
+    },
+    {
+      "id": "html-ppt-curated",
+      "type": "presentation-slide-library",
+      "status": "selected-working-template",
+      "source": "https://github.com/lewislulu/html-ppt-skill",
+      "upstreamCommit": "fd1629067909ff55b36b905476de4e5f26062a1f",
+      "license": "MIT",
+      "path": "templates/presentations/html-ppt-curated",
+      "slideCount": 30,
+      "catalogue": "templates/presentations/html-ppt-curated/index.json",
+      "gallery": "templates/presentations/html-ppt-curated/gallery.html",
+      "instructions": "templates/presentations/html-ppt-curated/AGENTS.md",
+      "useCases": [
+        "Editable PowerPoint composition references",
+        "HTML individual slides"
+      ],
+      "notes": "User-curated 30 layouts only; original source included. No full decks or full theme collection. Existing design tokens remain authoritative."
     }
   ]
 }
