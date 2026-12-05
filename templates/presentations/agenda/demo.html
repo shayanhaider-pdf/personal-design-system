@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Compact agenda variants</title><link rel="stylesheet" href="agenda.css"><style>
+*{box-sizing:border-box}body{margin:0;background:#fff;color:#171717;font-family:Geist,Arial,sans-serif}.preview{padding:8px clamp(20px,4vw,56px) 36px;border-bottom:1px solid #e5e5e5}.content{margin-top:32px}h1{font-size:clamp(25px,3vw,42px);line-height:1.15;letter-spacing:-.04em;margin:0 0 10px}p{color:#737373;margin:0;line-height:1.5}.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:24px}.card{padding:20px;border:1px solid #e5e5e5;border-radius:8px}.card strong{display:block;margin-bottom:8px}.caption{font-size:12px;color:#737373;margin:12px 0 0}@media(max-width:650px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style></head><body>
+<div class="preview"><nav class="deck-agenda" data-variant="dividers" aria-label="Presentation sections"><button>Role overview</button><button aria-current="page">Delivery approach</button><button>Project samples</button></nav><div class="content"></div><p class="caption">Minimal dividers · component preview</p></div>
+<div class="preview"><nav class="deck-agenda" data-variant="soft" aria-label="Presentation sections"><button>Role overview</button><button aria-current="page">Delivery approach</button><button>Project samples</button></nav><div class="content"></div><p class="caption">Subtle active background · component preview</p></div>
+<script>
+const content=[
+['Digital solutions for manufacturing','Turning shop-floor processes into traceable digital applications.','Discover','Design','Build','Validate'],
+['From process to production-ready app','Four steps connect customer requirements with the shop floor.','Discover','Design','Build','Validate'],
+['Where the work happens','Examples across regulated manufacturing environments.','Cleaning operations','Electronic batch records','Device history records']
+];
+for(const preview of document.querySelectorAll('.preview')){
+const buttons=[...preview.querySelectorAll('button')],target=preview.querySelector('.content');
+function select(index){
+buttons.forEach((b,i)=>{if(i===index)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});
+const [title,subtitle,...labels]=content[index];
+const h=document.createElement('h1');h.textContent=title;
+const p=document.createElement('p');p.textContent=subtitle;
+const cards=document.createElement('div');cards.className='cards';
+for(const label of labels){const card=document.createElement('div');card.className='card';card.textContent=label;cards.append(card);}
+target.replaceChildren(h,p,cards);
+}
+buttons.forEach((b,i)=>b.addEventListener('click',()=>select(i)));select(1);
+}
+</script></body></html>

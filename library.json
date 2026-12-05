@@ -95,6 +95,27 @@
       "tests": "templates/presentations/editor/test.py",
       "templateCount": 0,
       "notes": "One runtime shared by editable HTML presentations; user-approved deck classification and context-agnostic individual slide selection remain authoritative. No native PPTX generation."
+    },
+    {
+      "id": "compact-agenda",
+      "type": "reusable-element",
+      "status": "user-approved",
+      "path": "templates/presentations/agenda",
+      "variants": [
+        "dividers",
+        "soft"
+      ],
+      "implementation": "templates/presentations/agenda/agenda.css",
+      "demo": "templates/presentations/agenda/demo.html",
+      "instructions": "templates/presentations/agenda/README.md",
+      "formality": "agnostic",
+      "businessEligible": true,
+      "useCases": [
+        "PowerPoint",
+        "HTML presentations",
+        "section navigation when useful"
+      ],
+      "notes": "Choose based on visual density and accent, not formality. Compact top-left, content-width; omit on title slides. No full-deck template added."
     }
   ],
   "presentationSelection": {

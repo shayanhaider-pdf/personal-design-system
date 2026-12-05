@@ -2,6 +2,10 @@
 
 **Required selection:** [User-approved deck classification guide](DECK-SELECTION.md) and [deck catalogue](deck-catalogue.json). For business or unspecified contexts use formal or both full decks; informal contexts use informal or both. The user's visual review is authoritative. [User-selected frontend-slides-editable](frontend-slides-editable/README.md) versions take precedence over duplicate names. Individual slide layouts are style-agnostic.
 
+## Reusable elements
+
+[Compact agenda](agenda/README.md): two approved, interchangeable context-agnostic variants (minimal dividers and subtle active background).
+
 ## Shared HTML editor
 
 For editable browser presentations, use [the shared editor](editor/README.md) with the selected layouts below. It provides edit mode, media, page management, history and standalone export without changing template selection or design rules. Native PowerPoint remains a separate workflow.
