@@ -2,6 +2,10 @@
 
 **Required selection:** [Formal/informal deck guide](DECK-SELECTION.md) and [deck catalogue](deck-catalogue.json). For business use only formal full decks. [User-selected frontend-slides-editable](frontend-slides-editable/README.md) versions take precedence over duplicate names. Individual slide layouts are style-agnostic.
 
+## Shared HTML editor
+
+For editable browser presentations, use [the shared editor](editor/README.md) with the selected layouts below. It provides edit mode, media, page management, history and standalone export without changing template selection or design rules. Native PowerPoint remains a separate workflow.
+
 ## Curated individual slide library
 
 Use [html-ppt-curated](html-ppt-curated/README.md) as the first choice for individual PowerPoint and HTML slide layouts. Contains the 30 user-selected original HTML slides, a visual gallery and a machine-readable index. The broader library below remains an optional reference.
@@ -12,7 +16,7 @@ Use [html-ppt-curated](html-ppt-curated/README.md) as the first choice for indiv
 
 ```bash
 git submodule update --init --recursive
-````
+```
 
 - [Visual gallery](https://github.com/zarazhangrui/beautiful-html-templates/blob/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/README.md)
 - [Template index](https://github.com/zarazhangrui/beautiful-html-templates/blob/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/index.json)

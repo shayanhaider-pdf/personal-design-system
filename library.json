@@ -80,6 +80,21 @@
       "deckCatalogue": "templates/presentations/deck-catalogue.json",
       "selectionGuide": "templates/presentations/DECK-SELECTION.md",
       "notes": "15 selected versions take precedence over matching older templates; formal filter applies to complete decks only."
+    },
+    {
+      "id": "presentation-editor",
+      "type": "presentation-editor-runtime",
+      "status": "selected-working-capability",
+      "source": "https://github.com/archlizheng/frontend-slides-editable",
+      "upstreamCommit": "e5663e6a0bdc2c2a673198bab3fb61036a7f20ee",
+      "license": "MIT",
+      "path": "templates/presentations/editor",
+      "instructions": "templates/presentations/editor/README.md",
+      "runtime": "templates/presentations/editor/shell.html",
+      "builder": "templates/presentations/editor/build.py",
+      "tests": "templates/presentations/editor/test.py",
+      "templateCount": 0,
+      "notes": "One runtime shared by editable HTML presentations; existing formal/informal and individual slide selection unchanged. No native PPTX generation."
     }
   ],
   "presentationSelection": {
