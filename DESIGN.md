@@ -40,3 +40,11 @@ Notion: use native neutral styling and consistent page hierarchy; exact colors a
 
 ## Presentation reference selection (approved direction, 2026-12-05)
 Complete deck references are classified formal, informal or both according to the user's visual review on 2026-12-05. Business and unknown contexts use formal or both; informal contexts use informal or both. The user's classifications supersede earlier AI assessments. Individual slide compositions and reusable HTML elements are style-agnostic. See [selection guide](templates/presentations/DECK-SELECTION.md). Source style remains a reference, not a change to approved tokens.
+
+## Presentation and HTML information economy (approved 2026-12-05)
+
+- No standalone eyebrow/kicker, section tag, decorative top-right badge or redundant micro-label. No alternate/monospace font for decorative labels. Apply to both formal and informal decks and analogous HTML sections; strip these from imported templates.
+- Slide header: either omit it entirely or use one compact horizontal agenda containing ALL actual deck sections in order, separated by subtle dividers, with the current section bold or in an accessible accent color; keep other sections muted. Cover/title slide has no agenda or header. Example: Role overview | Delivery approach | Project examples (bold Delivery approach on the delivery slide). In HTML, use an equivalent section navigator only when it aids orientation; no invented navigation for standalone components.
+- No decorative numbering, zero-padded numbers (01, /01, 01/03), or project/card enumeration. Use plain 1, 2, 3 only when sequence conveys meaning (e.g. process steps). No default slide counters or redundant counts.
+- No repetitive footers, company/role/section labels or decorative footer rules. Retain only required attribution, legal information or explicitly requested navigation; actual interactive editor controls are separate from slide content.
+- Reclaim the freed space for content and useful whitespace, not new ornaments. Before delivery visually check every slide for these violations. These rules override all source-template styling; required content, titles, data labels and meaningful diagrams remain intact.
