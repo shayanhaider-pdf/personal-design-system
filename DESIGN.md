@@ -37,3 +37,6 @@ Notion: use native neutral styling and consistent page hierarchy; exact colors a
 2026-11-29: Approved adaptive accent strategy (B), with lime as default; removed dark mode from scope to reduce maintenance. Original source retained unchanged. Typography and additional specifications were pending.
 
 2026-11-29: Imported user-supplied Typeset stylesheet and captured Geist / Geist Mono as working typography choice. Prose hierarchy extracted; compact UI/slide sizing remains open.
+
+## Presentation reference selection (approved direction, 2026-12-05)
+Complete deck references must be classified formal or informal by the actual combined palette, typography, visual weight, ornament and institutional suitability. In business contexts select only formal deck references; for unknown context default to formal. Individual slide compositions and reusable HTML elements are style-agnostic. See [selection guide](templates/presentations/DECK-SELECTION.md). Source style remains a reference, not a change to approved tokens.

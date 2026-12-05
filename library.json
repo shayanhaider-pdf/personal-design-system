@@ -44,7 +44,9 @@
         "PowerPoint composition references",
         "Interactive HTML segments"
       ],
-      "notes": "Upstream library pinned as a Git submodule. Use as a reference, not blanket approval of its palettes or fonts."
+      "notes": "Upstream library pinned as a Git submodule. Use as a reference, not blanket approval of its palettes or fonts.",
+      "deckCatalogue": "templates/presentations/deck-catalogue.json",
+      "selectionPolicy": "Optional broader source; user-selected same-slug version takes precedence. Filter full decks by formal/informal catalogue."
     },
     {
       "id": "html-ppt-curated",
@@ -62,7 +64,29 @@
         "Editable PowerPoint composition references",
         "HTML individual slides"
       ],
-      "notes": "User-curated 30 layouts only; original source included. No full decks or full theme collection. Existing design tokens remain authoritative."
+      "notes": "User-curated 30 layouts only; original source included. No full decks or full theme collection. Existing design tokens remain authoritative.",
+      "formality": "agnostic",
+      "businessEligible": true
+    },
+    {
+      "id": "frontend-slides-editable",
+      "type": "full-deck-reference-library",
+      "status": "user-selected-reference-library",
+      "source": "https://github.com/archlizheng/frontend-slides-editable",
+      "upstreamCommit": "e5663e6a0bdc2c2a673198bab3fb61036a7f20ee",
+      "license": "MIT",
+      "path": "templates/presentations/frontend-slides-editable",
+      "templateCount": 15,
+      "deckCatalogue": "templates/presentations/deck-catalogue.json",
+      "selectionGuide": "templates/presentations/DECK-SELECTION.md",
+      "notes": "15 selected versions take precedence over matching older templates; formal filter applies to complete decks only."
     }
-  ]
+  ],
+  "presentationSelection": {
+    "catalogue": "templates/presentations/deck-catalogue.json",
+    "guide": "templates/presentations/DECK-SELECTION.md",
+    "businessDefault": "formal-only",
+    "individualLayouts": "agnostic",
+    "uniqueDeckCount": 34
+  }
 }

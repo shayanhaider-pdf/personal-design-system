@@ -1,5 +1,7 @@
 # Presentation & interactive HTML template library
 
+**Required selection:** [Formal/informal deck guide](DECK-SELECTION.md) and [deck catalogue](deck-catalogue.json). For business use only formal full decks. [User-selected frontend-slides-editable](frontend-slides-editable/README.md) versions take precedence over duplicate names. Individual slide layouts are style-agnostic.
+
 ## Curated individual slide library
 
 Use [html-ppt-curated](html-ppt-curated/README.md) as the first choice for individual PowerPoint and HTML slide layouts. Contains the 30 user-selected original HTML slides, a visual gallery and a machine-readable index. The broader library below remains an optional reference.

@@ -13,7 +13,10 @@
       "formats": [
         "HTML",
         "PowerPoint composition reference"
-      ]
+      ],
+      "kind": "individual-slide",
+      "formality": "agnostic",
+      "businessEligible": true
     },
     {
       "id": "toc",
@@ -22,7 +25,10 @@
       "formats": [
         "HTML",
         "PowerPoint composition reference"
-      ]
+      ],
+      "kind": "individual-slide",
+      "formality": "agnostic",
+      "businessEligible": true
     },
     {
       "id": "section-divider",
@@ -31,7 +37,10 @@
       "formats": [
         "HTML",
         "PowerPoint composition reference"
-      ]
+      ],
+      "kind": "individual-slide",
+      "formality": "agnostic",
+      "businessEligible": true
     },
     {
       "id": "big-quote",
@@ -40,7 +49,10 @@
       "formats": [
         "HTML",
         "PowerPoint composition reference"
-      ]
+      ],
+      "kind": "individual-slide",
+      "formality": "agnostic",
+      "businessEligible": true
     },
     {
       "id": "bullets",
@@ -49,7 +61,10 @@
       "formats": [
         "HTML",
         "PowerPoint composition reference"
-      ]
+      ],
+      "kind": "individual-slide",
+      "formality": "agnostic",
+      "businessEligible": true
     },
     {
       "id": "two-column",
@@ -58,7 +73,10 @@
       "formats": [
         "HTML",
         "PowerPoint composition reference"
-      ]
+      ],
+      "kind": "individual-slide",
+      "formality": "agnostic",
+      "businessEligible": true
     },
     {
       "id": "three-column",
@@ -67,7 +85,10 @@
       "formats": [
         "HTML",
         "PowerPoint composition reference"
-      ]
+      ],
+      "kind": "individual-slide",
+      "formality": "agnostic",
+      "businessEligible": true
     },
     {
       "id": "stat-highlight",
@@ -76,7 +97,10 @@
       "formats": [
         "HTML",
         "PowerPoint composition reference"
-      ]
+      ],
+      "kind": "individual-slide",
+      "formality": "agnostic",
+      "businessEligible": true
     },
     {
       "id": "kpi-grid",
@@ -85,7 +109,10 @@
       "formats": [
         "HTML",
         "PowerPoint composition reference"
-      ]
+      ],
+      "kind": "individual-slide",
+      "formality": "agnostic",
+      "businessEligible": true
     },
     {
       "id": "table",
@@ -94,7 +121,10 @@
       "formats": [
         "HTML",
         "PowerPoint composition reference"
-      ]
+      ],
+      "kind": "individual-slide",
+      "formality": "agnostic",
+      "businessEligible": true
     },
     {
       "id": "chart-line",
@@ -103,7 +133,10 @@
       "formats": [
         "HTML",
         "PowerPoint composition reference"
-      ]
+      ],
+      "kind": "individual-slide",
+      "formality": "agnostic",
+      "businessEligible": true
     },
     {
       "id": "chart-pie",
@@ -112,7 +145,10 @@
       "formats": [
         "HTML",
         "PowerPoint composition reference"
-      ]
+      ],
+      "kind": "individual-slide",
+      "formality": "agnostic",
+      "businessEligible": true
     },
     {
       "id": "chart-radar",
@@ -121,7 +157,10 @@
       "formats": [
         "HTML",
         "PowerPoint composition reference"
-      ]
+      ],
+      "kind": "individual-slide",
+      "formality": "agnostic",
+      "businessEligible": true
     },
     {
       "id": "flow-diagram",
@@ -130,7 +169,10 @@
       "formats": [
         "HTML",
         "PowerPoint composition reference"
-      ]
+      ],
+      "kind": "individual-slide",
+      "formality": "agnostic",
+      "businessEligible": true
     },
     {
       "id": "process-steps",
@@ -139,7 +181,10 @@
       "formats": [
         "HTML",
         "PowerPoint composition reference"
-      ]
+      ],
+      "kind": "individual-slide",
+      "formality": "agnostic",
+      "businessEligible": true
     },
     {
       "id": "mindmap",
@@ -148,7 +193,10 @@
       "formats": [
         "HTML",
         "PowerPoint composition reference"
-      ]
+      ],
+      "kind": "individual-slide",
+      "formality": "agnostic",
+      "businessEligible": true
     },
     {
       "id": "timeline",
@@ -157,7 +205,10 @@
       "formats": [
         "HTML",
         "PowerPoint composition reference"
-      ]
+      ],
+      "kind": "individual-slide",
+      "formality": "agnostic",
+      "businessEligible": true
     },
     {
       "id": "roadmap",
@@ -166,7 +217,10 @@
       "formats": [
         "HTML",
         "PowerPoint composition reference"
-      ]
+      ],
+      "kind": "individual-slide",
+      "formality": "agnostic",
+      "businessEligible": true
     },
     {
       "id": "gantt",
@@ -175,7 +229,10 @@
       "formats": [
         "HTML",
         "PowerPoint composition reference"
-      ]
+      ],
+      "kind": "individual-slide",
+      "formality": "agnostic",
+      "businessEligible": true
     },
     {
       "id": "todo-checklist",
@@ -184,7 +241,10 @@
       "formats": [
         "HTML",
         "PowerPoint composition reference"
-      ]
+      ],
+      "kind": "individual-slide",
+      "formality": "agnostic",
+      "businessEligible": true
     },
     {
       "id": "pros-cons",
@@ -193,7 +253,10 @@
       "formats": [
         "HTML",
         "PowerPoint composition reference"
-      ]
+      ],
+      "kind": "individual-slide",
+      "formality": "agnostic",
+      "businessEligible": true
     },
     {
       "id": "image-single",
@@ -202,7 +265,10 @@
       "formats": [
         "HTML",
         "PowerPoint composition reference"
-      ]
+      ],
+      "kind": "individual-slide",
+      "formality": "agnostic",
+      "businessEligible": true
     },
     {
       "id": "image-full-bleed",
@@ -211,7 +277,10 @@
       "formats": [
         "HTML",
         "PowerPoint composition reference"
-      ]
+      ],
+      "kind": "individual-slide",
+      "formality": "agnostic",
+      "businessEligible": true
     },
     {
       "id": "image-text-split",
@@ -220,7 +289,10 @@
       "formats": [
         "HTML",
         "PowerPoint composition reference"
-      ]
+      ],
+      "kind": "individual-slide",
+      "formality": "agnostic",
+      "businessEligible": true
     },
     {
       "id": "image-gallery",
@@ -229,7 +301,10 @@
       "formats": [
         "HTML",
         "PowerPoint composition reference"
-      ]
+      ],
+      "kind": "individual-slide",
+      "formality": "agnostic",
+      "businessEligible": true
     },
     {
       "id": "image-compare",
@@ -238,7 +313,10 @@
       "formats": [
         "HTML",
         "PowerPoint composition reference"
-      ]
+      ],
+      "kind": "individual-slide",
+      "formality": "agnostic",
+      "businessEligible": true
     },
     {
       "id": "image-hero",
@@ -247,7 +325,10 @@
       "formats": [
         "HTML",
         "PowerPoint composition reference"
-      ]
+      ],
+      "kind": "individual-slide",
+      "formality": "agnostic",
+      "businessEligible": true
     },
     {
       "id": "image-grid",
@@ -256,7 +337,10 @@
       "formats": [
         "HTML",
         "PowerPoint composition reference"
-      ]
+      ],
+      "kind": "individual-slide",
+      "formality": "agnostic",
+      "businessEligible": true
     },
     {
       "id": "cta",
@@ -265,7 +349,10 @@
       "formats": [
         "HTML",
         "PowerPoint composition reference"
-      ]
+      ],
+      "kind": "individual-slide",
+      "formality": "agnostic",
+      "businessEligible": true
     },
     {
       "id": "thanks",
@@ -274,7 +361,11 @@
       "formats": [
         "HTML",
         "PowerPoint composition reference"
-      ]
+      ],
+      "kind": "individual-slide",
+      "formality": "agnostic",
+      "businessEligible": true
     }
-  ]
+  ],
+  "formality": "agnostic"
 }
