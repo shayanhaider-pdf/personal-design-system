@@ -20,5 +20,5 @@ Approved: monochromatic, white-first design; adaptive accents with lime as the d
 
 - [Curated individual slide layouts](templates/presentations/html-ppt-curated/README.md): 30 user-selected HTML slide references for editable PowerPoint and HTML.
 
-- [Formal/informal full-deck selection](templates/presentations/DECK-SELECTION.md): 34 unique deck styles, including 15 user-selected versions; individual layouts remain style-agnostic.
+- [User-approved full-deck classification](templates/presentations/DECK-SELECTION.md): 34 reviewed deck styles (8 formal, 15 informal, 11 both), including 15 personally curated versions; individual layouts remain style-agnostic.
 - [Shared editable HTML presentation editor](templates/presentations/editor/README.md): one reusable editing runtime for existing slide designs; no new template library.

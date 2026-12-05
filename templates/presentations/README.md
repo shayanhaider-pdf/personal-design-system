@@ -1,6 +1,6 @@
 # Presentation & interactive HTML template library
 
-**Required selection:** [Formal/informal deck guide](DECK-SELECTION.md) and [deck catalogue](deck-catalogue.json). For business use only formal full decks. [User-selected frontend-slides-editable](frontend-slides-editable/README.md) versions take precedence over duplicate names. Individual slide layouts are style-agnostic.
+**Required selection:** [User-approved deck classification guide](DECK-SELECTION.md) and [deck catalogue](deck-catalogue.json). For business or unspecified contexts use formal or both full decks; informal contexts use informal or both. The user's visual review is authoritative. [User-selected frontend-slides-editable](frontend-slides-editable/README.md) versions take precedence over duplicate names. Individual slide layouts are style-agnostic.
 
 ## Shared HTML editor
 

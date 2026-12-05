@@ -46,7 +46,7 @@
       ],
       "notes": "Upstream library pinned as a Git submodule. Use as a reference, not blanket approval of its palettes or fonts.",
       "deckCatalogue": "templates/presentations/deck-catalogue.json",
-      "selectionPolicy": "Optional broader source; user-selected same-slug version takes precedence. Filter full decks by formal/informal catalogue."
+      "selectionPolicy": "Optional broader source; user-selected same-slug version takes precedence. Filter full decks using the user-approved formal/informal/both catalogue."
     },
     {
       "id": "html-ppt-curated",
@@ -79,7 +79,7 @@
       "templateCount": 15,
       "deckCatalogue": "templates/presentations/deck-catalogue.json",
       "selectionGuide": "templates/presentations/DECK-SELECTION.md",
-      "notes": "15 selected versions take precedence over matching older templates; formal filter applies to complete decks only."
+      "notes": "15 selected versions take precedence over matching older templates; user-approved formal/informal/both filter applies to complete decks only."
     },
     {
       "id": "presentation-editor",
@@ -94,14 +94,21 @@
       "builder": "templates/presentations/editor/build.py",
       "tests": "templates/presentations/editor/test.py",
       "templateCount": 0,
-      "notes": "One runtime shared by editable HTML presentations; existing formal/informal and individual slide selection unchanged. No native PPTX generation."
+      "notes": "One runtime shared by editable HTML presentations; user-approved deck classification and context-agnostic individual slide selection remain authoritative. No native PPTX generation."
     }
   ],
   "presentationSelection": {
     "catalogue": "templates/presentations/deck-catalogue.json",
     "guide": "templates/presentations/DECK-SELECTION.md",
-    "businessDefault": "formal-only",
+    "businessDefault": "formal-or-both",
     "individualLayouts": "agnostic",
-    "uniqueDeckCount": 34
+    "uniqueDeckCount": 34,
+    "informalDefault": "informal-or-both",
+    "classificationSource": "user visual review 2026-12-05",
+    "counts": {
+      "formal": 8,
+      "informal": 15,
+      "both": 11
+    }
   }
 }
