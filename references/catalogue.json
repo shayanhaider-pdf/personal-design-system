@@ -1134,6 +1134,80 @@
         "visualInspection": false,
         "runtimeTest": false
       }
+    },
+    {
+      "id": "app-jellyfin",
+      "title": "Jellyfin — Personal media server",
+      "category": "web",
+      "subcategory": "Full applications / media and content libraries",
+      "crossListedUnder": [
+        "applications",
+        "web",
+        "HTML"
+      ],
+      "type": "full-application-reference",
+      "scope": "complete-product-reference",
+      "status": "user-selected-reference",
+      "source": "https://github.com/jellyfin/jellyfin",
+      "upstreamCommit": "cf09de60e4e5844ad181d7ef9019151c54969d44",
+      "pinnedSource": "https://github.com/jellyfin/jellyfin/tree/cf09de60e4e5844ad181d7ef9019151c54969d44",
+      "preview": "https://21st.dev/community/apps/jellyfin",
+      "previewImage": "https://cdn.21st.dev/oss-apps/161012019/cf09de60e4e5844ad181d7ef9019151c54969d44/poster-e44ca1e078d7407fa16214df91136748ff8427bf73c47e9851a5c24e064e53c1.jpg",
+      "originalPrompt": "references/applications/jellyfin/original-prompt.md",
+      "instructions": "references/applications/jellyfin/README.md",
+      "licenseEvidence": {
+        "license": "GPL-2.0",
+        "url": "https://github.com/jellyfin/jellyfin/blob/cf09de60e4e5844ad181d7ef9019151c54969d44/LICENSE",
+        "scope": "Pinned server repository; separate web client and assets require their own checks",
+        "verification": "Pinned license read"
+      },
+      "reusePolicy": "One canonical product reference, available for full applications and HTML/web layouts. Retrieve source at pinned commit only when implementing; preserve license obligations. For UI work, identify compatible jellyfin-web source separately. No adaptation or global token changes at intake.",
+      "tone": "media-focused",
+      "density": "variable",
+      "tags": [
+        "media server",
+        "movies",
+        "music",
+        "library",
+        "content browsing",
+        "full application",
+        "HTML",
+        "web",
+        "media playback"
+      ],
+      "usefulElements": [
+        "collection navigation",
+        "media card grids",
+        "search and filtering",
+        "detail views",
+        "playback controls",
+        "media application shell"
+      ],
+      "useCases": [
+        "personal media applications",
+        "HTML content catalogues",
+        "digital archives",
+        "resource libraries",
+        "content-rich dashboards"
+      ],
+      "technical": {
+        "stack": [
+          "ASP.NET Core",
+          ".NET 10 SDK",
+          "FFmpeg"
+        ],
+        "sourceScope": "backend server",
+        "frontendRepository": "https://github.com/jellyfin/jellyfin-web",
+        "frontendCommit": null
+      },
+      "adaptations": [],
+      "verification": {
+        "checkedOn": "2026-12-12",
+        "method": "Read pinned server README, LICENSE and global.json; user-supplied preview links retained",
+        "visualInspection": false,
+        "runtimeTest": false,
+        "sourceCloned": false
+      }
     }
   ]
 }
