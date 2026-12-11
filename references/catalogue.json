@@ -839,6 +839,300 @@
         "screenshot": "User-provided screenshot",
         "storage": "Original attachments retained outside public repository; no changes made."
       }
+    },
+    {
+      "id": "web-alto-coffee",
+      "title": "Alto Coffee",
+      "type": "immersive-product-commerce-landing",
+      "subcategory": "Product & e-commerce / scroll storytelling",
+      "tone": "cinematic, experiential, editorial",
+      "density": "medium",
+      "usefulElements": [
+        "scroll-driven environmental transition",
+        "sticky scenes",
+        "animated geographic origins map",
+        "parallax product cards",
+        "horizontal process strip",
+        "interactive product demonstration",
+        "product comparison and bag interaction"
+      ],
+      "tags": [
+        "landing-page",
+        "ecommerce",
+        "product-launch",
+        "scroll-storytelling",
+        "parallax",
+        "sticky-stage",
+        "map-morph",
+        "product-demo",
+        "commerce"
+      ],
+      "useCases": [
+        "premium product launches",
+        "brand storytelling",
+        "product provenance",
+        "interactive process explainers"
+      ],
+      "category": "web",
+      "scope": "complete-page-template",
+      "status": "user-selected-reference",
+      "source": "https://kedhar-components.pages.dev/#alto-coffee-template",
+      "preview": "https://kedhar-components.pages.dev/#alto-coffee-template",
+      "author": "Kedhareswer Naidu",
+      "authorUrl": "https://kedhar.pages.dev",
+      "licenseEvidence": {
+        "license": "MIT",
+        "scope": "Code license declared in original package README. External assets have separate rights.",
+        "verification": "user-supplied-package-documentation"
+      },
+      "reusePolicy": "Retrieve the exact original ZIP from the private source archive; use whole layout or select patterns only when the future project requests adaptation. Do not treat original palette, typography, dark sections or motion as globally approved. Preserve attribution and check external asset rights.",
+      "technical": {
+        "sourceFile": "alto-coffee-template/components/alto-coffee-template/alto-coffee-template.tsx",
+        "stack": [
+          "React",
+          "TypeScript",
+          "Tailwind host",
+          "GSAP",
+          "ScrollTrigger",
+          "MorphSVGPlugin"
+        ],
+        "media": "Unsplash photos and Google Fonts referenced externally; Natural Earth map data and procedural SVG/canvas art; supplied documentation contains photo credits.",
+        "reducedMotion": "Documented by original README; not runtime-tested."
+      },
+      "originalIntake": {
+        "archive": "coffee-roaster-landing-page-template-v1.zip",
+        "storage": "Private ChatGPT Library source archive",
+        "folder": "/Personal Design System/Original Web Templates/",
+        "version": "v1",
+        "sha256": "cb132084c574bd1eca73d1809d6d78c2debdf93a074e3c3211c8bc26fd1700d9",
+        "preservation": "Unchanged original ZIP; source code, examples and documentation retained."
+      },
+      "notes": "Bag, newsletter and product behavior are template examples; assess backend and asset rights before deployment.",
+      "adaptations": [],
+      "verification": {
+        "checkedOn": "2026-12-12",
+        "method": "Original ZIP inspected; archive integrity passed; README and source imports inspected",
+        "visualInspection": false,
+        "runtimeTest": false
+      }
+    },
+    {
+      "id": "web-onward-summit",
+      "title": "Onward Summit",
+      "type": "event-conference-landing",
+      "subcategory": "Events & conferences / registration",
+      "tone": "professional, energetic, event-focused",
+      "density": "medium",
+      "usefulElements": [
+        "pointer-responsive canvas glyph field",
+        "role-based content switching",
+        "filterable agenda and session bookmarks",
+        "ICS calendar export",
+        "speaker portraits and biographies",
+        "venue map",
+        "countdown and registration form"
+      ],
+      "tags": [
+        "landing-page",
+        "event",
+        "conference",
+        "registration",
+        "agenda",
+        "calendar",
+        "canvas",
+        "pointer-interaction",
+        "speakers"
+      ],
+      "useCases": [
+        "conferences",
+        "workshops",
+        "training events",
+        "product summits"
+      ],
+      "category": "web",
+      "scope": "complete-page-template",
+      "status": "user-selected-reference",
+      "source": "https://kedhar-components.pages.dev/#onward-summit-template",
+      "preview": "https://kedhar-components.pages.dev/#onward-summit-template",
+      "author": "Kedhareswer Naidu",
+      "authorUrl": "https://kedhar.pages.dev",
+      "licenseEvidence": {
+        "license": "MIT",
+        "scope": "Code license declared in original package README. External assets have separate rights.",
+        "verification": "user-supplied-package-documentation"
+      },
+      "reusePolicy": "Retrieve the exact original ZIP from the private source archive; use whole layout or select patterns only when the future project requests adaptation. Do not treat original palette, typography, dark sections or motion as globally approved. Preserve attribution and check external asset rights.",
+      "technical": {
+        "sourceFile": "onward-summit-template/components/onward-summit-template/onward-summit-template.tsx",
+        "stack": [
+          "React",
+          "TypeScript",
+          "Tailwind host"
+        ],
+        "media": "Drawn SVG portraits/maps and canvas glyphs; optional speaker photos; system font stack; default example has no runtime asset fetch per supplied README.",
+        "reducedMotion": "Documented by original README; not runtime-tested."
+      },
+      "originalIntake": {
+        "archive": "event-landing-page-template-v1.zip",
+        "storage": "Private ChatGPT Library source archive",
+        "folder": "/Personal Design System/Original Web Templates/",
+        "version": "v1",
+        "sha256": "1032b5b02564d71e800d10883196916b95290c999b97994864b5a09b50f62b7f",
+        "preservation": "Unchanged original ZIP; source code, examples and documentation retained."
+      },
+      "notes": "Default registration is simulated; configure real event dates, backend, and consent/privacy as appropriate.",
+      "adaptations": [],
+      "verification": {
+        "checkedOn": "2026-12-12",
+        "method": "Original ZIP inspected; archive integrity passed; README and source imports inspected",
+        "visualInspection": false,
+        "runtimeTest": false
+      }
+    },
+    {
+      "id": "web-glyph-fan-motion",
+      "title": "Glyph Fan Motion",
+      "type": "creative-scroll-portfolio",
+      "subcategory": "Portfolios & creative showcases / motion storytelling",
+      "tone": "playful, experimental, cinematic",
+      "density": "low-to-medium",
+      "usefulElements": [
+        "pixel-icon to letter reveal",
+        "scatter-to-fan card transition",
+        "scroll-driven scene choreography",
+        "device-to-full-screen transition",
+        "kinetic typography",
+        "animated testimonial notes"
+      ],
+      "tags": [
+        "portfolio",
+        "scroll-storytelling",
+        "kinetic-typography",
+        "card-fan",
+        "sticky-stage",
+        "motion",
+        "creative",
+        "six-scenes"
+      ],
+      "useCases": [
+        "creative portfolios",
+        "interactive case studies",
+        "motion-led product showcases",
+        "visual storytelling"
+      ],
+      "category": "web",
+      "scope": "complete-page-template",
+      "status": "user-selected-reference",
+      "source": "https://kedhar-components.pages.dev/#glyph-fan-motion-template",
+      "preview": "https://kedhar-components.pages.dev/#glyph-fan-motion-template",
+      "author": "Kedhareswer Naidu",
+      "authorUrl": "https://kedhar.pages.dev",
+      "licenseEvidence": {
+        "license": "MIT",
+        "scope": "Code license declared in original package README and LICENSE. External assets have separate rights.",
+        "verification": "user-supplied-package-documentation"
+      },
+      "reusePolicy": "Retrieve the exact original ZIP from the private source archive; use whole layout or select patterns only when the future project requests adaptation. Do not treat original palette, typography, dark sections or motion as globally approved. Preserve attribution and check external asset rights.",
+      "technical": {
+        "sourceFile": "src/components/ui/glyph-fan-motion-template.tsx",
+        "stack": [
+          "React",
+          "TypeScript",
+          "Vite",
+          "Tailwind CSS v4"
+        ],
+        "media": "Hosted generated card artworks, device and icon cut-outs through configurable assetBase; README states no runtime library dependency beyond React.",
+        "reducedMotion": "Documented by original README; not runtime-tested."
+      },
+      "originalIntake": {
+        "archive": "motion-designer-scroll-portfolio-template-v1.zip",
+        "storage": "Private ChatGPT Library source archive",
+        "folder": "/Personal Design System/Original Web Templates/",
+        "version": "v1",
+        "preservation": "Unchanged original ZIP; source code, examples and documentation retained."
+      },
+      "notes": "Complete Vite starter supplied. Reduced-motion mode skips intro and transitions; do not assume hosted assets are bundled.",
+      "adaptations": [],
+      "verification": {
+        "checkedOn": "2026-12-12",
+        "method": "Original ZIP inspected; archive integrity passed; README and source imports inspected",
+        "visualInspection": false,
+        "runtimeTest": false
+      }
+    },
+    {
+      "id": "web-teal-treasury",
+      "title": "Teal Treasury",
+      "type": "interactive-saas-fintech-landing",
+      "subcategory": "SaaS & fintech / live product demonstrations",
+      "tone": "professional, product-led, polished",
+      "density": "medium-to-high",
+      "usefulElements": [
+        "perspective dashboard hero with floating cards",
+        "interactive demo balances and charts",
+        "scroll-linked feature-stage morphs",
+        "interactive coverage calculator",
+        "pricing comparison",
+        "FAQ and email CTA"
+      ],
+      "tags": [
+        "landing-page",
+        "saas",
+        "fintech",
+        "dashboard-demo",
+        "interactive-product-demo",
+        "scroll-animation",
+        "calculator",
+        "pricing",
+        "b2b"
+      ],
+      "useCases": [
+        "B2B SaaS",
+        "software product launches",
+        "interactive dashboards",
+        "feature explainers"
+      ],
+      "category": "web",
+      "scope": "complete-page-template",
+      "status": "user-selected-reference",
+      "source": "https://kedhar-components.pages.dev/#teal-treasury-landing",
+      "preview": "https://kedhar-components.pages.dev/#teal-treasury-landing",
+      "author": "Kedhareswer Naidu",
+      "authorUrl": "https://kedhar.pages.dev",
+      "licenseEvidence": {
+        "license": "MIT",
+        "scope": "Code license declared in original package README. External assets have separate rights.",
+        "verification": "user-supplied-package-documentation"
+      },
+      "reusePolicy": "Retrieve the exact original ZIP from the private source archive; use whole layout or select patterns only when the future project requests adaptation. Do not treat original palette, typography, dark sections or motion as globally approved. Preserve attribution and check external asset rights.",
+      "technical": {
+        "sourceFile": "teal-treasury-landing/components/teal-treasury-landing/teal-treasury-landing.tsx",
+        "stack": [
+          "React",
+          "TypeScript",
+          "Tailwind host",
+          "GSAP",
+          "ScrollTrigger"
+        ],
+        "media": "CSS/SVG artwork and system fonts; README states no runtime asset fetch.",
+        "reducedMotion": "Documented by original README; not runtime-tested."
+      },
+      "originalIntake": {
+        "archive": "treasury-management-fintech-landing-page-v1.zip",
+        "storage": "Private ChatGPT Library source archive",
+        "folder": "/Personal Design System/Original Web Templates/",
+        "version": "v1",
+        "sha256": "c52abdb1b6ad2bc1e30eed7c3ec76bc077ce4e5143ea89502c3f031714f2f921",
+        "preservation": "Unchanged original ZIP; source code, examples and documentation retained."
+      },
+      "notes": "All default brands and figures are fictional. Transfers and signup are simulated unless callbacks are supplied. Coverage and pricing are illustrative; not financial guidance.",
+      "adaptations": [],
+      "verification": {
+        "checkedOn": "2026-12-12",
+        "method": "Original ZIP inspected; archive integrity passed; README and source imports inspected",
+        "visualInspection": false,
+        "runtimeTest": false
+      }
     }
   ]
 }
