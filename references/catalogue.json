@@ -1049,7 +1049,8 @@
         "storage": "Private ChatGPT Library source archive",
         "folder": "/Personal Design System/Original Web Templates/",
         "version": "v1",
-        "preservation": "Unchanged original ZIP; source code, examples and documentation retained."
+        "preservation": "Unchanged original ZIP; source code, examples and documentation retained.",
+        "sha256": "64cae60c7099d360e03afd61c536504beda1cefcd99ac4ecae11c36267ca5498"
       },
       "notes": "Complete Vite starter supplied. Reduced-motion mode skips intro and transitions; do not assume hosted assets are bundled.",
       "adaptations": [],
