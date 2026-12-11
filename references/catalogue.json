@@ -3,7 +3,13 @@
   "title": "Cross-output design references",
   "checkedOn": "2026-12-11",
   "statusPolicy": "Existing baselines retain their recorded approval; new entries are candidate references. A source license is not visual approval or runtime verification.",
-  "categories": ["presentations", "visualizations", "web", "notion", "documents"],
+  "categories": [
+    "presentations",
+    "visualizations",
+    "web",
+    "notion",
+    "documents"
+  ],
   "items": [
     {
       "id": "presentation-monochrome",
@@ -13,13 +19,31 @@
       "status": "existing-baseline",
       "source": "https://github.com/archlizheng/frontend-slides-editable/tree/e5663e6a0bdc2c2a673198bab3fb61036a7f20ee/beautiful-html-templates/templates/monochrome",
       "preview": "https://github.com/shayanhaider-pdf/personal-design-system/blob/main/templates/presentations/deck-catalogue.json",
-      "licenseEvidence": {"license": "MIT", "url": "https://github.com/shayanhaider-pdf/personal-design-system/blob/main/library.json", "scope": "Recorded upstream source; pinned vendor copies not re-audited in this pass", "verification": "existing-record"},
+      "licenseEvidence": {
+        "license": "MIT",
+        "url": "https://github.com/shayanhaider-pdf/personal-design-system/blob/main/library.json",
+        "scope": "Recorded upstream source; pinned vendor copies not re-audited in this pass",
+        "verification": "existing-record"
+      },
       "reusePolicy": "Reuse existing selected deck; do not add another copy or runtime.",
       "tone": "formal",
       "density": "medium",
-      "usefulElements": ["neutral baseline", "heading hierarchy", "evidence composition"],
-      "adaptations": ["Apply root DESIGN.md and tokens.json", "Retain business-eligible classification", "Remove decorative labels and repeated footers"],
-      "verification": {"checkedOn": "2026-12-11", "method": "Connected GitHub deck catalogue read", "visualInspection": false, "runtimeTest": false}
+      "usefulElements": [
+        "neutral baseline",
+        "heading hierarchy",
+        "evidence composition"
+      ],
+      "adaptations": [
+        "Apply root DESIGN.md and tokens.json",
+        "Retain business-eligible classification",
+        "Remove decorative labels and repeated footers"
+      ],
+      "verification": {
+        "checkedOn": "2026-12-11",
+        "method": "Connected GitHub deck catalogue read",
+        "visualInspection": false,
+        "runtimeTest": false
+      }
     },
     {
       "id": "presentation-cartesian",
@@ -29,13 +53,31 @@
       "status": "existing-baseline",
       "source": "https://github.com/archlizheng/frontend-slides-editable/tree/e5663e6a0bdc2c2a673198bab3fb61036a7f20ee/beautiful-html-templates/templates/cartesian",
       "preview": "https://github.com/shayanhaider-pdf/personal-design-system/blob/main/templates/presentations/deck-catalogue.json",
-      "licenseEvidence": {"license": "MIT", "url": "https://github.com/shayanhaider-pdf/personal-design-system/blob/main/library.json", "scope": "Recorded upstream source; pinned vendor copies not re-audited in this pass", "verification": "existing-record"},
+      "licenseEvidence": {
+        "license": "MIT",
+        "url": "https://github.com/shayanhaider-pdf/personal-design-system/blob/main/library.json",
+        "scope": "Recorded upstream source; pinned vendor copies not re-audited in this pass",
+        "verification": "existing-record"
+      },
       "reusePolicy": "Reuse existing selected deck; choose composition before creating content.",
       "tone": "analytical",
       "density": "high",
-      "usefulElements": ["structured grid", "aligned evidence", "chart composition"],
-      "adaptations": ["Apply root tokens", "Keep accessible labels", "Do not adopt upstream colors as global rules"],
-      "verification": {"checkedOn": "2026-12-11", "method": "Connected GitHub deck catalogue read", "visualInspection": false, "runtimeTest": false}
+      "usefulElements": [
+        "structured grid",
+        "aligned evidence",
+        "chart composition"
+      ],
+      "adaptations": [
+        "Apply root tokens",
+        "Keep accessible labels",
+        "Do not adopt upstream colors as global rules"
+      ],
+      "verification": {
+        "checkedOn": "2026-12-11",
+        "method": "Connected GitHub deck catalogue read",
+        "visualInspection": false,
+        "runtimeTest": false
+      }
     },
     {
       "id": "presentation-capsule",
@@ -45,13 +87,31 @@
       "status": "existing-baseline",
       "source": "https://github.com/archlizheng/frontend-slides-editable/tree/e5663e6a0bdc2c2a673198bab3fb61036a7f20ee/beautiful-html-templates/templates/capsule",
       "preview": "https://github.com/shayanhaider-pdf/personal-design-system/blob/main/templates/presentations/deck-catalogue.json",
-      "licenseEvidence": {"license": "MIT", "url": "https://github.com/shayanhaider-pdf/personal-design-system/blob/main/library.json", "scope": "Recorded upstream source; pinned vendor copies not re-audited in this pass", "verification": "existing-record"},
+      "licenseEvidence": {
+        "license": "MIT",
+        "url": "https://github.com/shayanhaider-pdf/personal-design-system/blob/main/library.json",
+        "scope": "Recorded upstream source; pinned vendor copies not re-audited in this pass",
+        "verification": "existing-record"
+      },
       "reusePolicy": "Reuse existing selected deck; compare with Monochrome using the same content.",
       "tone": "approachable professional",
       "density": "medium",
-      "usefulElements": ["soft grouping", "modular composition", "separation by whitespace"],
-      "adaptations": ["Keep light-only", "Use restrained radius and accent", "Apply information-economy rules"],
-      "verification": {"checkedOn": "2026-12-11", "method": "Connected GitHub deck catalogue read", "visualInspection": false, "runtimeTest": false}
+      "usefulElements": [
+        "soft grouping",
+        "modular composition",
+        "separation by whitespace"
+      ],
+      "adaptations": [
+        "Keep light-only",
+        "Use restrained radius and accent",
+        "Apply information-economy rules"
+      ],
+      "verification": {
+        "checkedOn": "2026-12-11",
+        "method": "Connected GitHub deck catalogue read",
+        "visualInspection": false,
+        "runtimeTest": false
+      }
     },
     {
       "id": "web-dashboard-baseline",
@@ -61,13 +121,31 @@
       "status": "existing-baseline",
       "source": "https://github.com/shayanhaider-pdf/personal-design-system/tree/main/templates/web/dashboard-01",
       "preview": "https://github.com/shayanhaider-pdf/personal-design-system/blob/main/layouts/dashboard-01.md",
-      "licenseEvidence": {"license": "MIT", "url": "https://github.com/shayanhaider-pdf/personal-design-system/blob/main/templates/web/dashboard-01/LICENSE.upstream.md", "scope": "Existing adapted source; upstream license retained by repository", "verification": "existing-record"},
+      "licenseEvidence": {
+        "license": "MIT",
+        "url": "https://github.com/shayanhaider-pdf/personal-design-system/blob/main/templates/web/dashboard-01/LICENSE.upstream.md",
+        "scope": "Existing adapted source; upstream license retained by repository",
+        "verification": "existing-record"
+      },
       "reusePolicy": "Keep the existing dashboard starter and its shared primitives. Do not import another generic dashboard kit.",
       "tone": "operational",
       "density": "high",
-      "usefulElements": ["application shell", "KPI/chart/table arrangement", "navigation"],
-      "adaptations": ["Replace illustrative data", "Use only needed components", "Run the target application's build"],
-      "verification": {"checkedOn": "2026-12-11", "method": "Connected GitHub library and file tree read", "visualInspection": false, "runtimeTest": false}
+      "usefulElements": [
+        "application shell",
+        "KPI/chart/table arrangement",
+        "navigation"
+      ],
+      "adaptations": [
+        "Replace illustrative data",
+        "Use only needed components",
+        "Run the target application's build"
+      ],
+      "verification": {
+        "checkedOn": "2026-12-11",
+        "method": "Connected GitHub library and file tree read",
+        "visualInspection": false,
+        "runtimeTest": false
+      }
     },
     {
       "id": "web-starlight-docs",
@@ -77,13 +155,32 @@
       "status": "candidate-reference",
       "source": "https://github.com/withastro/starlight",
       "preview": "https://starlight.astro.build/components/cards/",
-      "licenseEvidence": {"license": "MIT", "url": "https://raw.githubusercontent.com/withastro/starlight/main/LICENSE", "scope": "Software source; external assets require separate checks", "verification": "primary-license-fetched"},
+      "licenseEvidence": {
+        "license": "MIT",
+        "url": "https://raw.githubusercontent.com/withastro/starlight/main/LICENSE",
+        "scope": "Software source; external assets require separate checks",
+        "verification": "primary-license-fetched"
+      },
       "reusePolicy": "Reference the documentation layout first. A focused Astro starter is optional, not a platform requirement.",
       "tone": "explanatory",
       "density": "medium",
-      "usefulElements": ["sidebar navigation", "reading column", "local contents", "grouped documentation links"],
-      "adaptations": ["Use light theme only", "Map Geist and current tokens", "Omit decorative icons and redundant callouts"],
-      "verification": {"checkedOn": "2026-12-11", "method": "Primary documentation and license fetched", "visualInspection": false, "runtimeTest": false}
+      "usefulElements": [
+        "sidebar navigation",
+        "reading column",
+        "local contents",
+        "grouped documentation links"
+      ],
+      "adaptations": [
+        "Use light theme only",
+        "Map Geist and current tokens",
+        "Omit decorative icons and redundant callouts"
+      ],
+      "verification": {
+        "checkedOn": "2026-12-11",
+        "method": "Primary documentation and license fetched",
+        "visualInspection": false,
+        "runtimeTest": false
+      }
     },
     {
       "id": "web-grouped-fields",
@@ -93,13 +190,32 @@
       "status": "candidate-reference",
       "source": "https://github.com/shadcn-ui/ui",
       "preview": "https://ui.shadcn.com/docs/components/field",
-      "licenseEvidence": {"license": "MIT", "url": "https://raw.githubusercontent.com/shadcn-ui/ui/main/LICENSE.md", "scope": "Software source", "verification": "primary-license-fetched"},
+      "licenseEvidence": {
+        "license": "MIT",
+        "url": "https://raw.githubusercontent.com/shadcn-ui/ui/main/LICENSE.md",
+        "scope": "Software source",
+        "verification": "primary-license-fetched"
+      },
       "reusePolicy": "Extend existing shadcn primitives with selected fields rather than adding another UI kit.",
       "tone": "plain task language",
       "density": "compact",
-      "usefulElements": ["labels and descriptions", "grouped controls", "field errors", "responsive field composition"],
-      "adaptations": ["Share existing primitives", "Use meaningful labels", "Verify actual form behavior in target app"],
-      "verification": {"checkedOn": "2026-12-11", "method": "Primary component documentation and license fetched", "visualInspection": false, "runtimeTest": false}
+      "usefulElements": [
+        "labels and descriptions",
+        "grouped controls",
+        "field errors",
+        "responsive field composition"
+      ],
+      "adaptations": [
+        "Share existing primitives",
+        "Use meaningful labels",
+        "Verify actual form behavior in target app"
+      ],
+      "verification": {
+        "checkedOn": "2026-12-11",
+        "method": "Primary component documentation and license fetched",
+        "visualInspection": false,
+        "runtimeTest": false
+      }
     },
     {
       "id": "web-astrowind-landing",
@@ -109,13 +225,33 @@
       "status": "candidate-reference",
       "source": "https://github.com/arthelokyo/astrowind",
       "preview": "https://astrowind.vercel.app/",
-      "licenseEvidence": {"license": "MIT", "url": "https://raw.githubusercontent.com/arthelokyo/astrowind/main/LICENSE.md", "scope": "Source shown by current demo; third-party imagery and assets require separate checks", "verification": "primary-license-fetched"},
+      "licenseEvidence": {
+        "license": "MIT",
+        "url": "https://raw.githubusercontent.com/arthelokyo/astrowind/main/LICENSE.md",
+        "scope": "Source shown by current demo; third-party imagery and assets require separate checks",
+        "verification": "primary-license-fetched"
+      },
       "reusePolicy": "Select useful page sections; do not vendor every variant, image or upstream agent instruction.",
       "tone": "marketing",
       "density": "low-to-medium",
-      "usefulElements": ["product explanation", "feature hierarchy", "landing variants", "portfolio structure"],
-      "adaptations": ["Replace promotional stock copy", "Remove theme controls", "Replace large tinted surfaces with neutral surfaces", "Remove decorative labels"],
-      "verification": {"checkedOn": "2026-12-11", "method": "Primary demo and linked source license fetched", "visualInspection": false, "runtimeTest": false}
+      "usefulElements": [
+        "product explanation",
+        "feature hierarchy",
+        "landing variants",
+        "portfolio structure"
+      ],
+      "adaptations": [
+        "Replace promotional stock copy",
+        "Remove theme controls",
+        "Replace large tinted surfaces with neutral surfaces",
+        "Remove decorative labels"
+      ],
+      "verification": {
+        "checkedOn": "2026-12-11",
+        "method": "Primary demo and linked source license fetched",
+        "visualInspection": false,
+        "runtimeTest": false
+      }
     },
     {
       "id": "web-assistant-copilot",
@@ -125,13 +261,31 @@
       "status": "candidate-reference",
       "source": "https://github.com/assistant-ui/assistant-ui",
       "preview": "https://www.assistant-ui.com/examples/form-demo",
-      "licenseEvidence": {"license": "MIT", "url": "https://raw.githubusercontent.com/assistant-ui/assistant-ui/main/LICENSE", "scope": "Software source; check the chosen example's dependencies before copying", "verification": "primary-license-fetched"},
+      "licenseEvidence": {
+        "license": "MIT",
+        "url": "https://raw.githubusercontent.com/assistant-ui/assistant-ui/main/LICENSE",
+        "scope": "Software source; check the chosen example's dependencies before copying",
+        "verification": "primary-license-fetched"
+      },
       "reusePolicy": "One assistant-ui source family shared with artifacts. Reuse an interaction pattern rather than importing a second app shell.",
       "tone": "functional product",
       "density": "medium",
-      "usefulElements": ["side-by-side form and conversation", "task context", "review before action"],
-      "adaptations": ["Map current tokens", "Design loading and failure states", "Define real action confirmation behavior in implementation"],
-      "verification": {"checkedOn": "2026-12-11", "method": "Primary example index, example page and license fetched", "visualInspection": false, "runtimeTest": false}
+      "usefulElements": [
+        "side-by-side form and conversation",
+        "task context",
+        "review before action"
+      ],
+      "adaptations": [
+        "Map current tokens",
+        "Design loading and failure states",
+        "Define real action confirmation behavior in implementation"
+      ],
+      "verification": {
+        "checkedOn": "2026-12-11",
+        "method": "Primary example index, example page and license fetched",
+        "visualInspection": false,
+        "runtimeTest": false
+      }
     },
     {
       "id": "web-assistant-artifacts",
@@ -141,13 +295,31 @@
       "status": "candidate-reference",
       "source": "https://github.com/assistant-ui/assistant-ui",
       "preview": "https://www.assistant-ui.com/examples/artifacts",
-      "licenseEvidence": {"license": "MIT", "url": "https://raw.githubusercontent.com/assistant-ui/assistant-ui/main/LICENSE", "scope": "Software source; check selected example's dependencies before copying", "verification": "primary-license-fetched"},
+      "licenseEvidence": {
+        "license": "MIT",
+        "url": "https://raw.githubusercontent.com/assistant-ui/assistant-ui/main/LICENSE",
+        "scope": "Software source; check selected example's dependencies before copying",
+        "verification": "primary-license-fetched"
+      },
       "reusePolicy": "Separate pattern record under the same assistant-ui source family; do not duplicate the library.",
       "tone": "creation and review",
       "density": "medium-to-high",
-      "usefulElements": ["conversation with output workspace", "artifact review", "content creation flow"],
-      "adaptations": ["Use current light tokens", "Keep provider/runtime choices optional", "Make generated content boundaries clear"],
-      "verification": {"checkedOn": "2026-12-11", "method": "Primary example index, example page and license fetched", "visualInspection": false, "runtimeTest": false}
+      "usefulElements": [
+        "conversation with output workspace",
+        "artifact review",
+        "content creation flow"
+      ],
+      "adaptations": [
+        "Use current light tokens",
+        "Keep provider/runtime choices optional",
+        "Make generated content boundaries clear"
+      ],
+      "verification": {
+        "checkedOn": "2026-12-11",
+        "method": "Primary example index, example page and license fetched",
+        "visualInspection": false,
+        "runtimeTest": false
+      }
     },
     {
       "id": "viz-observable-plot",
@@ -157,13 +329,32 @@
       "status": "candidate-reference",
       "source": "https://github.com/observablehq/plot",
       "preview": "https://observablehq.com/@observablehq/-/collection/plot-examples",
-      "licenseEvidence": {"license": "ISC", "url": "https://raw.githubusercontent.com/observablehq/plot/main/LICENSE", "scope": "Plot software only; individual notebooks and datasets need separate checks", "verification": "primary-license-fetched"},
+      "licenseEvidence": {
+        "license": "ISC",
+        "url": "https://raw.githubusercontent.com/observablehq/plot/main/LICENSE",
+        "scope": "Plot software only; individual notebooks and datasets need separate checks",
+        "verification": "primary-license-fetched"
+      },
       "reusePolicy": "Link gallery references. Check the selected notebook and data before copying; prefer the project's existing plotting runtime.",
       "tone": "evidence-led",
       "density": "medium-to-high",
-      "usefulElements": ["statistical comparison", "annotations", "distribution graphics", "direct labeling"],
-      "adaptations": ["Choose by analytical intent", "Use accessible grayscale with purposeful highlight", "Avoid a second plotting dependency without need"],
-      "verification": {"checkedOn": "2026-12-11", "method": "Primary gallery and Plot software license fetched", "visualInspection": false, "runtimeTest": false}
+      "usefulElements": [
+        "statistical comparison",
+        "annotations",
+        "distribution graphics",
+        "direct labeling"
+      ],
+      "adaptations": [
+        "Choose by analytical intent",
+        "Use accessible grayscale with purposeful highlight",
+        "Avoid a second plotting dependency without need"
+      ],
+      "verification": {
+        "checkedOn": "2026-12-11",
+        "method": "Primary gallery and Plot software license fetched",
+        "visualInspection": false,
+        "runtimeTest": false
+      }
     },
     {
       "id": "viz-vegalite-labeled-line",
@@ -173,13 +364,31 @@
       "status": "candidate-reference",
       "source": "https://github.com/vega/vega-lite",
       "preview": "https://vega.github.io/vega-lite/examples/interactive_multi_line_label.html",
-      "licenseEvidence": {"license": "BSD-3-Clause", "url": "https://raw.githubusercontent.com/vega/vega-lite/main/LICENSE", "scope": "Vega-Lite source; dataset rights separate", "verification": "primary-license-fetched"},
+      "licenseEvidence": {
+        "license": "BSD-3-Clause",
+        "url": "https://raw.githubusercontent.com/vega/vega-lite/main/LICENSE",
+        "scope": "Vega-Lite source; dataset rights separate",
+        "verification": "primary-license-fetched"
+      },
       "reusePolicy": "Use one Vega-Lite source family with small multiples. Recreate the composition in the existing runtime when appropriate.",
       "tone": "analytical",
       "density": "compact",
-      "usefulElements": ["end labels", "series selection", "readable trend comparison"],
-      "adaptations": ["Keep labels readable", "Use dash or shape distinctions alongside color", "Show underlying data accessibly"],
-      "verification": {"checkedOn": "2026-12-11", "method": "Primary example and license fetched", "visualInspection": false, "runtimeTest": false}
+      "usefulElements": [
+        "end labels",
+        "series selection",
+        "readable trend comparison"
+      ],
+      "adaptations": [
+        "Keep labels readable",
+        "Use dash or shape distinctions alongside color",
+        "Show underlying data accessibly"
+      ],
+      "verification": {
+        "checkedOn": "2026-12-11",
+        "method": "Primary example and license fetched",
+        "visualInspection": false,
+        "runtimeTest": false
+      }
     },
     {
       "id": "viz-vegalite-small-multiples",
@@ -189,13 +398,31 @@
       "status": "candidate-reference",
       "source": "https://github.com/vega/vega-lite",
       "preview": "https://vega.github.io/vega-lite/examples/facet_grid_bar.html",
-      "licenseEvidence": {"license": "BSD-3-Clause", "url": "https://raw.githubusercontent.com/vega/vega-lite/main/LICENSE", "scope": "Vega-Lite source; dataset rights separate", "verification": "primary-license-fetched"},
+      "licenseEvidence": {
+        "license": "BSD-3-Clause",
+        "url": "https://raw.githubusercontent.com/vega/vega-lite/main/LICENSE",
+        "scope": "Vega-Lite source; dataset rights separate",
+        "verification": "primary-license-fetched"
+      },
       "reusePolicy": "Second pattern under the same Vega-Lite source family; not another chart-library import.",
       "tone": "comparative",
       "density": "high",
-      "usefulElements": ["aligned repeated views", "common scale", "compact group comparison"],
-      "adaptations": ["Preserve comparable scales", "Avoid repeated card decoration", "Retain labels when adapting to grayscale"],
-      "verification": {"checkedOn": "2026-12-11", "method": "Primary example and license fetched", "visualInspection": false, "runtimeTest": false}
+      "usefulElements": [
+        "aligned repeated views",
+        "common scale",
+        "compact group comparison"
+      ],
+      "adaptations": [
+        "Preserve comparable scales",
+        "Avoid repeated card decoration",
+        "Retain labels when adapting to grayscale"
+      ],
+      "verification": {
+        "checkedOn": "2026-12-11",
+        "method": "Primary example and license fetched",
+        "visualInspection": false,
+        "runtimeTest": false
+      }
     },
     {
       "id": "viz-mermaid-flowchart",
@@ -205,13 +432,31 @@
       "status": "candidate-reference",
       "source": "https://github.com/mermaid-js/mermaid",
       "preview": "https://mermaid.js.org/syntax/flowchart.html",
-      "licenseEvidence": {"license": "MIT", "url": "https://raw.githubusercontent.com/mermaid-js/mermaid/develop/LICENSE", "scope": "Software source", "verification": "primary-license-fetched"},
+      "licenseEvidence": {
+        "license": "MIT",
+        "url": "https://raw.githubusercontent.com/mermaid-js/mermaid/develop/LICENSE",
+        "scope": "Software source",
+        "verification": "primary-license-fetched"
+      },
       "reusePolicy": "Use supported Mermaid syntax in the target surface; a new runtime is unnecessary where native rendering exists.",
       "tone": "technical",
       "density": "medium",
-      "usefulElements": ["system boundaries", "service and data relations", "meaningful branching"],
-      "adaptations": ["Use a minimal light theme", "Check renderer support", "Avoid color-only semantics and decorative shapes"],
-      "verification": {"checkedOn": "2026-12-11", "method": "Primary syntax page and license fetched", "visualInspection": false, "runtimeTest": false}
+      "usefulElements": [
+        "system boundaries",
+        "service and data relations",
+        "meaningful branching"
+      ],
+      "adaptations": [
+        "Use a minimal light theme",
+        "Check renderer support",
+        "Avoid color-only semantics and decorative shapes"
+      ],
+      "verification": {
+        "checkedOn": "2026-12-11",
+        "method": "Primary syntax page and license fetched",
+        "visualInspection": false,
+        "runtimeTest": false
+      }
     },
     {
       "id": "viz-d3-gearing",
@@ -221,13 +466,31 @@
       "status": "candidate-reference",
       "source": "https://observablehq.com/@d3/epicyclic-gearing",
       "preview": "https://observablehq.com/@d3/epicyclic-gearing",
-      "licenseEvidence": {"license": "unverified", "url": "https://observablehq.com/@d3/epicyclic-gearing", "scope": "Individual notebook; do not infer rights from D3's software license", "verification": "not-verified"},
+      "licenseEvidence": {
+        "license": "unverified",
+        "url": "https://observablehq.com/@d3/epicyclic-gearing",
+        "scope": "Individual notebook; do not infer rights from D3's software license",
+        "verification": "not-verified"
+      },
       "reusePolicy": "Link as an interaction reference only. Verify notebook rights before any source import.",
       "tone": "educational",
       "density": "low text",
-      "usefulElements": ["moving mechanism", "relative motion", "interactive explanation"],
-      "adaptations": ["Add inspection controls only when useful", "Provide pause/reduced-motion behavior", "Use current neutral theme"],
-      "verification": {"checkedOn": "2026-12-11", "method": "Primary notebook page fetched; live animation not exercised", "visualInspection": false, "runtimeTest": false}
+      "usefulElements": [
+        "moving mechanism",
+        "relative motion",
+        "interactive explanation"
+      ],
+      "adaptations": [
+        "Add inspection controls only when useful",
+        "Provide pause/reduced-motion behavior",
+        "Use current neutral theme"
+      ],
+      "verification": {
+        "checkedOn": "2026-12-11",
+        "method": "Primary notebook page fetched; live animation not exercised",
+        "visualInspection": false,
+        "runtimeTest": false
+      }
     },
     {
       "id": "notion-design-system",
@@ -237,13 +500,31 @@
       "status": "candidate-reference",
       "source": "https://www.notion.com/templates/product-design-system",
       "preview": "https://www.notion.com/templates/product-design-system",
-      "licenseEvidence": {"license": "marketplace-terms", "url": "https://www.notion.com/templates/product-design-system", "scope": "No open-source redistribution license verified", "verification": "not-verified"},
+      "licenseEvidence": {
+        "license": "marketplace-terms",
+        "url": "https://www.notion.com/templates/product-design-system",
+        "scope": "No open-source redistribution license verified",
+        "verification": "not-verified"
+      },
       "reusePolicy": "Link from public GitHub. Duplicate through native Notion only when wanted; do not vendor template content as open source.",
       "tone": "reference documentation",
       "density": "medium",
-      "usefulElements": ["pattern documentation", "asset links", "brand references"],
-      "adaptations": ["Preserve existing project hierarchy", "Track candidate versus approved references", "Use native Notion hierarchy rather than web CSS"],
-      "verification": {"checkedOn": "2026-12-11", "method": "Official creator and stated template purpose fetched", "visualInspection": false, "runtimeTest": false}
+      "usefulElements": [
+        "pattern documentation",
+        "asset links",
+        "brand references"
+      ],
+      "adaptations": [
+        "Preserve existing project hierarchy",
+        "Track candidate versus approved references",
+        "Use native Notion hierarchy rather than web CSS"
+      ],
+      "verification": {
+        "checkedOn": "2026-12-11",
+        "method": "Official creator and stated template purpose fetched",
+        "visualInspection": false,
+        "runtimeTest": false
+      }
     },
     {
       "id": "notion-projects-tasks",
@@ -253,13 +534,32 @@
       "status": "candidate-reference",
       "source": "https://www.notion.com/templates/notion-projects-and-tasks",
       "preview": "https://www.notion.com/templates/notion-projects-and-tasks",
-      "licenseEvidence": {"license": "marketplace-terms", "url": "https://www.notion.com/templates/notion-projects-and-tasks", "scope": "No open-source redistribution license verified", "verification": "not-verified"},
+      "licenseEvidence": {
+        "license": "marketplace-terms",
+        "url": "https://www.notion.com/templates/notion-projects-and-tasks",
+        "scope": "No open-source redistribution license verified",
+        "verification": "not-verified"
+      },
       "reusePolicy": "Use view structure as a reference. Integrate with existing Projects and Checklist items; create no competing task database.",
       "tone": "operational",
       "density": "high",
-      "usefulElements": ["related projects and tasks", "timeline view", "board view", "calendar view"],
-      "adaptations": ["Use existing property names and relations", "Avoid duplicated progress tracking", "Keep views focused"],
-      "verification": {"checkedOn": "2026-12-11", "method": "Official template description fetched", "visualInspection": false, "runtimeTest": false}
+      "usefulElements": [
+        "related projects and tasks",
+        "timeline view",
+        "board view",
+        "calendar view"
+      ],
+      "adaptations": [
+        "Use existing property names and relations",
+        "Avoid duplicated progress tracking",
+        "Keep views focused"
+      ],
+      "verification": {
+        "checkedOn": "2026-12-11",
+        "method": "Official template description fetched",
+        "visualInspection": false,
+        "runtimeTest": false
+      }
     },
     {
       "id": "notion-product-spec",
@@ -269,13 +569,31 @@
       "status": "candidate-reference",
       "source": "https://www.notion.com/templates/product-spec-notion",
       "preview": "https://www.notion.com/templates/product-requirement-doc",
-      "licenseEvidence": {"license": "marketplace-terms", "url": "https://www.notion.com/templates/product-spec-notion", "scope": "No open-source redistribution license verified", "verification": "not-verified"},
+      "licenseEvidence": {
+        "license": "marketplace-terms",
+        "url": "https://www.notion.com/templates/product-spec-notion",
+        "scope": "No open-source redistribution license verified",
+        "verification": "not-verified"
+      },
       "reusePolicy": "Link the official templates. Use the original local product-brief blueprint as a separate proposal, not a copied official template.",
       "tone": "decision and implementation",
       "density": "medium",
-      "usefulElements": ["build context", "goals", "requirements framing"],
-      "adaptations": ["Preview native template before adopting its sections", "Use existing project relations", "Include testable acceptance criteria in actual briefs"],
-      "verification": {"checkedOn": "2026-12-11", "method": "Official template identity fetched; extraction omitted most template contents", "visualInspection": false, "runtimeTest": false}
+      "usefulElements": [
+        "build context",
+        "goals",
+        "requirements framing"
+      ],
+      "adaptations": [
+        "Preview native template before adopting its sections",
+        "Use existing project relations",
+        "Include testable acceptance criteria in actual briefs"
+      ],
+      "verification": {
+        "checkedOn": "2026-12-11",
+        "method": "Official template identity fetched; extraction omitted most template contents",
+        "visualInspection": false,
+        "runtimeTest": false
+      }
     },
     {
       "id": "notion-engineering-wiki",
@@ -285,13 +603,31 @@
       "status": "candidate-reference",
       "source": "https://www.notion.com/templates/engineering-wiki",
       "preview": "https://www.notion.com/templates/engineering-wiki",
-      "licenseEvidence": {"license": "marketplace-terms", "url": "https://www.notion.com/templates/engineering-wiki", "scope": "No open-source redistribution license verified", "verification": "not-verified"},
+      "licenseEvidence": {
+        "license": "marketplace-terms",
+        "url": "https://www.notion.com/templates/engineering-wiki",
+        "scope": "No open-source redistribution license verified",
+        "verification": "not-verified"
+      },
       "reusePolicy": "Link-only candidate pending native preview. Preserve the current handbook and project hierarchy.",
       "tone": "documentation",
       "density": "medium",
-      "usefulElements": ["knowledge navigation", "technical reference home", "ownership and freshness framing"],
-      "adaptations": ["Do not claim detailed layout review from incomplete extraction", "Link existing docs", "Use native properties only when needed"],
-      "verification": {"checkedOn": "2026-12-11", "method": "Official template page fetched; contents incomplete", "visualInspection": false, "runtimeTest": false}
+      "usefulElements": [
+        "knowledge navigation",
+        "technical reference home",
+        "ownership and freshness framing"
+      ],
+      "adaptations": [
+        "Do not claim detailed layout review from incomplete extraction",
+        "Link existing docs",
+        "Use native properties only when needed"
+      ],
+      "verification": {
+        "checkedOn": "2026-12-11",
+        "method": "Official template page fetched; contents incomplete",
+        "visualInspection": false,
+        "runtimeTest": false
+      }
     },
     {
       "id": "document-quarto-report",
@@ -301,13 +637,32 @@
       "status": "candidate-reference",
       "source": "https://github.com/quarto-dev/quarto-gallery",
       "preview": "https://quarto-dev.github.io/quarto-gallery/articles/html/html.html",
-      "licenseEvidence": {"license": "MIT", "url": "https://raw.githubusercontent.com/quarto-dev/quarto-gallery/main/LICENSE", "scope": "Gallery source; assets/data and Quarto engine have separate terms", "verification": "primary-license-fetched"},
+      "licenseEvidence": {
+        "license": "MIT",
+        "url": "https://raw.githubusercontent.com/quarto-dev/quarto-gallery/main/LICENSE",
+        "scope": "Gallery source; assets/data and Quarto engine have separate terms",
+        "verification": "primary-license-fetched"
+      },
       "reusePolicy": "Use the report composition or a focused example source. A new report engine is optional.",
       "tone": "analytical and technical",
       "density": "medium",
-      "usefulElements": ["prose with evidence", "figures and tables", "code in context", "document hierarchy"],
-      "adaptations": ["Map Geist and current tokens", "Retain source attribution", "Inspect actual print/export layout"],
-      "verification": {"checkedOn": "2026-12-11", "method": "Primary HTML example, gallery and license fetched", "visualInspection": false, "runtimeTest": false}
+      "usefulElements": [
+        "prose with evidence",
+        "figures and tables",
+        "code in context",
+        "document hierarchy"
+      ],
+      "adaptations": [
+        "Map Geist and current tokens",
+        "Retain source attribution",
+        "Inspect actual print/export layout"
+      ],
+      "verification": {
+        "checkedOn": "2026-12-11",
+        "method": "Primary HTML example, gallery and license fetched",
+        "visualInspection": false,
+        "runtimeTest": false
+      }
     },
     {
       "id": "document-quarto-margin",
@@ -317,13 +672,31 @@
       "status": "candidate-reference",
       "source": "https://github.com/quarto-dev/quarto-gallery",
       "preview": "https://quarto-dev.github.io/quarto-gallery/page-layout/tufte.html",
-      "licenseEvidence": {"license": "MIT", "url": "https://raw.githubusercontent.com/quarto-dev/quarto-gallery/main/LICENSE", "scope": "Gallery source; assets/data and Quarto engine have separate terms", "verification": "primary-license-fetched"},
+      "licenseEvidence": {
+        "license": "MIT",
+        "url": "https://raw.githubusercontent.com/quarto-dev/quarto-gallery/main/LICENSE",
+        "scope": "Gallery source; assets/data and Quarto engine have separate terms",
+        "verification": "primary-license-fetched"
+      },
       "reusePolicy": "Second layout under the same Quarto-gallery source family; do not duplicate runtime dependencies.",
       "tone": "editorial analytical",
       "density": "medium-to-high",
-      "usefulElements": ["main evidence column", "margin notes and captions", "wide exhibits"],
-      "adaptations": ["Borrow layout without serif identity", "Preserve mobile reading order", "Keep essential content in main flow"],
-      "verification": {"checkedOn": "2026-12-11", "method": "Primary layout example and gallery license fetched", "visualInspection": false, "runtimeTest": false}
+      "usefulElements": [
+        "main evidence column",
+        "margin notes and captions",
+        "wide exhibits"
+      ],
+      "adaptations": [
+        "Borrow layout without serif identity",
+        "Preserve mobile reading order",
+        "Keep essential content in main flow"
+      ],
+      "verification": {
+        "checkedOn": "2026-12-11",
+        "method": "Primary layout example and gallery license fetched",
+        "visualInspection": false,
+        "runtimeTest": false
+      }
     },
     {
       "id": "document-typst-basic-report",
@@ -333,13 +706,31 @@
       "status": "candidate-reference",
       "source": "https://typst.app/universe/package/basic-report/",
       "preview": "https://typst.app/universe/package/basic-report/",
-      "licenseEvidence": {"license": "MIT", "url": "https://typst.app/universe/package/basic-report/", "scope": "Package page states MIT for basic-report version 0.5.0; dependencies and fonts separate", "verification": "primary-package-license-statement"},
+      "licenseEvidence": {
+        "license": "MIT",
+        "url": "https://typst.app/universe/package/basic-report/",
+        "scope": "Package page states MIT for basic-report version 0.5.0; dependencies and fonts separate",
+        "verification": "primary-package-license-statement"
+      },
       "reusePolicy": "Layout candidate only. Use existing Word/PDF tooling where sufficient; a new engine is optional.",
       "tone": "technical",
       "density": "medium",
-      "usefulElements": ["compact first page", "short manual", "optional report outline"],
-      "adaptations": ["Replace Vollkorn/Ubuntu and blue heading defaults", "Omit unnecessary title and contents pages", "Inspect pagination after font changes"],
-      "verification": {"checkedOn": "2026-12-11", "method": "Primary package description, defaults and license statement fetched", "visualInspection": false, "runtimeTest": false}
+      "usefulElements": [
+        "compact first page",
+        "short manual",
+        "optional report outline"
+      ],
+      "adaptations": [
+        "Replace Vollkorn/Ubuntu and blue heading defaults",
+        "Omit unnecessary title and contents pages",
+        "Inspect pagination after font changes"
+      ],
+      "verification": {
+        "checkedOn": "2026-12-11",
+        "method": "Primary package description, defaults and license statement fetched",
+        "visualInspection": false,
+        "runtimeTest": false
+      }
     },
     {
       "id": "document-madr-decisions",
@@ -349,13 +740,105 @@
       "status": "candidate-reference",
       "source": "https://github.com/adr/madr",
       "preview": "https://adr.github.io/madr/",
-      "licenseEvidence": {"license": "MIT OR CC0-1.0", "url": "https://github.com/adr/madr#license", "scope": "Repository explicitly states dual licensing; choose one license for copied material", "verification": "primary-repository-license-statement"},
+      "licenseEvidence": {
+        "license": "MIT OR CC0-1.0",
+        "url": "https://github.com/adr/madr#license",
+        "scope": "Repository explicitly states dual licensing; choose one license for copied material",
+        "verification": "primary-repository-license-statement"
+      },
       "reusePolicy": "A focused text template is reusable. The local decision memo is an original candidate, not an upstream source copy.",
       "tone": "direct technical decision",
       "density": "compact",
-      "usefulElements": ["context", "decision", "consequences", "minimal and full variants"],
-      "adaptations": ["Use the short form when sufficient", "Match existing naming", "Do not adopt padded numbering as decoration"],
-      "verification": {"checkedOn": "2026-12-11", "method": "Primary repository description and license statement fetched", "visualInspection": false, "runtimeTest": false}
+      "usefulElements": [
+        "context",
+        "decision",
+        "consequences",
+        "minimal and full variants"
+      ],
+      "adaptations": [
+        "Use the short form when sufficient",
+        "Match existing naming",
+        "Do not adopt padded numbering as decoration"
+      ],
+      "verification": {
+        "checkedOn": "2026-12-11",
+        "method": "Primary repository description and license statement fetched",
+        "visualInspection": false,
+        "runtimeTest": false
+      }
+    },
+    {
+      "id": "web-orbit-cards-hero",
+      "category": "web",
+      "type": "animated-hero-template",
+      "title": "Orbit Hero",
+      "status": "user-selected-reference",
+      "source": "https://21st.dev/@floodesign/components/orbit-cards-hero",
+      "preview": "https://21st.dev/@floodesign/components/orbit-cards-hero",
+      "author": "@floodesign",
+      "licenseEvidence": {
+        "license": "MIT",
+        "url": "https://21st.dev/@floodesign/components/orbit-cards-hero",
+        "scope": "Component code as listed by publisher; media and preview redistribution rights separate",
+        "verification": "publisher-component-page"
+      },
+      "reusePolicy": "Retrieve original code and prompt from the credited source or the user's original private intake. Preserve the reference as supplied; adapt only when a future project requests it. No public copy of embedded media or screenshot.",
+      "tone": "editorial, minimal, cinematic",
+      "density": "low-to-medium",
+      "usefulElements": [
+        "central visual anchor",
+        "slow 3D orbital movement",
+        "floating peripheral cards",
+        "layered depth",
+        "centered headline and calls to action"
+      ],
+      "tags": [
+        "hero",
+        "landing-page",
+        "animation",
+        "orbit",
+        "3d-css",
+        "floating-cards",
+        "central-focus",
+        "portrait",
+        "editorial"
+      ],
+      "technical": {
+        "component": "OrbitHero",
+        "filename": "orbit-cards-hero.tsx",
+        "stack": [
+          "React",
+          "TypeScript",
+          "CSS",
+          "shadcn/Tailwind host structure in original prompt"
+        ],
+        "animation": "CSS transforms and requestAnimationFrame; default full revolution 46 seconds",
+        "props": [
+          "brand",
+          "titleLine1",
+          "titleLine2",
+          "subtitle",
+          "primaryCta",
+          "secondaryCta",
+          "ringSeconds",
+          "className"
+        ],
+        "media": "Original includes embedded and external assets; verify individual rights before deployment."
+      },
+      "userSelectionRationale": "Dynamic surrounding cards without losing the central focus.",
+      "adaptations": [],
+      "verification": {
+        "checkedOn": "2026-12-11",
+        "method": "Publisher component page and user-supplied source/prompt/screenshot inspected",
+        "visualInspection": true,
+        "runtimeTest": false
+      },
+      "originalIntake": {
+        "code": "User-provided orbit-cards-hero source",
+        "prompt": "User-provided integration prompt with demo",
+        "screenshot": "User-provided screenshot",
+        "storage": "Original attachments retained outside public repository; no changes made."
+      }
     }
   ]
 }
