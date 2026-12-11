@@ -4,7 +4,7 @@ This library expands choices across the five existing output categories. New ent
 
 Open the [local specimen gallery](../templates/examples/index.html) in a browser to compare six compositions. It uses no network scripts, fonts or third-party media. Geist is the working font name with a system fallback. The page labels illustrative data and implements only local preview controls.
 
-The [machine-readable catalogue](catalogue.json) contains 22 records: four existing baselines and 18 candidates. Every record includes a source, preview, license evidence, reuse policy, useful elements, adaptation notes, tone, density and verification date. Source checks were performed on 2026-12-11. Linked upstream pages have not been visually or runtime tested in this intake.
+The [machine-readable catalogue](catalogue.json) contains 23 records: four existing baselines, 18 candidates and one user-selected animated hero reference. Every record includes a source, preview, license evidence, reuse policy, useful elements, adaptation notes, tone, density and verification date. Source checks were performed on 2026-12-11. Linked upstream pages have not been visually or runtime tested in this intake.
 
 ## Choose by the output
 
@@ -42,3 +42,7 @@ Source links show upstream work. The local gallery uses original HTML/CSS and fa
 MIT/ISC/BSD permissions for software do not automatically cover external media, data or hosted notebooks. Notion Marketplace templates and the D3 notebook remain link-only here because redistribution rights were not verified. If source is later imported, select the required files, pin the revision and preserve the applicable license and attribution.
 
 Candidate specimens follow the recorded light-only white/neutral direction and default lime accent. They do not resolve pending global typography, spacing, status-color or chart rules. Root [DESIGN.md](https://github.com/shayanhaider-pdf/personal-design-system/blob/main/DESIGN.md) and [tokens.json](https://github.com/shayanhaider-pdf/personal-design-system/blob/main/tokens.json) remain authoritative.
+
+## User-selected web component references
+
+- [Orbit Hero by @floodesign](https://21st.dev/@floodesign/components/orbit-cards-hero) (`web-orbit-cards-hero`): animated cards around a stable focal point. Retrieve the original source and integration prompt when needed. The supplied originals remain unadapted; the public catalogue does not mirror preview media or media-containing source. Code is listed as MIT; check asset rights separately. No global tokens or design rules are changed.
