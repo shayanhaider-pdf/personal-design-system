@@ -4,7 +4,7 @@ This library expands choices across the five existing output categories. New ent
 
 Open the [local specimen gallery](../templates/examples/index.html) in a browser to compare six compositions. It uses no network scripts, fonts or third-party media. Geist is the working font name with a system fallback. The page labels illustrative data and implements only local preview controls.
 
-The [machine-readable catalogue](catalogue.json) contains 23 records: four existing baselines, 18 candidates and one user-selected animated hero reference. Every record includes a source, preview, license evidence, reuse policy, useful elements, adaptation notes, tone, density and verification date. Source checks were performed on 2026-12-11. Linked upstream pages have not been visually or runtime tested in this intake.
+The [machine-readable catalogue](catalogue.json) contains 27 records: four existing baselines, 18 candidates and five user-selected web references. Every record includes a source, preview, license evidence, reuse policy, useful elements, adaptation notes, tone, density and verification date. Source checks were performed on 2026-12-11. Linked upstream pages have not been visually or runtime tested in this intake.
 
 ## Choose by the output
 
@@ -46,3 +46,16 @@ Candidate specimens follow the recorded light-only white/neutral direction and d
 ## User-selected web component references
 
 - [Orbit Hero by @floodesign](https://21st.dev/@floodesign/components/orbit-cards-hero) (`web-orbit-cards-hero`): animated cards around a stable focal point. Retrieve the original source and integration prompt when needed. The supplied originals remain unadapted; the public catalogue does not mirror preview media or media-containing source. Code is listed as MIT; check asset rights separately. No global tokens or design rules are changed.
+
+## User-selected full-page web templates
+
+These four original packages are classified by page purpose and reusable interaction patterns, rather than treated as global design rules. All are credited to Kedhareswer Naidu; MIT code licensing is declared in the supplied documentation. Preserve the supplied ZIPs, examples and documentation without modification.
+
+| Subcategory | Template | Reusable patterns |
+| --- | --- | --- |
+| Product & e-commerce / scroll storytelling | [Alto Coffee](https://kedhar-components.pages.dev/#alto-coffee-template) | Environmental transitions, geographic origins, parallax product cards, product demonstrations, commerce UI |
+| Events & conferences / registration | [Onward Summit](https://kedhar-components.pages.dev/#onward-summit-template) | Pointer-responsive glyphs, role-specific content, agenda filters, calendar export, registration |
+| Portfolios & creative showcases / motion storytelling | [Glyph Fan Motion](https://kedhar-components.pages.dev/#glyph-fan-motion-template) | Icon-to-letter reveal, scatter and fan, scroll scenes, kinetic typography, testimonials |
+| SaaS & fintech / live product demonstrations | [Teal Treasury](https://kedhar-components.pages.dev/#teal-treasury-landing) | Interactive dashboard hero, feature morphs, charts, calculators and pricing |
+
+For exact versions, consult `originalIntake` in `catalogue.json` and retrieve the original ZIPs from the owner's private ChatGPT Library under `Personal Design System/Original Web Templates`. Each original archive has a SHA-256 checksum. The public repository records the catalogue, not the original ZIP bytes. Future agents may adapt the templates to a requested target format; no original styles, code or design tokens are changed by this intake. External media rights and dependencies must be checked before deploying; default product, registration and financial interactions are illustrative. Archive integrity was checked, but live previews and builds were not run.
