@@ -1,0 +1,505 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Cross-output design specimens</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #fff;
+      --ink: #171717;
+      --muted: #5d5d5d;
+      --line: #dfdfdf;
+      --soft: #f5f5f5;
+      --wash: #fafafa;
+      --lime: #b7ee51;
+      --lime-ink: #24350b;
+      --radius: .45rem;
+      font-family: Geist, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+      color: var(--ink);
+      background: var(--wash);
+      font-synthesis: none;
+    }
+    * { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+    body { margin: 0; font-size: 15px; line-height: 1.55; }
+    button, input, select { font: inherit; }
+    button, a, input, select { -webkit-tap-highlight-color: transparent; }
+    button { cursor: pointer; }
+    a { color: inherit; text-underline-offset: .2em; text-decoration-thickness: 1px; }
+    a:hover { text-decoration-thickness: 2px; }
+    :focus-visible { outline: 3px solid #416d08; outline-offset: 3px; }
+    h1, h2, h3, h4, p, ul, ol, figure { margin-top: 0; }
+    h1, h2, h3, h4 { line-height: 1.18; letter-spacing: -.035em; font-weight: 600; }
+    h1 { font-size: clamp(28px, 3.2vw, 40px); margin-bottom: 12px; }
+    h2 { font-size: 24px; }
+    h3 { font-size: 20px; }
+    h4 { font-size: 16px; }
+    p { margin-bottom: 16px; }
+    small { font-size: 12px; }
+    code, pre { font-family: "Geist Mono", ui-monospace, SFMono-Regular, Consolas, monospace; }
+    code { font-size: .88em; }
+    pre { max-width: 100%; overflow-x: auto; margin: 22px 0; padding: 18px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--wash); font-size: 12px; line-height: 1.7; }
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+    .skip { position: absolute; left: 16px; top: -80px; padding: 10px 16px; background: var(--ink); color: #fff; z-index: 20; }
+    .skip:focus { top: 12px; }
+    .gallery { width: min(1240px, calc(100% - 64px)); margin: 0 auto; padding: 44px 0 64px; }
+    .gallery-intro { max-width: 840px; }
+    .gallery-intro p { color: var(--muted); font-size: 16px; }
+    .gallery-intro .review-note { font-size: 13px; max-width: 730px; }
+    .view-controls { display: flex; flex-wrap: wrap; gap: 7px; padding: 14px 0 24px; }
+    .view-controls button { border: 1px solid var(--line); border-radius: var(--radius); padding: 9px 14px; background: #fff; color: var(--ink); line-height: 1.25; }
+    .view-controls button:hover { border-color: #888; }
+    .view-controls button[aria-pressed="true"] { background: var(--lime); border-color: var(--lime); color: var(--lime-ink); font-weight: 600; }
+    .specimen { margin-bottom: 38px; }
+    .specimen-heading { display: flex; gap: 20px; align-items: baseline; justify-content: space-between; margin-bottom: 12px; }
+    .specimen-heading h2 { margin: 0; font-size: 18px; letter-spacing: -.015em; }
+    .specimen-heading p { color: var(--muted); margin: 0; font-size: 13px; }
+    .surface { border: 1px solid #d5d5d5; border-radius: 10px; background: var(--paper); overflow: hidden; }
+    .source-note { margin: 11px 0 0; color: var(--muted); font-size: 12px; }
+    .quiet { color: var(--muted); }
+    .inline-list { padding-left: 20px; }
+    .inline-list li + li { margin-top: 8px; }
+    .rule { border: 0; border-top: 1px solid var(--line); margin: 25px 0; }
+    .button-link, .local-action { display: inline-flex; align-items: center; justify-content: center; padding: 9px 13px; border: 1px solid var(--line); border-radius: var(--radius); background: #fff; text-decoration: none; line-height: 1.3; }
+    .button-link:hover, .local-action:hover { background: var(--soft); }
+    .button-link.primary { background: var(--lime); border-color: var(--lime); color: var(--lime-ink); font-weight: 600; }
+    .text-link { padding: 0; background: none; border: 0; text-decoration: underline; text-underline-offset: .2em; color: var(--ink); }
+    .app-bar { min-height: 57px; display: flex; gap: 20px; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--line); padding: 14px 22px; }
+    .app-name { font-weight: 600; letter-spacing: -.025em; }
+    .app-bar nav { display: flex; gap: 22px; flex-wrap: wrap; font-size: 13px; }
+    .app-bar nav a { color: var(--muted); }
+    /* Documentation: three useful reading regions rather than repeated cards. */
+    .docs-layout { display: grid; grid-template-columns: 190px minmax(0,1fr) 165px; }
+    .docs-sidebar { padding: 28px 20px; border-right: 1px solid var(--line); font-size: 13px; }
+    .docs-sidebar p { margin-bottom: 12px; font-weight: 600; }
+    .docs-sidebar a { display: block; margin: 3px -8px; padding: 7px 8px; text-decoration: none; color: var(--muted); border-radius: 5px; }
+    .docs-sidebar a.current { background: var(--soft); color: var(--ink); font-weight: 600; }
+    .docs-article { padding: 36px 36px 40px; min-width: 0; }
+    .docs-article h3 { font-size: clamp(25px, 3vw, 32px); margin-bottom: 15px; max-width: 550px; }
+    .docs-article h4 { margin: 30px 0 12px; }
+    .docs-article p, .docs-article li { max-width: 640px; }
+    .docs-article .lead { color: var(--muted); font-size: 16px; }
+    .docs-toc { padding: 34px 18px 24px 0; font-size: 12px; }
+    .docs-toc p { font-weight: 600; margin-bottom: 12px; }
+    .docs-toc a { display: block; border-left: 1px solid var(--line); padding: 5px 0 5px 12px; text-decoration: none; color: var(--muted); }
+    .useful-note { padding-left: 16px; border-left: 3px solid var(--lime); color: var(--muted); }
+    /* Settings: labels and controls in a calm, aligned task surface. */
+    .settings-layout { display: grid; grid-template-columns: 180px minmax(0,1fr); min-height: 525px; }
+    .settings-nav { padding: 32px 20px; border-right: 1px solid var(--line); }
+    .settings-nav p { font-size: 13px; margin-bottom: 10px; font-weight: 600; }
+    .settings-nav a { display: block; padding: 8px 10px; margin: 0 -10px; color: var(--muted); font-size: 13px; text-decoration: none; }
+    .settings-nav a.current { color: var(--ink); background: var(--soft); border-radius: 5px; font-weight: 600; }
+    .settings-body { padding: 36px 42px; max-width: 850px; width: 100%; }
+    .settings-body h3 { font-size: 28px; margin-bottom: 10px; }
+    .settings-body > p { font-size: 14px; color: var(--muted); }
+    fieldset { border: 0; padding: 0; margin: 0; min-width: 0; }
+    legend { padding: 0; font-weight: 600; font-size: 15px; margin-bottom: 2px; }
+    .field-row { display: grid; grid-template-columns: minmax(0,1fr) 205px; gap: 25px; padding: 23px 0; border-bottom: 1px solid var(--line); align-items: center; }
+    .field-row label { display: block; font-size: 14px; font-weight: 500; }
+    .field-row .field-help { color: var(--muted); font-size: 12px; margin: 4px 0 0; max-width: 340px; }
+    input[type="text"], select { width: 100%; min-height: 39px; padding: 7px 11px; border-radius: 6px; border: 1px solid #bdbdbd; background: #fff; color: var(--ink); }
+    .checkbox-control { display: flex; gap: 10px; align-items: center; justify-content: flex-start; font-size: 13px; }
+    input[type="checkbox"] { width: 18px; height: 18px; margin: 0; accent-color: #4c6a19; flex-shrink: 0; }
+    .preview-table { margin-top: 24px; }
+    .preview-title { display: flex; align-items: baseline; gap: 12px; justify-content: space-between; }
+    .preview-title h4 { margin-bottom: 10px; }
+    #settings-status { font-size: 12px; color: var(--muted); margin: 0; }
+    table { border-collapse: collapse; width: 100%; font-size: 13px; font-variant-numeric: tabular-nums; }
+    caption { text-align: left; color: var(--muted); padding-bottom: 10px; font-size: 12px; }
+    th { font-weight: 500; color: var(--muted); }
+    th, td { padding: 11px 0; text-align: left; border-bottom: 1px solid var(--line); }
+    th + th, td + td { padding-left: 18px; }
+    .number { text-align: right; }
+    #density-preview[data-density="compact"] th, #density-preview[data-density="compact"] td { padding-top: 7px; padding-bottom: 7px; }
+    /* Copilot: a persistent task region next to a review conversation. */
+    .copilot-grid { display: grid; grid-template-columns: minmax(0,1.3fr) minmax(0,1fr); min-height: 520px; }
+    .task-workspace { padding: 34px; min-width: 0; }
+    .task-workspace h3 { font-size: 27px; margin-bottom: 12px; }
+    .task-workspace > p { color: var(--muted); max-width: 440px; font-size: 14px; }
+    .spec-lines { margin: 28px 0; }
+    .spec-lines div { display: grid; grid-template-columns: 110px 1fr; gap: 15px; padding: 12px 0; border-top: 1px solid var(--line); font-size: 13px; }
+    .spec-lines dt { color: var(--muted); }
+    .spec-lines dd { margin: 0; }
+    .task-workspace .proposed-text { background: var(--wash); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px; font-size: 14px; }
+    .proposed-text p:last-child { margin-bottom: 0; }
+    .chat-pane { background: var(--wash); border-left: 1px solid var(--line); padding: 27px 25px; }
+    .chat-pane h3 { font-size: 17px; margin-bottom: 24px; }
+    .chat-question { margin: 0 0 24px 32px; border: 1px solid var(--line); padding: 13px 15px; border-radius: 9px; background: #fff; font-size: 13px; }
+    .chat-answer { font-size: 14px; padding: 0 4px; }
+    .chat-answer p { margin-bottom: 14px; }
+    .chat-answer ul { padding-left: 20px; }
+    .suggestion-controls { display: flex; gap: 7px; flex-wrap: wrap; margin-top: 24px; }
+    .suggestion-controls button { background: #fff; border: 1px solid #bcbcbc; border-radius: 6px; padding: 8px 10px; font-size: 12px; }
+    .suggestion-controls button[aria-pressed="true"] { border-color: #333; font-weight: 600; }
+    .chat-pane .demo-explanation { font-size: 12px; color: var(--muted); margin-top: 20px; }
+    /* Landing: larger type, generous main proposition, then a useful workflow. */
+    .landing-nav { padding: 22px 36px; display: flex; justify-content: space-between; align-items: center; gap: 25px; }
+    .landing-nav nav { display: flex; gap: 24px; font-size: 13px; flex-wrap: wrap; }
+    .landing-nav nav a { text-decoration: none; }
+    .landing-hero { padding: 42px 54px 48px; display: grid; grid-template-columns: minmax(0,1.1fr) minmax(0,1fr); gap: 58px; align-items: center; }
+    .landing-hero h3 { font-size: clamp(35px, 4vw, 51px); line-height: 1.08; margin-bottom: 22px; max-width: 500px; letter-spacing: -.045em; }
+    .landing-hero > div > p { font-size: 16px; line-height: 1.65; color: var(--muted); max-width: 430px; margin-bottom: 25px; }
+    .landing-actions { display: flex; gap: 15px; align-items: center; flex-wrap: wrap; }
+    .landing-example { padding: 24px; background: var(--wash); border: 1px solid var(--line); border-radius: 10px; transform: rotate(-1deg); }
+    .landing-example h4 { font-size: 17px; margin-bottom: 18px; }
+    .workflow-line { display: grid; grid-template-columns: 24px 1fr; column-gap: 12px; align-items: start; }
+    .workflow-line .step-number { width: 23px; height: 23px; border-radius: 50%; display: grid; place-content: center; border: 1px solid #999; font-size: 12px; margin-top: 1px; }
+    .workflow-line + .workflow-line { margin-top: 18px; }
+    .workflow-line:last-child .step-number { background: var(--lime); border-color: var(--lime); }
+    .workflow-line p { margin: 0; font-size: 13px; }
+    .workflow-line p span { display: block; color: var(--muted); margin-top: 3px; font-size: 12px; }
+    .landing-details { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 30px; border-top: 1px solid var(--line); margin: 0 54px; padding: 30px 0 34px; }
+    .landing-details h4 { margin-bottom: 10px; }
+    .landing-details p { color: var(--muted); font-size: 13px; margin: 0; }
+    /* Report: one narrative column, evidence, and a useful methods margin. */
+    .report-page { padding: 39px 44px 35px; }
+    .report-page > h3 { font-size: clamp(26px,3vw,35px); max-width: 800px; margin-bottom: 14px; }
+    .report-intro { max-width: 780px; color: var(--muted); font-size: 15px; }
+    .report-layout { display: grid; grid-template-columns: minmax(0,1fr) 220px; gap: 35px; margin-top: 28px; }
+    .report-evidence { min-width: 0; }
+    .report-evidence figure { margin: 0 0 23px; }
+    .chart-scroll { overflow-x: auto; }
+    .report-evidence svg { display: block; width: 100%; height: auto; max-width: 680px; }
+    .report-evidence svg text { fill: var(--muted); font-family: Geist, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; font-size: 12px; }
+    .report-evidence svg .series-label { fill: var(--ink); font-size: 13px; font-weight: 600; }
+    figcaption { color: var(--muted); font-size: 12px; margin-top: 8px; }
+    .report-notes { border-left: 1px solid var(--line); padding-left: 22px; font-size: 12px; color: var(--muted); }
+    .report-notes h4 { color: var(--ink); font-size: 14px; margin-bottom: 10px; letter-spacing: -.015em; }
+    .report-notes h4:not(:first-child) { margin-top: 24px; }
+    .report-conclusion { margin-top: 24px; padding-top: 22px; border-top: 1px solid var(--line); }
+    .report-conclusion h4 { margin-bottom: 10px; }
+    .report-conclusion p { font-size: 14px; margin-bottom: 0; }
+    /* Memo: a compact, printable page with a recommendation before detail. */
+    .memo-backdrop { background: #f1f1f1; padding: 30px 20px; }
+    .memo-page { background: #fff; max-width: 800px; margin: 0 auto; padding: 38px 48px 42px; border: 1px solid #d7d7d7; }
+    .memo-page h3 { font-size: 31px; max-width: 620px; margin-bottom: 15px; }
+    .memo-meta { display: flex; gap: 24px; flex-wrap: wrap; font-size: 12px; color: var(--muted); padding-bottom: 20px; border-bottom: 1px solid var(--line); margin-bottom: 25px; }
+    .memo-recommendation { padding-left: 17px; border-left: 3px solid var(--lime); font-size: 17px; line-height: 1.55; margin: 0 0 28px; }
+    .memo-page h4 { margin-bottom: 11px; margin-top: 25px; }
+    .memo-page p, .memo-page li { font-size: 14px; }
+    .memo-page table { font-size: 12px; margin: 17px 0; }
+    .memo-page th, .memo-page td { vertical-align: top; }
+    .memo-page td:first-child { font-weight: 500; width: 27%; }
+    .memo-page .memo-next { padding-top: 18px; margin-top: 26px; border-top: 1px solid var(--line); }
+    @media (max-width: 1000px) {
+      .docs-layout { grid-template-columns: 165px minmax(0,1fr); }
+      .docs-toc { display: none; }
+      .landing-hero { gap: 30px; padding-left: 35px; padding-right: 35px; }
+      .landing-details { margin: 0 35px; }
+      .report-layout { grid-template-columns: minmax(0,1fr) 180px; gap: 22px; }
+      .settings-body { padding: 30px; }
+    }
+    @media (max-width: 760px) {
+      .gallery { width: calc(100% - 32px); padding-top: 28px; }
+      .gallery-intro p { font-size: 14px; }
+      .view-controls { gap: 6px; padding-bottom: 20px; }
+      .view-controls button { padding: 9px 11px; font-size: 13px; }
+      .specimen-heading { align-items: start; flex-direction: column; gap: 5px; }
+      .surface { border-radius: 8px; }
+      .app-bar { padding: 13px 18px; gap: 12px; align-items: start; }
+      .app-bar nav { gap: 12px; font-size: 12px; }
+      .docs-layout, .settings-layout { grid-template-columns: 1fr; }
+      .docs-sidebar { padding: 15px 20px; border-right: 0; border-bottom: 1px solid var(--line); display: flex; gap: 5px 16px; flex-wrap: wrap; }
+      .docs-sidebar p { width: 100%; margin-bottom: 0; }
+      .docs-sidebar a { display: inline-block; margin: 0; padding: 4px 0; }
+      .docs-sidebar a.current { background: none; text-decoration: underline; }
+      .docs-article { padding: 25px 23px; }
+      .settings-nav { padding: 16px 23px; border-right: 0; border-bottom: 1px solid var(--line); display: flex; gap: 18px; align-items: center; }
+      .settings-nav p { margin: 0; }
+      .settings-nav a { margin: 0; padding: 5px 0; }
+      .settings-nav a.current { background: none; }
+      .settings-body { padding: 25px 23px; }
+      .field-row { grid-template-columns: 1fr; gap: 12px; padding: 18px 0; }
+      .field-row input[type="text"], .field-row select { max-width: 360px; }
+      .preview-title { flex-direction: column; gap: 0; margin-bottom: 12px; }
+      .copilot-grid { grid-template-columns: 1fr; }
+      .task-workspace { padding: 25px 23px; }
+      .chat-pane { border-left: 0; border-top: 1px solid var(--line); padding: 25px 23px; }
+      .landing-nav { padding: 20px 24px; align-items: start; }
+      .landing-nav nav { gap: 15px; font-size: 12px; }
+      .landing-hero { grid-template-columns: 1fr; padding: 25px 25px 32px; gap: 32px; }
+      .landing-hero h3 { max-width: 520px; }
+      .landing-hero > div > p { max-width: 560px; }
+      .landing-example { transform: none; }
+      .landing-details { grid-template-columns: 1fr; gap: 23px; margin: 0 25px; padding-top: 25px; }
+      .report-page { padding: 27px 23px; }
+      .report-evidence svg { min-width: 520px; }
+      .report-layout { grid-template-columns: 1fr; gap: 24px; }
+      .report-notes { border-left: 0; border-top: 1px solid var(--line); padding: 20px 0 0; display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+      .report-notes h4:not(:first-child) { margin-top: 0; }
+      .report-notes p { margin: 0; }
+      .memo-backdrop { padding: 12px; }
+      .memo-page { padding: 26px 23px; }
+      .memo-page h3 { font-size: 27px; }
+      .memo-meta { gap: 6px 20px; }
+      .memo-recommendation { font-size: 16px; }
+      .memo-page th + th, .memo-page td + td { padding-left: 12px; }
+    }
+    @media (max-width: 420px) {
+      .gallery { width: calc(100% - 24px); }
+      .app-bar { flex-direction: column; }
+      .report-notes { grid-template-columns: 1fr; }
+      .landing-nav { flex-wrap: wrap; gap: 14px; }
+      .spec-lines div { grid-template-columns: 85px 1fr; }
+      .memo-backdrop { padding: 7px; }
+      .memo-page { padding: 23px 17px; }
+      .memo-page table { font-size: 11px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+    }
+    @media print {
+      body { background: #fff; }
+      .gallery { width: 100%; padding: 0; }
+      .gallery-intro, .view-controls, .specimen-heading, .source-note, .skip { display: none; }
+      .surface { border: 0; }
+      .memo-backdrop { padding: 0; background: #fff; }
+      .memo-page { border: 0; padding: 0; }
+      .report-page { padding: 0; }
+      .report-layout { grid-template-columns: minmax(0,1fr) 180px; }
+      tr, figure, .report-notes { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#specimen-region">Skip to specimens</a>
+  <main class="gallery">
+    <header class="gallery-intro">
+      <h1>Choose an output composition</h1>
+      <p>Six ways to organize useful content, from a product interface to a short decision. Compare the structure, tone and density you want to reuse.</p>
+      <p class="review-note">Original candidate specimens. All content and data are illustrative. Compact sizing, spacing and layouts are proposals; approved design rules and tokens remain unchanged.</p>
+    </header>
+    <div class="view-controls" role="group" aria-label="Choose a specimen">
+      <button type="button" data-view="docs" aria-pressed="true">Documentation</button>
+      <button type="button" data-view="settings" aria-pressed="false">Settings</button>
+      <button type="button" data-view="copilot" aria-pressed="false">AI workspace</button>
+      <button type="button" data-view="landing" aria-pressed="false">Product page</button>
+      <button type="button" data-view="report" aria-pressed="false">Evidence report</button>
+      <button type="button" data-view="memo" aria-pressed="false">Decision memo</button>
+    </div>
+    <p id="selection-status" class="sr-only" aria-live="polite"></p>
+    <noscript><p>JavaScript is off. All six specimens are shown below; view switching and local preview controls are unavailable.</p></noscript>
+
+    <div id="specimen-region">
+      <section id="docs" class="specimen" aria-labelledby="docs-label" data-specimen="docs">
+        <div class="specimen-heading"><h2 id="docs-label">Documentation</h2><p>Explanatory tone · Reading column with useful navigation</p></div>
+        <div class="surface">
+          <div class="app-bar"><span class="app-name">Build notes</span><nav aria-label="Documentation sample links"><a href="#docs-readiness">Readiness</a><a href="#docs-verification">Verification</a></nav></div>
+          <div class="docs-layout">
+            <nav class="docs-sidebar" aria-label="Guide sections"><p>Delivery guide</p><a class="current" href="#docs-article-title">Prepare for review</a><a href="#docs-readiness">Check the content</a><a href="#docs-verification">Verify the result</a></nav>
+            <article class="docs-article">
+              <h3 id="docs-article-title">Prepare an artifact for review</h3>
+              <p class="lead">Give the reviewer a working result, a clear question and enough evidence to assess the change.</p>
+              <p>A useful handoff makes the outcome easy to inspect. Start with the problem the artifact solves and link the exact preview or file the reviewer should open.</p>
+              <h4 id="docs-readiness">Check the content</h4>
+              <ol class="inline-list"><li>Use the approved design rules and mark new choices as proposals.</li><li>Replace sample content with the intended inputs.</li><li>Remove sections that repeat information already visible.</li></ol>
+              <pre><code>review/
+  preview.html
+  source-links.md
+  verification.md</code></pre>
+              <h4 id="docs-verification">Verify the result</h4>
+              <p>Open the result at its intended size. Check content fitting, keyboard access and the task's important success and failure states.</p>
+              <p class="useful-note">Record what was checked. A source link alone does not establish that the implementation works.</p>
+            </article>
+            <nav class="docs-toc" aria-label="On this page"><p>On this page</p><a href="#docs-readiness">Check the content</a><a href="#docs-verification">Verify the result</a></nav>
+          </div>
+        </div>
+        <p class="source-note">Structure reference: <a href="https://starlight.astro.build/">Starlight documentation</a>. Original specimen; no Starlight source or runtime included.</p>
+      </section>
+
+      <section id="settings" class="specimen" aria-labelledby="settings-label" data-specimen="settings">
+        <div class="specimen-heading"><h2 id="settings-label">Settings</h2><p>Plain task language · Grouped controls with a local preview</p></div>
+        <div class="surface">
+          <div class="settings-layout">
+            <nav class="settings-nav" aria-label="Settings sample navigation"><p>Workspace</p><a class="current" href="#settings-title">Display</a><a href="#settings-preview">Preview</a></nav>
+            <div class="settings-body">
+              <h3 id="settings-title">Display preferences</h3>
+              <p>These controls change the example below in this browser session. They do not save account settings.</p>
+              <form id="settings-form">
+                <fieldset>
+                  <legend>Table appearance</legend>
+                  <div class="field-row"><div><label for="preview-name">Preview heading</label><p class="field-help" id="preview-name-help">Use a short description of the work being shown.</p></div><input id="preview-name" type="text" value="Review queue" maxlength="60" aria-describedby="preview-name-help"></div>
+                  <div class="field-row"><div><label for="row-density">Row density</label><p class="field-help" id="row-density-help">Choose how much breathing room the rows need.</p></div><select id="row-density" aria-describedby="row-density-help"><option value="comfortable">Comfortable</option><option value="compact">Compact</option></select></div>
+                  <div class="field-row"><div><label for="show-context">Table context</label><p class="field-help" id="show-context-help">Keep the source and meaning close to the data.</p></div><div class="checkbox-control"><input id="show-context" type="checkbox" checked aria-describedby="show-context-help"><span>Show the caption</span></div></div>
+                </fieldset>
+              </form>
+              <div id="settings-preview" class="preview-table">
+                <div class="preview-title"><h4 id="preview-heading">Review queue</h4><p id="settings-status" aria-live="polite">Comfortable rows</p></div>
+                <table id="density-preview" data-density="comfortable"><caption id="density-caption">Illustrative items awaiting a review decision.</caption><thead><tr><th scope="col">Artifact</th><th scope="col">Owner</th><th scope="col" class="number">Items</th></tr></thead><tbody><tr><td>Workflow guide</td><td>Design</td><td class="number">4</td></tr><tr><td>Report layout</td><td>Analytics</td><td class="number">2</td></tr><tr><td>Form behavior</td><td>Product</td><td class="number">3</td></tr></tbody></table>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="source-note">Pattern reference: <a href="https://ui.shadcn.com/docs/components/field">shadcn Field</a>. Original native HTML controls; no UI package included.</p>
+      </section>
+
+      <section id="copilot" class="specimen" aria-labelledby="copilot-label" data-specimen="copilot">
+        <div class="specimen-heading"><h2 id="copilot-label">AI workspace</h2><p>Functional tone · Task content beside a review conversation</p></div>
+        <div class="surface">
+          <div class="app-bar"><span class="app-name">Product brief</span><span class="quiet"><small>Illustrative review workspace</small></span></div>
+          <div class="copilot-grid">
+            <article class="task-workspace">
+              <h3>Make review readiness visible</h3><p>Help a contributor see what must be checked before handing an artifact to a reviewer.</p>
+              <dl class="spec-lines"><div><dt>User</dt><dd>A contributor preparing a handoff</dd></div><div><dt>Outcome</dt><dd>A reviewable artifact with linked evidence</dd></div><div><dt>Constraint</dt><dd>Use the existing project and task system</dd></div></dl>
+              <h4>Proposed acceptance criterion</h4>
+              <div class="proposed-text" id="copilot-proposal" aria-live="polite"><p>When an artifact is marked ready, the contributor can link the preview and identify the checks already completed.</p></div>
+              <p class="quiet" style="font-size:12px;margin:17px 0 0">The text changes only when you choose one of the prepared examples.</p>
+            </article>
+            <aside class="chat-pane" aria-label="Illustrative assistant conversation">
+              <h3>Review the brief</h3>
+              <p class="chat-question">What would make this criterion easier to verify?</p>
+              <div class="chat-answer" id="copilot-answer"><p>Make the trigger and expected result observable:</p><ul><li>Name the action that marks the artifact ready.</li><li>Require a working preview link.</li><li>Show the completed checks beside the handoff.</li></ul></div>
+              <div class="suggestion-controls" role="group" aria-label="Prepared criterion examples"><button type="button" data-suggestion="readiness" aria-pressed="true">Review readiness</button><button type="button" data-suggestion="failure" aria-pressed="false">Missing preview</button></div>
+              <p class="demo-explanation">Static demonstration. These buttons switch prepared content; no message is sent and no AI service is called.</p>
+            </aside>
+          </div>
+        </div>
+        <p class="source-note">Interaction references: assistant-ui <a href="https://www.assistant-ui.com/examples/form-demo">form copilot</a> and <a href="https://www.assistant-ui.com/examples/artifacts">artifacts</a>. Original specimen with no AI backend.</p>
+      </section>
+
+      <section id="landing" class="specimen" aria-labelledby="landing-label" data-specimen="landing">
+        <div class="specimen-heading"><h2 id="landing-label">Product page</h2><p>Direct product tone · A clear proposition and a meaningful process</p></div>
+        <div class="surface">
+          <div class="landing-nav"><span class="app-name">Reviewroom</span><nav aria-label="Product example sections"><a href="#landing-workflow">How it works</a><a href="#landing-details">What you get</a></nav></div>
+          <div class="landing-hero">
+            <div><h3>Turn a draft into a clear next decision.</h3><p>Keep the artifact, its evidence and the review question together so the next person can move the work forward.</p><div class="landing-actions"><a class="button-link primary" href="#landing-workflow">Explore the workflow</a><a href="#landing-details">See what is included</a></div></div>
+            <div class="landing-example" id="landing-workflow"><h4>A useful handoff in three steps</h4><div class="workflow-line"><span class="step-number" aria-hidden="true">1</span><p>Choose the result<span>Link the artifact the reviewer should open.</span></p></div><div class="workflow-line"><span class="step-number" aria-hidden="true">2</span><p>Add the evidence<span>Show the checks and relevant sources.</span></p></div><div class="workflow-line"><span class="step-number" aria-hidden="true">3</span><p>Ask for a decision<span>Make the requested choice explicit.</span></p></div></div>
+          </div>
+          <div class="landing-details" id="landing-details"><section><h4>The work in context</h4><p>Start with the problem and the intended result, so the preview has a purpose.</p></section><section><h4>Evidence close by</h4><p>Keep the source, verification and uncertainty beside the claim they support.</p></section><section><h4>A concrete next step</h4><p>Record the decision and link it to the existing project or task.</p></section></div>
+        </div>
+        <p class="source-note">Composition reference: <a href="https://astrowind.vercel.app/">AstroWind landing patterns</a>. Reviewroom is a fictional example, not a deployed product.</p>
+      </section>
+
+      <section id="report" class="specimen" aria-labelledby="report-label" data-specimen="report">
+        <div class="specimen-heading"><h2 id="report-label">Evidence report</h2><p>Analytical tone · Direct labels, exact table and visible method</p></div>
+        <article class="surface report-page">
+          <h3>Completed reviews finished June above plan</h3>
+          <p class="report-intro">In this illustrative six-month example, completed reviews rose from 45 to 82 per month. June finished 2 reviews above the plan of 80; the series does not establish what caused the increase.</p>
+          <div class="report-layout">
+            <div class="report-evidence">
+              <figure aria-labelledby="report-chart-caption">
+                <div class="chart-scroll" tabindex="0" role="region" aria-label="Monthly review chart; scroll horizontally on narrow screens">
+                <svg id="review-chart" viewBox="0 0 520 275" role="img" aria-labelledby="chart-title chart-desc" data-completed="45,54,60,67,75,82" data-plan="60,60,65,65,70,80">
+                  <title id="chart-title">Monthly completed and planned reviews, January to June 2026</title>
+                  <desc id="chart-desc">Illustrative data. Completed reviews are 45, 54, 60, 67, 75 and 82. Planned reviews are 60, 60, 65, 65, 70 and 80. The solid line is completed reviews; the dashed line is plan. The exact data is also in the following table.</desc>
+                  <g stroke="#e5e5e5" stroke-width="1"><line x1="50" y1="56" x2="350" y2="56"/><line x1="50" y1="116" x2="350" y2="116"/><line x1="50" y1="176" x2="350" y2="176"/><line x1="50" y1="236" x2="350" y2="236"/></g>
+                  <g text-anchor="end"><text x="38" y="60">90</text><text x="38" y="120">60</text><text x="38" y="180">30</text><text x="38" y="240">0</text></g>
+                  <text x="50" y="30">Reviews per month</text>
+                  <g text-anchor="middle"><text x="50" y="258">Jan</text><text x="110" y="258">Feb</text><text x="170" y="258">Mar</text><text x="230" y="258">Apr</text><text x="290" y="258">May</text><text x="350" y="258">Jun</text></g>
+                  <polyline id="plan-line" points="50,116 110,116 170,106 230,106 290,96 350,76" fill="none" stroke="#858585" stroke-width="2" stroke-dasharray="5 5"/>
+                  <polyline id="completed-line" points="50,146 110,128 170,116 230,102 290,86 350,72" fill="none" stroke="#202020" stroke-width="3"/>
+                  <g fill="#202020"><circle cx="50" cy="146" r="3"/><circle cx="110" cy="128" r="3"/><circle cx="170" cy="116" r="3"/><circle cx="230" cy="102" r="3"/><circle cx="290" cy="86" r="3"/><circle cx="350" cy="72" r="4"/></g>
+                  <path d="M350 72 L365 59" fill="none" stroke="#202020"/>
+                  <text x="373" y="62" class="series-label">Completed 82</text>
+                  <path d="M350 76 L365 94" fill="none" stroke="#858585" stroke-dasharray="3 3"/>
+                  <text x="373" y="100">Plan 80</text>
+                </svg>
+                </div>
+                <figcaption id="report-chart-caption">Solid line: completed reviews. Dashed line: plan. All figures below are fabricated for this layout example.</figcaption>
+              </figure>
+              <table id="report-data"><caption>Exact illustrative chart data: monthly reviews, January–June 2026.</caption><thead><tr><th scope="col">Month</th><th scope="col" class="number">Completed</th><th scope="col" class="number">Plan</th></tr></thead><tbody><tr><th scope="row">January</th><td class="number">45</td><td class="number">60</td></tr><tr><th scope="row">February</th><td class="number">54</td><td class="number">60</td></tr><tr><th scope="row">March</th><td class="number">60</td><td class="number">65</td></tr><tr><th scope="row">April</th><td class="number">67</td><td class="number">65</td></tr><tr><th scope="row">May</th><td class="number">75</td><td class="number">70</td></tr><tr><th scope="row">June</th><td class="number">82</td><td class="number">80</td></tr></tbody></table>
+              <section class="report-conclusion"><h4>What this would inform</h4><p>A real operating review would examine workload, staffing and review quality before changing capacity. The six totals alone support a volume comparison, not a quality or productivity claim.</p></section>
+            </div>
+            <aside class="report-notes" aria-label="Report method and limits"><div><h4>Measure</h4><p>Count of reviews completed in each calendar month, compared with the monthly plan.</p></div><div><h4>Scope</h4><p>January–June 2026. Illustrative values only; no connected project data was used.</p></div><div><h4>Limit</h4><p>Counts omit complexity, quality, team size and hours worked. These need separate evidence.</p></div></aside>
+          </div>
+        </article>
+        <p class="source-note">References: <a href="https://vega.github.io/vega-lite/examples/interactive_multi_line_label.html">directly labeled lines</a> and <a href="https://quarto-dev.github.io/quarto-gallery/page-layout/tufte.html">report margins</a>. Original SVG/CSS; no plotting library included.</p>
+      </section>
+
+      <section id="memo" class="specimen" aria-labelledby="memo-label" data-specimen="memo">
+        <div class="specimen-heading"><h2 id="memo-label">Decision memo</h2><p>Decision-oriented tone · A compact page with the recommendation first</p></div>
+        <div class="surface memo-backdrop">
+          <article class="memo-page">
+            <h3>Use one reference catalogue across output types</h3>
+            <div class="memo-meta"><span>State: proposed</span><span>Owner: example project team</span><span>Date: 11 December 2026</span></div>
+            <p class="memo-recommendation">Keep a small shared index of references, then load the selected source or template when an output needs it.</p>
+            <h4>Why a decision is needed</h4>
+            <p>References spread across folders can become difficult to compare. A shared record makes the intended use, approval state and source visible without copying every library.</p>
+            <table><caption>Illustrative choice, not a recorded project decision.</caption><thead><tr><th scope="col">Option</th><th scope="col">Benefit</th><th scope="col">Tradeoff</th></tr></thead><tbody><tr><td>Shared index</td><td>One place to find and compare sources</td><td>Needs brief records kept current</td></tr><tr><td>Separate lists</td><td>Each output starts independently</td><td>Overlap is harder to see</td></tr></tbody></table>
+            <h4>What the index should contain</h4>
+            <p>Use a stable reference ID, intended output, source, reuse policy, useful elements and verification state. Approval remains specific to the user's choice and its intended use.</p>
+            <p class="memo-next"><strong>Next action:</strong> compare the candidate compositions using the same representative content, then record the preferred direction before promoting it to an approved template.</p>
+          </article>
+        </div>
+        <p class="source-note">Structural reference: <a href="https://github.com/adr/madr">MADR decision records</a>. Original memo content; also available as a <a href="https://github.com/shayanhaider-pdf/personal-design-system/blob/main/templates/documents/decision-memo.md">Markdown blueprint</a>.</p>
+      </section>
+    </div>
+  </main>
+  <script>
+    (() => {
+      "use strict";
+      const specimens = Array.from(document.querySelectorAll("[data-specimen]"));
+      const viewButtons = Array.from(document.querySelectorAll("[data-view]"));
+      const status = document.getElementById("selection-status");
+      const chooseView = (id, announce) => {
+        const selected = specimens.find(section => section.id === id);
+        if (!selected) return;
+        specimens.forEach(section => { section.hidden = section !== selected; });
+        viewButtons.forEach(button => button.setAttribute("aria-pressed", String(button.dataset.view === id)));
+        if (announce) status.textContent = selected.querySelector("h2").textContent + " specimen shown";
+      };
+      viewButtons.forEach(button => button.addEventListener("click", () => {
+        chooseView(button.dataset.view, true);
+        history.replaceState(null, "", "#" + button.dataset.view);
+      }));
+      const applyHash = () => {
+        const requested = location.hash.slice(1);
+        const target = document.getElementById(requested);
+        const section = target && target.closest("[data-specimen]");
+        chooseView(section ? section.id : "docs", false);
+      };
+      applyHash();
+      window.addEventListener("hashchange", applyHash);
+
+      const heading = document.getElementById("preview-heading");
+      const nameInput = document.getElementById("preview-name");
+      const density = document.getElementById("row-density");
+      const captionCheckbox = document.getElementById("show-context");
+      const table = document.getElementById("density-preview");
+      const caption = document.getElementById("density-caption");
+      const settingsStatus = document.getElementById("settings-status");
+      document.getElementById("settings-form").addEventListener("submit", event => event.preventDefault());
+      const updateSettings = () => {
+        heading.textContent = nameInput.value.trim() || "Review queue";
+        table.dataset.density = density.value;
+        caption.hidden = !captionCheckbox.checked;
+        settingsStatus.textContent = density.value === "compact" ? "Compact rows" : "Comfortable rows";
+      };
+      nameInput.addEventListener("input", updateSettings);
+      density.addEventListener("change", updateSettings);
+      captionCheckbox.addEventListener("change", updateSettings);
+
+      const prepared = {
+        readiness: {
+          proposal: "When an artifact is marked ready, the contributor can link the preview and identify the checks already completed.",
+          intro: "Make the trigger and expected result observable:",
+          points: ["Name the action that marks the artifact ready.", "Require a working preview link.", "Show the completed checks beside the handoff."]
+        },
+        failure: {
+          proposal: "If the preview link is missing when the contributor requests review, the handoff explains what is missing and lets them add the link without losing their other inputs.",
+          intro: "Cover the missing-input case with a recoverable result:",
+          points: ["Identify the missing preview link.", "Keep the contributor's existing inputs.", "Offer a clear path to complete the handoff."]
+        }
+      };
+      const suggestionButtons = Array.from(document.querySelectorAll("[data-suggestion]"));
+      suggestionButtons.forEach(button => button.addEventListener("click", () => {
+        const example = prepared[button.dataset.suggestion];
+        const proposal = document.getElementById("copilot-proposal");
+        const answer = document.getElementById("copilot-answer");
+        const proposalText = document.createElement("p");
+        proposalText.textContent = example.proposal;
+        proposal.replaceChildren(proposalText);
+        const intro = document.createElement("p");
+        intro.textContent = example.intro;
+        const list = document.createElement("ul");
+        example.points.forEach(point => { const item = document.createElement("li"); item.textContent = point; list.appendChild(item); });
+        answer.replaceChildren(intro, list);
+        suggestionButtons.forEach(control => control.setAttribute("aria-pressed", String(control === button)));
+      }));
+    })();
+  </script>
+</body>
+</html>

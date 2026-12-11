@@ -116,6 +116,40 @@
         "section navigation when useful"
       ],
       "notes": "Choose based on visual density and accent, not formality. Compact top-left, content-width; omit on title slides. No full-deck template added."
+    },
+    {
+      "id": "cross-format-reference-catalogue",
+      "type": "design-reference-catalogue",
+      "status": "candidate-reference-library",
+      "path": "references/catalogue.json",
+      "instructions": "references/README.md",
+      "categories": [
+        "presentations",
+        "web",
+        "visualizations",
+        "notion",
+        "documents"
+      ],
+      "preview": "templates/examples/index.html",
+      "notes": "Sourced references and original candidate specimens. Existing presentation baselines are reused, not duplicated. Each entry distinguishes reuse rights, source verification and user approval."
+    },
+    {
+      "id": "cross-format-original-specimens",
+      "type": "composition-preview-library",
+      "status": "candidate-layouts",
+      "path": "templates/examples/index.html",
+      "instructions": "templates/examples/README.md",
+      "theme": "light-only",
+      "accent": "adaptive",
+      "useCases": [
+        "Documentation",
+        "Forms and settings",
+        "AI workspaces",
+        "Product landing pages",
+        "Analytical reports",
+        "Decision memos"
+      ],
+      "notes": "Original static compositions with illustrative content; no provider/backend, no new framework or editor runtime. Read relevant existing production workflow for actual artifacts."
     }
   ],
   "presentationSelection": {

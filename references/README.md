@@ -1,0 +1,44 @@
+# Cross-output reference library
+
+This library expands choices across the five existing output categories. New entries are **candidate references**, and the local examples are **original candidate specimens**. Their compact sizing, spacing and layouts are proposals; they do not amend approved design rules or tokens.
+
+Open the [local specimen gallery](../templates/examples/index.html) in a browser to compare six compositions. It uses no network scripts, fonts or third-party media. Geist is the working font name with a system fallback. The page labels illustrative data and implements only local preview controls.
+
+The [machine-readable catalogue](catalogue.json) contains 22 records: four existing baselines and 18 candidates. Every record includes a source, preview, license evidence, reuse policy, useful elements, adaptation notes, tone, density and verification date. Source checks were performed on 2026-12-11. Linked upstream pages have not been visually or runtime tested in this intake.
+
+## Choose by the output
+
+| Output | Start here | Use it to compare |
+| --- | --- | --- |
+| Presentations | Existing [Monochrome, Cartesian and Capsule](https://github.com/shayanhaider-pdf/personal-design-system/blob/main/templates/presentations/deck-catalogue.json) | Neutral formal baseline, analytical structure and softer modular grouping. Keep the existing selected versions and shared editor. |
+| Websites and HTML | [Starlight docs](https://starlight.astro.build/), [shadcn fields](https://ui.shadcn.com/docs/components/field), [AstroWind landing examples](https://astrowind.vercel.app/), [assistant-ui copilot](https://www.assistant-ui.com/examples/form-demo) and [artifacts](https://www.assistant-ui.com/examples/artifacts) | Documentation navigation, grouped forms, product explanation and AI workspaces. The existing [dashboard starter](https://github.com/shayanhaider-pdf/personal-design-system/tree/main/templates/web/dashboard-01) remains the app-shell baseline. |
+| Visualizations | [Observable Plot examples](https://observablehq.com/@observablehq/-/collection/plot-examples), [labeled trend](https://vega.github.io/vega-lite/examples/interactive_multi_line_label.html), [small multiples](https://vega.github.io/vega-lite/examples/facet_grid_bar.html), [Mermaid flowcharts](https://mermaid.js.org/syntax/flowchart.html), [gearing interaction](https://observablehq.com/@d3/epicyclic-gearing) | Trend, comparison, distribution, systems and moving mechanisms. Select by analytical or explanatory purpose. |
+| Notion | Official [Design System](https://www.notion.com/templates/product-design-system), [Projects & Tasks](https://www.notion.com/templates/notion-projects-and-tasks), [Product Spec](https://www.notion.com/templates/product-spec-notion) and [Engineering Wiki](https://www.notion.com/templates/engineering-wiki) | Native hierarchy, linked records, focused views and build briefs. Some Marketplace extractions omit the actual template; inspect natively before adopting. |
+| Documents | [Quarto report](https://quarto-dev.github.io/quarto-gallery/articles/html/html.html), [margin layout](https://quarto-dev.github.io/quarto-gallery/page-layout/tufte.html), [Typst compact report](https://typst.app/universe/package/basic-report/), [MADR decisions](https://github.com/adr/madr) | Evidence-led prose, side notes, short printable reports and concise decisions. A new document engine is optional. |
+
+## Original reusable blueprints
+
+These are original Markdown starting points, not exported Word files or already-created native Notion templates. Replace bracketed prompts with real content and delete sections that do not help the reader.
+
+| Documents | Native Notion blueprints |
+| --- | --- |
+| [Decision memo](../templates/documents/decision-memo.md) | [Reference record](../templates/notion/reference-record.md) |
+| [Evidence report](../templates/documents/evidence-report.md) | [Product brief](../templates/notion/product-brief.md) |
+| [Technical guide](../templates/documents/technical-guide.md) | [Decision log](../templates/notion/decision-log.md) |
+
+## Reuse and overlap decisions
+
+- Reuse existing slide libraries, classifications and the shared presentation editor. This intake adds no presentation library or runtime.
+- Extend the existing dashboard's primitives for forms. A reference does not require adding a second UI kit.
+- Treat assistant-ui copilot/artifacts as two patterns from one source family, and Vega-Lite trend/small-multiple charts as two patterns from one source family.
+- Observable Plot and Vega-Lite provide overlapping chart references. Prefer the target project's existing plotting library when implementing their compositions.
+- Quarto article and margin layouts share a source family. Typst is an optional print reference, not a required new dependency.
+- Preserve existing Notion Projects, Checklist items and relations. Use blueprint sections in the right existing page; create no parallel project/task system.
+
+## Source versus specimen
+
+Source links show upstream work. The local gallery uses original HTML/CSS and fabricated, clearly labeled example content; it is not a reproduction of those pages. Reference licenses are recorded for possible future reuse. This intake copies no upstream implementation, images, fonts or template text.
+
+MIT/ISC/BSD permissions for software do not automatically cover external media, data or hosted notebooks. Notion Marketplace templates and the D3 notebook remain link-only here because redistribution rights were not verified. If source is later imported, select the required files, pin the revision and preserve the applicable license and attribution.
+
+Candidate specimens follow the recorded light-only white/neutral direction and default lime accent. They do not resolve pending global typography, spacing, status-color or chart rules. Root [DESIGN.md](https://github.com/shayanhaider-pdf/personal-design-system/blob/main/DESIGN.md) and [tokens.json](https://github.com/shayanhaider-pdf/personal-design-system/blob/main/tokens.json) remain authoritative.

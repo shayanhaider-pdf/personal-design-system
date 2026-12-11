@@ -22,3 +22,13 @@ Approved: monochromatic, white-first design; adaptive accents with lime as the d
 
 - [User-approved full-deck classification](templates/presentations/DECK-SELECTION.md): 34 reviewed deck styles (8 formal, 15 informal, 11 both), including 15 personally curated versions; individual layouts remain style-agnostic.
 - [Shared editable HTML presentation editor](templates/presentations/editor/README.md): one reusable editing runtime for existing slide designs; no new template library.
+
+## Cross-format reference and example expansion
+
+- [Browse references by output](references/README.md): sourced examples for presentations, web/HTML, visualizations, Notion and documents, with reuse rights and adaptation notes.
+- [Original composition previews](templates/examples/index.html): download/open locally to compare documentation, forms, AI workspaces, landing pages, analytical reports and decision memos. These are candidate specimens; compact scales and new composition choices remain proposals.
+- [Reference catalogue](references/catalogue.json): machine-readable metadata, source links, verification levels and approval status.
+- [Document blueprints](templates/documents/README.md) and [Notion blueprints](templates/notion/README.md): reusable structures; Notion files are native-content blueprints, not React or CSS templates.
+
+This addition fills gaps around the existing presentation libraries and dashboard rather than importing another competing runtime. New references are candidates, not approval of upstream styles or a change to DESIGN.md/tokens.json.
+
