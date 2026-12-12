@@ -50,7 +50,7 @@ function extractHints(c,source){
     if(m){let d=m[3].split(/\. |[—–]/).map(x=>x.trim());brand[m[2]]={title:m[1],tags:uniq(d.flatMap(x=>x.split(/[,;:]/)).map(x=>short(x,70))).slice(0,8)};}
   }
   const identities={};
-  for(const x of a.items){assert(brand[x.id],"No upstream identity metadata: "+x.id);identities[x.id]=brand[x.id];}
+  for(const x of a.items){const m=brand[x.id]||source.identityFallback?.[x.id];assert(m,"No upstream identity metadata: "+x.id);identities[x.id]=m;}
   const decks={};
   for(const d of c.decks.decks){
     const m=source.deckMeta[d.id];assert(m,"No source deck metadata: "+d.id);
@@ -90,7 +90,7 @@ function build(c,tracked){
     seen.add(x.id);x.tags=uniq(x.tags||[]).map(t=>short(t,80));x.medium=uniq(x.medium||[]);x.summary=short(x.summary,190);
     x.approved=APPROVED.has(x.status);out.push(x);
   };
-  add({id:"identity:personal",kind:"identity",title:"Personal default",category:"Default",medium:["any"],status:"user-approved",summary:"Default personal visual language; project alternatives do not modify it.",tags:["white first","monochrome","Geist","lime","adaptive accent","Swiss","minimal"],files:[local("DESIGN.md","policy"),local("tokens.json","policy"),local("typeset.css","policy")],record:canonical(C.library,"personal default")});
+  add({id:"identity:personal",kind:"identity",title:"Personal default",category:"Default",medium:["any"],status:"user-approved",summary:"Default personal visual language; project alternatives do not modify it.",tags:["white first","monochrome","Geist","lime","adaptive accent","Swiss","minimal"],files:[local("DESIGN.md","policy"),local("tokens.json","policy"),local("typeset.css","policy")],record:canonical(C.identities,"default")});
   for(const i of ids.items){
     const m=h.identities[i.id];assert(m,"Missing identity search hints: "+i.id);
     add({id:"identity:"+i.id,kind:"identity",title:m.title,category:i.category,medium:["any"],status:i.status,summary:short(m.tags.slice(0,3).join("; "),150),tags:[i.category,...m.tags],files:[local(i.spec)],source:i.source,preview:i.preview,detail:i.detail,record:canonical(C.identities,i.id),pin:ids.upstream.revision,license:ids.upstream.license,previewKind:"hosted-reconstructed-preview"});
@@ -163,7 +163,7 @@ function tokens(s){return new Set((String(s||"").toLowerCase().match(/[a-z0-9]+/
 const overlap=(a,b)=>[...a].filter(x=>b.has(x)).length;
 function eligible(r,o){
   if(!o.includeCandidates&&!r.approved)return false;
-  if(o.type&&!(r.kind===o.type||o.type==="template"&&["deck","application","animation"].includes(r.kind)))return false;
+  if(o.type&&!(r.kind===o.type||o.type==="template"&&["deck","application"].includes(r.kind)||o.type==="template"&&r.kind==="animation"&&r.id.startsWith("ref:")||o.type==="animation"&&r.kind==="template"&&r.tags.some(t=>/animation|motion|parallax|scroll.storytelling/i.test(t))))return false;
   if(o.medium&&!(r.medium.includes("any")||r.medium.includes(o.medium)))return false;
   if(o.category&&slug(r.category)!==slug(o.category))return false;
   if(r.kind==="deck"){
