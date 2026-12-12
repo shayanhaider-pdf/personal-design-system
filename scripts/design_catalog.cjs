@@ -83,6 +83,16 @@ function refresh(c){
   for(const d of u.datasets)if(!Object.values(d.categories).includes("all"))src.knowledgeCsv[d.file]=show(u.upstream.checkout,u.upstream.revision,u.upstream.dataRoot+"/"+d.file);
   return core.extractHints(c,src);
 }
+function syncLocalDeckHints(c){
+  let changed=false;
+  // Curated deck metadata is local and can be reindexed without vendor checkout.
+  for(const d of c.decks.decks.filter(x=>x.selectedUpload)){
+    const old=c.hints.decks[d.id];
+    const next=core.deckHint(json("templates/presentations/"+d.metadata),old?.previews||[]);
+    if(JSON.stringify(old)!==JSON.stringify(next)){c.hints.decks[d.id]=next;changed=true;}
+  }
+  return changed;
+}
 function checkPaths(records,c,strict){
   const missing=new Set(),deferred=new Set(),pins={};
   const deck=c.library.items.find(x=>x.id==="beautiful-html-templates");
@@ -147,15 +157,19 @@ function run(argv){
   if(cmd==="validate"||cmd==="reindex"){
     const c=loadInputs(!(cmd==="reindex"&&o.refreshUpstream));
     if(cmd==="reindex"&&o.refreshUpstream)c.hints=refresh(c);
-    const records=core.build(c,tracked()),files=core.indexes(records),check=checkPaths(records,c,o.strict);
+    const changedHints=syncLocalDeckHints(c);
+    if(cmd==="validate"&&changedHints)fail("Local curated deck search hints are stale; run reindex");
+    const trackedPaths=tracked();
+    const records=core.build(c,trackedPaths),files=core.indexes(records),check=checkPaths(records,c,o.strict);
     if(cmd==="validate"){
       for(const [p,v] of Object.entries(files))if(!exists(p)||read(p)!==v)fail("Stale generated index: "+p+"; run reindex");
       const current=loadIndex();if(current.length!==records.length)fail("Index totals mismatch");
+      const orphan=trackedPaths.filter(p=>/^index\/[a-z0-9-]+\.json$/.test(p)&&!(p in files));if(orphan.length)fail("Orphan generated index files: "+orphan.join(", "));
       return {valid:true,...core.stats(records),shards:JSON.parse(files['index/manifest.json']).shards.length,...check};
     }
     const previous=exists("index/manifest.json")?manifest():null;
     const old=previous?[...previous.shards,...(previous.lookups||[])].map(x=>x.path):[];
-    if(o.refreshUpstream)write(core.C.hints,JSON.stringify(c.hints,null,2)+"\n");
+    if(o.refreshUpstream||changedHints)write(core.C.hints,JSON.stringify(c.hints,null,2)+"\n");
     for(const [p,v] of Object.entries(files))if(p!=="index/manifest.json"&&(!exists(p)||read(p)!==v))write(p,v);
     write("index/manifest.json",files["index/manifest.json"]);
     for(const p of old)if(!(p in files)&&/^index\/[a-z0-9-]+\.json$/.test(p)&&p!=="index/manifest.json"&&exists(p))fs.unlinkSync(confined(p));

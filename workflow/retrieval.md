@@ -44,15 +44,16 @@ Use pinned upstream source links for submodules when the connector cannot access
 - Full-deck entries: templates/presentations/deck-catalogue.json. Keep one ID per slug and the selected version's precedence. Individual slides: templates/presentations/html-ppt-curated/index.json.
 - Cross-medium references: references/catalogue.json. Record useful elements, tags, medium/category, approval, provenance and license, and exact files when copied; use aliases to link an existing canonical record. Existing dashboard components are derived from tracked files in the designated dashboard component directory.
 - New first-class reusable local resources: library.json. Add id, title, type (template, component, animation, visualization, application, runtime, or layout/reusable-element aliases), status, medium array, tags/useCases, exact files (path/role objects or path strings) or external source, provenance and license. Use type collection only for nonselectable aggregate containers. For a new full deck, identity or knowledge record use its dedicated canonical manifest. Never add duplicate IDs or aliases; candidates require separate user approval.
-- External identities and approved knowledge selectors: identities/index.json and knowledge/index.json. Keep pins and original sources intact; update search hints only from verified source data. Source hints in metadata/search-hints.json are compact extracted labels/keywords and pinned screenshot links, not a second authority on approvals. Reindex regenerates all lookup/detail shards from canonical catalogues plus those hints. If the pins or source rows change, refresh hints from explicitly initialized pinned submodules; a missing hint fails closed.
+- External identities and approved knowledge selectors: identities/index.json and knowledge/index.json. Keep pins and original sources intact; update search hints only from verified source data. Source hints in metadata/search-hints.json are compact extracted labels/keywords and pinned screenshot links, not a second authority on approvals. Reindex regenerates all lookup/detail shards from canonical catalogues plus those hints. Local curated deck hints are synchronized by ordinary reindex. If upstream pins or approved source rows change, refresh hints from explicitly initialized pinned submodules; a missing hint fails closed.
 
 After an authorized change: locate the record; edit only its canonical metadata or explicitly requested working template, preserve original third-party sources and use a separate project-local derivative for adaptations. Stage new assets and canonical files before reindexing (the dashboard uses tracked files only).
 
 ```sh
 node scripts/design_catalog.cjs reindex
+# Stage generated additions/removals before validation, e.g. git add index metadata
 node scripts/design_catalog.cjs validate
 node --test tests/design_catalog.test.cjs
-# If pins, approved identities/rows or deck metadata changed:
+# If upstream pins or approved identity/knowledge rows changed:
 # initialize the relevant trusted submodules explicitly first
 node scripts/design_catalog.cjs reindex --refresh-upstream
 node scripts/design_catalog.cjs validate --strict

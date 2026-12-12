@@ -39,6 +39,7 @@ function csv(text){
   return rows.map(a=>Object.fromEntries(h.map((k,i)=>[k,a[i]||""])));
 }
 const kw=(s,n=12)=>uniq(String(s||"").split(/[,;|]/).map(x=>short(x,65))).slice(0,n);
+function deckHint(m,previews=[]){return {tags:uniq([...arr(m.mood),...arr(m.tone),...arr(m.occasion),m.density]).map(x=>short(x,65)).slice(0,20),sourceDensity:short(m.density,35),previews:arr(previews).slice(0,3)};}
 function extractHints(c,source){
   const a=c.identities,u=c.knowledge,lib=c.library.items;
   const deckPin=lib.find(x=>x.id==="beautiful-html-templates").upstreamCommit;
@@ -54,7 +55,7 @@ function extractHints(c,source){
   const decks={};
   for(const d of c.decks.decks){
     const m=source.deckMeta[d.id];assert(m,"No source deck metadata: "+d.id);
-    decks[d.id]={tags:uniq([...arr(m.mood),...arr(m.tone),...arr(m.occasion),m.density]).map(x=>short(x,65)).slice(0,20),sourceDensity:short(m.density,35),previews:arr(source.deckPreviews[d.id]).slice(0,3)};
+    decks[d.id]=deckHint(m,source.deckPreviews[d.id]);
   }
   const knowledge={};
   for(const d of u.datasets){
@@ -230,4 +231,4 @@ function related(records,id,o={}){const r=get(records,id);return search(records,
 function compact(r){const x={id:r.id,title:r.title,kind:r.kind,category:r.category,summary:r.summary,status:r.status};if(r.formality)x.formality=r.formality;if(r.preview)x.preview=r.preview;if(r.previews?.length)x.previews=r.previews.slice(0,2);if(r.previewKind)x.previewKind=r.previewKind;if(r.files?.length)x.path=r.files[0].path;if(r.selector)x.selector=r.selector;if(r.source&&!x.path)x.source=r.source;return x;}
 function locate(r){return {id:r.id,metadata:r.record,files:r.files,source:r.source,pin:r.pin,selector:r.selector,license:r.license,policy:"Modify canonical metadata or explicitly requested working templates only. Preserve originals; create a separate project-local derivative for adaptation.",preview:r.preview,previews:r.previews,previewKind:r.previewKind};}
 function stats(records){const kinds={};for(const r of records)kinds[r.kind]=(kinds[r.kind]||0)+1;return {total:records.length,approved:records.filter(x=>x.approved).length,candidates:records.filter(x=>!x.approved).length,kinds};}
-module.exports={C,TYPES,csv,extractHints,build,indexes,search,get,related,compact,locate,stats,pathOK,eligible,shard};
+module.exports={C,TYPES,csv,deckHint,extractHints,build,indexes,search,get,related,compact,locate,stats,pathOK,eligible,shard};
