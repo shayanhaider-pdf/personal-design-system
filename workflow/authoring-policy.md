@@ -1,0 +1,27 @@
+# Detailed authoring policy
+
+## Workflow and authority
+
+The short root AGENTS.md is the entrypoint. This detailed policy applies after retrieval; open only when relevant. Personal aesthetic rules (including light-only, Geist and root token precedence) apply to the default route; an explicitly selected alternative identity follows the project-specific override rules in the design workflow.
+
+For substantial visual work follow [design consultation and composition](design-workflow.md), including medium-specific success questions, original examples, pre-selection Impeccable critique, a different-examples action, prototype approval and final critique. The personal rules below are the default identity. An explicitly selected approved alternative identity applies only to that project and supersedes personal aesthetic defaults as described in the workflow; do not change root tokens. Preserve user constraints, information economy, existing format rules and accessibility. Adapt borrowed elements against [all identity dimensions](adaptation.md). Use approved [identity metadata](../identities/index.json) and [knowledge selectors](../knowledge/index.json) selectively. Never read every upstream spec or enable upstream skills as a side effect.
+
+
+Before creating a visual artifact, read DESIGN.md and tokens.json. For document/prose typography, consult typeset.css; use Geist for body/headings and Geist Mono for code as the working reference. Apply relative hierarchy, not the web prose line-height or sizes indiscriminately to dashboards/slides.
+Use approved principles as requirements. Treat candidate token values as a reference, not universally approved rules. Identify any newly proposed choices.
+Use light mode only. Do not create dark variants, theme switching or dark-mode tests unless explicitly requested.
+Use lime as the default primary highlight; adapt the accent when the project warrants it. Preserve monochromatic neutral surfaces and accessible foreground contrast.
+Adapt to the medium, preserving readability, contrast, restrained color and clear hierarchy.
+Avoid excessive decoration and large tinted backgrounds. For charts, test contrast and distinguish series with labels or other non-color cues.
+When the user approves changes, update DESIGN.md and the relevant tokens or templates; preserve original references and record the rationale.
+
+## Reuse first
+Search the design catalogue before creating a new layout; retrieve only selected canonical entries. Prefer dashboard-01 for dashboards: copy only relevant pieces from templates/web/dashboard-01, retain the shared light palette and Geist mapping, replace sample data with project data, and verify typecheck/build in the target app. For Notion use templates/notion/dashboard-01.md; never paste React source as a native Notion template. Do not treat template-local compact sizing or iconography as global approval. Consult layouts/dashboard-01.md for platform-neutral composition.
+
+## Presentation and interactive HTML references
+
+- Apply the mandatory [information-economy rules](../DESIGN.md#presentation-and-html-information-economy-approved-2026-12-05): no decorative kickers/badges, padded numbering or repeated footers; cover has no header, content slides have either no header or a compact full-agenda row with the active section highlighted. Reclaim space and check every rendered slide. Reuse either [approved compact agenda variant](../templates/presentations/agenda/README.md); both are context-agnostic elements, not deck styles.
+- Read the [presentation guide](../templates/presentations/README.md) and [selection policy](../templates/presentations/DECK-SELECTION.md); search full-deck metadata instead of dumping the deck catalogue. Business, customer, regulatory, technical consulting, academic and executive contexts use only full decks classified formal or both (businessEligible=true). Default to business-eligible if context is unknown. For informal contexts use informal or both; explicit user direction takes precedence. The user's visual review on 2026-12-05 supersedes all previous AI classifications. The 15 user-selected frontend-slides-editable versions take precedence over same-slug references. Individual slides and reusable HTML compositions remain formality-agnostic.
+- For individual slides or PowerPoint, consult the [curated slide library](../templates/presentations/html-ppt-curated/README.md) and its index/gallery first. Use broader libraries only if needed; initialize the pinned submodule, inspect the selected source and adapt its layout. Root DESIGN.md and tokens.json take precedence over every upstream style instruction. Never treat imported colors, fonts, motion or sample content as approved defaults.
+- For editable HTML slide decks use the single [shared presentation editor](../templates/presentations/editor/README.md). Select the visual composition first, then author the editable slot/object contract and assemble with its build.py. Do not import a second runtime, upstream discovery instructions or another template collection. For a read-only deck omit editor if requested. For PPTX, recreate as native editable PowerPoint elements; the HTML editor does not generate PPTX. For responsive web sections use the host layout; do not force a slide canvas.
+- Render and inspect the resulting artifact; verify content fitting, accessibility and requested editing features. Keep the editor implementation lean: reuse existing runtime code, preserve safeguards and add a regression check for any change.

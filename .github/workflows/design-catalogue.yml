@@ -1,0 +1,42 @@
+name: Design catalogue validation
+on:
+  push:
+    paths:
+      - 'index/**'
+      - 'metadata/**'
+      - 'scripts/design_catalog*'
+      - 'tests/design_catalog.test.cjs'
+      - 'library.json'
+      - 'references/**'
+      - 'identities/**'
+      - 'knowledge/**'
+      - 'templates/**'
+      - 'vendor/**'
+      - '.gitmodules'
+      - '.github/workflows/design-catalogue.yml'
+  pull_request:
+    paths:
+      - 'index/**'
+      - 'metadata/**'
+      - 'scripts/design_catalog*'
+      - 'tests/design_catalog.test.cjs'
+      - 'library.json'
+      - 'references/**'
+      - 'identities/**'
+      - 'knowledge/**'
+      - 'templates/**'
+      - 'vendor/**'
+      - '.gitmodules'
+      - '.github/workflows/design-catalogue.yml'
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test tests/design_catalog.test.cjs
+      - run: node scripts/design_catalog.cjs validate
