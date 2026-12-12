@@ -27,8 +27,9 @@ function write(p,value){
   const abs=confined(p,false);fs.mkdirSync(path.dirname(abs),{recursive:true});
   if(fs.existsSync(abs)&&fs.lstatSync(abs).isSymbolicLink())fail("Refusing to overwrite symlink: "+p);
   const tmp=abs+".tmp-"+process.pid;
-  try{fs.writeFileSync(tmp,value,{encoding:"utf8",flag:"wx"});fs.renameSync(tmp,abs);}
-  finally{if(fs.existsSync(tmp))fs.unlinkSync(tmp);}
+  let created=false,fd;
+  try{fd=fs.openSync(tmp,"wx");created=true;try{fs.writeFileSync(fd,value,"utf8");}finally{fs.closeSync(fd);}fs.renameSync(tmp,abs);created=false;}
+  finally{if(created&&fs.existsSync(tmp))fs.unlinkSync(tmp);}
 }
 function tracked(){
   try{return execFileSync("git",["ls-files","-z"],{cwd:ROOT,encoding:"utf8",maxBuffer:10*1024*1024}).split("\0").filter(Boolean);}
@@ -107,7 +108,8 @@ function content(r,o){
   if(!exists(f.path))fail("Source not checked out: "+f.path+". Use locate for the pinned upstream link; initialize the submodule explicitly if needed.");
   if(!fs.statSync(confined(f.path)).isFile())fail("Source is a directory; use locate and choose a specific tracked file.");
   if(!/\.(md|json|html|css|tsx?|jsx?|cjs|mjs|py|csv|txt|svg|yml|yaml)$/i.test(f.path))fail("Not a supported text source");
-  let value=read(f.path);
+  const prefix=KNOWN_VENDOR.find(p=>f.path.startsWith(p+"/"));
+  let value=prefix&&r.pin?vendorGit(prefix,r.pin,["show",r.pin+":"+f.path.slice(prefix.length+1)]):read(f.path);
   if(r.selector?.column==="No"&&f.path.endsWith(".csv")){
     const id=r.selector.value==="all"?o.row:r.selector.value;
     if(!id)fail("Whole-stack reference: specify --row with an exact No value; do not dump the full CSV.");
@@ -149,14 +151,15 @@ function run(argv){
     if(cmd==="validate"){
       for(const [p,v] of Object.entries(files))if(!exists(p)||read(p)!==v)fail("Stale generated index: "+p+"; run reindex");
       const current=loadIndex();if(current.length!==records.length)fail("Index totals mismatch");
-      return {valid:true,...core.stats(records),shards:Object.keys(files).length-1,...check};
+      return {valid:true,...core.stats(records),shards:JSON.parse(files['index/manifest.json']).shards.length,...check};
     }
-    const old=exists("index/manifest.json")?manifest().shards.map(x=>x.path):[];
+    const previous=exists("index/manifest.json")?manifest():null;
+    const old=previous?[...previous.shards,...(previous.lookups||[])].map(x=>x.path):[];
     if(o.refreshUpstream)write(core.C.hints,JSON.stringify(c.hints,null,2)+"\n");
     for(const [p,v] of Object.entries(files))if(p!=="index/manifest.json"&&(!exists(p)||read(p)!==v))write(p,v);
     write("index/manifest.json",files["index/manifest.json"]);
     for(const p of old)if(!(p in files)&&/^index\/[a-z0-9-]+\.json$/.test(p)&&p!=="index/manifest.json"&&exists(p))fs.unlinkSync(confined(p));
-    return {reindexed:true,...core.stats(records),shards:Object.keys(files).length-1,...check};
+    return {reindexed:true,...core.stats(records),shards:JSON.parse(files['index/manifest.json']).shards.length,...check};
   }
   if(!["search","show","related","locate","stats"].includes(cmd))fail("Unknown command: "+cmd);
   const records=loadIndex();

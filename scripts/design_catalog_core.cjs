@@ -122,14 +122,27 @@ function build(c,tracked){
     add({id:(agenda?"component:":"runtime:")+x.id,kind:agenda?"component":"runtime",title:title(x.id),category:agenda?"Agenda":"Presentation editor",medium:agenda?["presentation","html"]:["html","presentation"],status:x.status,summary:agenda?"Compact agenda, divider and soft variants":"Single shared editable HTML presentation runtime",tags:[...arr(x.useCases),...arr(x.variants),words(x.id),agenda?"navigation":"editor"],files:[x.implementation,x.demo,x.instructions,x.runtime,x.builder,x.tests].filter(Boolean).map(p=>local(p,p===x.instructions?"instructions":"working-template")),preview:x.demo,record:canonical(C.library,x.id),source:x.source,pin:x.upstreamCommit});
   }
   if(paths.has(SLIDES+"assets/animations/animations.css"))add({id:"animation:slide-css",kind:"animation",title:"Slide CSS animation library",category:"Presentation motion",medium:["html","presentation","web"],status:"user-approved",summary:"Original curated slide animation styles; adapt timing and reduced motion",tags:["animation","motion","transition","CSS","slides"],files:[local(SLIDES+"assets/animations/animations.css")],record:canonical(C.slides,"assets/animations/animations.css"),source:c.slides.source,pin:c.slides.upstreamCommit,license:c.slides.license});
+  // Future first-class entries must be explicitly catalogued; no blind filesystem scanning.
+  const aggregateIds=new Set(["dashboard-01","beautiful-html-templates","html-ppt-curated","frontend-slides-editable","presentation-editor","compact-agenda","cross-format-reference-catalogue","cross-format-original-specimens","approved-external-identities","approved-ui-ux-knowledge"]);
+  const genericKinds={layout:"template","reusable-element":"component","full-application-reference":"application","full-deck-reference":"deck"};
+  for(const x of lib.filter(x=>!aggregateIds.has(x.id)&&x.type!=="collection")){
+    const kind=genericKinds[x.type]||x.type;
+    assert(TYPES.includes(kind),"Unrecognized library item type: "+x.id+" / "+x.type);
+    assert(typeof x.id==="string"&&x.id&&x.status&&x.title&&Array.isArray(x.medium)&&x.medium.length,"New library item needs id, title, type, status, medium: "+x.id);
+    assert(kind!=="deck","Register complete decks in the authoritative deck catalogue: "+x.id);
+    assert(kind!=="identity"&&kind!=="knowledge","Use the authoritative identity or knowledge manifests: "+x.id);
+    const files=[...arr(x.files).map(f=>typeof f==="string"?local(f,"working-template"):f),...(!arr(x.files).length&&x.path?[local(x.path,"working-template")]:[])];
+    assert(files.length||x.source,"New library item needs exact files or an external source: "+x.id);
+    add({id:kind+":"+x.id,kind,title:x.title,category:x.category||kind,medium:x.medium,status:x.status,summary:x.summary||arr(x.useCases).join("; "),tags:[...arr(x.tags),...arr(x.useCases),x.tone,x.density],files,source:x.source,pin:x.upstreamCommit,license:x.license,preview:x.preview,previewKind:x.previewKind,record:canonical(C.library,x.id),aliases:arr(x.aliases)});
+  }
   for(const r of c.refs.items){
     if(r.id==="web-dashboard-baseline"||out.some(x=>arr(x.aliases).includes(r.id)))continue;
     const animate=r.id==="web-orbit-cards-hero"||r.id==="web-glyph-fan-motion"||r.type.includes("mechanism");
     const kind=animate?"animation":r.category==="visualizations"?"visualization":r.type==="full-application-reference"?"application":"template";
     const med={presentations:"presentation",web:"web",visualizations:"visualization",notion:"notion",documents:"document"}[r.category]||r.category;
-    const files=[r.originalPrompt,r.instructions].filter(isLocal).map(p=>local(p,"instructions"));
+    const files=[...arr(r.files).map(f=>typeof f==="string"?local(f):f),...[r.originalPrompt,r.instructions,r.implementation,r.localPath,r.spec].filter(isLocal).map(p=>local(p,"instructions"))];
     // Candidate previews may be external or in the existing specimen gallery; do not imply source is copied.
-    add({id:"ref:"+r.id,kind,title:r.title,category:r.subcategory||r.category,medium:uniq([med,...arr(r.crossListedUnder).map(x=>x.toLowerCase()),...(med==="web"?["html"]:[])]),status:r.status,summary:arr(r.usefulElements).slice(0,3).join("; "),tags:[r.type,r.tone,r.density,...arr(r.tags),...arr(r.useCases),...arr(r.usefulElements)],source:r.pinnedSource||r.source,preview:r.previewImage||r.preview,previewKind:r.previewImage?"linked preview image":"linked reference",files,record:canonical(C.refs,r.id),pin:r.upstreamCommit,license:r.licenseEvidence?.license,reusePolicy:short(r.reusePolicy,240)});
+    add({id:"ref:"+r.id,kind,title:r.title,category:r.subcategory||r.category,medium:uniq([med,...arr(r.crossListedUnder).map(x=>x.toLowerCase()),...(med==="web"?["html"]:[])]),status:r.status,summary:arr(r.usefulElements).slice(0,3).join("; "),tags:[r.type,r.tone,r.density,...arr(r.tags),...arr(r.useCases),...arr(r.usefulElements)],source:r.pinnedSource||r.source,preview:r.previewImage||r.preview,previewKind:r.previewImage?"linked preview image":"linked reference",files,record:canonical(C.refs,r.id),aliases:arr(r.aliases),pin:r.upstreamCommit,license:r.licenseEvidence?.license,reusePolicy:short(r.reusePolicy,240)});
   }
   for(const d of know.datasets){
     const rows=h.knowledge[d.file];assert(rows,"Missing knowledge search hints: "+d.file);
@@ -143,6 +156,7 @@ function build(c,tracked){
     const d=know.datasets.find(x=>x.file===b.source);assert(d,"Unknown bundle dataset");
     add({id:"knowledge:bundle:"+slug(b.title),kind:"knowledge",title:b.title,category:b.category,medium:["any"],status:"approved-reference",summary:"Illustrative review bundle, not an upstream rule. Search relevant individual rows.",tags:[b.title,b.category,"review bundle"],files:[],record:canonical(C.knowledge,b.title),selector:{scope:"illustrative-bundle",dataset:d.file}});
   }
+  const aliases=new Set();for(const r of out)for(const a of arr(r.aliases)){assert(!seen.has(a)&&!aliases.has(a),"Duplicate alias: "+a);aliases.add(a);}
   return out.sort((a,b)=>a.id.localeCompare(b.id,"en"));
 }
 const shard=r=>r.kind==="identity"?"identity-"+slug(r.category):r.kind==="knowledge"?(r.selector?.scope==="illustrative-bundle"?"knowledge-bundles":r.selector?.scope==="whole-stack-reference"?"knowledge-stacks":"knowledge-"+slug(r.record.key.split(":")[0].replace(/\.csv$/,""))):r.kind==="deck"?"templates-decks":r.kind==="component"?"components-"+(r.id.startsWith("slide:")?"slides":r.medium.includes("web")?"web":"other"):r.kind==="animation"?"animations":r.kind==="visualization"?"visualizations":r.kind==="runtime"?"runtime":"templates-"+slug(r.medium[0]||"other");
@@ -163,7 +177,20 @@ function indexes(records){
       manifest.shards.push({path:p,count:rows.length,kinds:uniq(rows.map(r=>r.kind)),medium:uniq(rows.flatMap(r=>r.medium)),first:rows[0].id,last:rows.at(-1).id});
     }
   }
-  files["index/manifest.json"]=JSON.stringify(manifest,null,2)+"\n";return files;
+  // Connector-only agents can search compact, type-specific lookup lists, then fetch one exact line.
+  manifest.lookups=[];
+  for(const k of Object.keys(grouped).sort()){
+    const shards=manifest.shards.filter(s=>s.path==="index/"+k+".json"||new RegExp("^index/"+k+"-\\d\\d\\.json$").test(s.path));
+    const lines=[];
+    for(const s of shards){
+      const rows=JSON.parse(files[s.path]);
+      rows.forEach((r,i)=>lines.push([r.id,r.title,r.status,uniq(r.tags).slice(0,7).map(x=>short(x,36)).join(" | "),s.path,i+2]));
+    }
+    const p="index/lookup-"+k+".json";
+    files[p]="[\n"+lines.map(x=>JSON.stringify(x)).join(",\n")+"\n]\n";
+    manifest.lookups.push({path:p,count:lines.length,kind:grouped[k][0].kind});
+  }
+  files["index/manifest.json"]='{"schemaVersion":1,"recordCount":'+manifest.recordCount+',"approvedCount":'+manifest.approvedCount+',"shards":[\n'+manifest.shards.map(x=>JSON.stringify(x)).join(",\n")+'\n],"lookups":[\n'+manifest.lookups.map(x=>JSON.stringify(x)).join(",\n")+'\n]}\n';return files;
 }
 const STOP=new Set("a an and the for of in with to from on i my make create build show find give me need using use".split(" "));
 const ALIAS={slides:"presentation",slide:"presentation",pptx:"presentation",powerpoint:"presentation",decks:"deck",charts:"chart",animations:"animation",components:"component",templates:"template",layouts:"layout",dashboards:"dashboard",apps:"application",interfaces:"interface",analytical:"analytics",analysis:"analytics",comparing:"comparison",compare:"comparison",columns:"column",visualisations:"visualization",visualizations:"visualization",motion:"animation",graphs:"chart",corporate:"business",executive:"management"};
