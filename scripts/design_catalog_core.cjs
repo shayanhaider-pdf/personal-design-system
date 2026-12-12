@@ -150,10 +150,18 @@ function indexes(records){
   const grouped={};for(const r of records)(grouped[shard(r)]??=[]).push(r);
   const files={},manifest={schemaVersion:1,recordCount:records.length,approvedCount:records.filter(r=>r.approved).length,shards:[]};
   for(const k of Object.keys(grouped).sort()){
-    const p="index/"+k+".json",rows=grouped[k];
-    // One compact JSON object per line, still a valid JSON array for range retrieval.
-    files[p]="[\n"+rows.map(x=>JSON.stringify(x)).join(",\n")+"\n]\n";
-    manifest.shards.push({path:p,count:rows.length,kinds:uniq(rows.map(r=>r.kind)),categories:uniq(rows.map(r=>r.category)),medium:uniq(rows.flatMap(r=>r.medium))});
+    const rows=grouped[k],chunks=[];let current=[],size=0;
+    for(const r of rows){
+      const n=JSON.stringify(r).length+2;
+      if(current.length&&(current.length>=12||size+n>10000)){chunks.push(current);current=[];size=0;}
+      current.push(r);size+=n;
+    }
+    if(current.length)chunks.push(current);
+    for(let i=0;i<chunks.length;i++){
+      const rows=chunks[i],p="index/"+k+(chunks.length>1?"-"+String(i+1).padStart(2,"0"):"")+".json";
+      files[p]="[\n"+rows.map(x=>JSON.stringify(x)).join(",\n")+"\n]\n";
+      manifest.shards.push({path:p,count:rows.length,kinds:uniq(rows.map(r=>r.kind)),medium:uniq(rows.flatMap(r=>r.medium)),first:rows[0].id,last:rows.at(-1).id});
+    }
   }
   files["index/manifest.json"]=JSON.stringify(manifest,null,2)+"\n";return files;
 }
