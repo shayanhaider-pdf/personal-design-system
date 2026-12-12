@@ -1,0 +1,5811 @@
+{
+  "schemaVersion": 1,
+  "pins": {
+    "identities": "f263c872e7ca1d41581cfee762df0017ce9018cc",
+    "knowledge": "95b29e8302d486bb41278b3e0d3602637d7e059a",
+    "decks": "e5e204fb1f3b06290846e7dcd7aceddabeceec8c",
+    "curatedDecks": "e5663e6a0bdc2c2a673198bab3fb61036a7f20ee"
+  },
+  "identities": {
+    "ramp": {
+      "title": "Ramp",
+      "tags": [
+        "Spend management",
+        "Near-monochrome white and stone",
+        "one grotesque face",
+        "acid-lime primary"
+      ]
+    },
+    "linear.app": {
+      "title": "Linear",
+      "tags": [
+        "Project management for engineers",
+        "Ultra-minimal",
+        "precise",
+        "purple accent"
+      ]
+    },
+    "vercel": {
+      "title": "Vercel",
+      "tags": [
+        "Frontend deployment platform",
+        "Black and white precision",
+        "Geist font"
+      ]
+    },
+    "cal": {
+      "title": "Cal.com",
+      "tags": [
+        "Open-source scheduling",
+        "Clean neutral UI",
+        "developer-oriented simplicity"
+      ]
+    },
+    "mixpanel": {
+      "title": "Mixpanel",
+      "tags": [
+        "Product analytics",
+        "Pale hairline-ruled pages",
+        "Garnett type",
+        "prismatic violet-to-coral glow"
+      ]
+    },
+    "v0": {
+      "title": "v0",
+      "tags": [
+        "AI app builder",
+        "Near-monochrome off-white canvas",
+        "single prompt box",
+        "tightly tracked Geist headlines"
+      ]
+    },
+    "perplexity": {
+      "title": "Perplexity",
+      "tags": [
+        "AI answer engine",
+        "Near-white app shell",
+        "teal-navy ink instead of black",
+        "translucent tonal fills"
+      ]
+    },
+    "mintlify": {
+      "title": "Mintlify",
+      "tags": [
+        "Documentation platform",
+        "Clean",
+        "green-accented",
+        "reading-optimized"
+      ]
+    },
+    "sap": {
+      "title": "SAP",
+      "tags": [
+        "Enterprise business software",
+        "White canvas",
+        "flat blue bands",
+        "application-frame chrome"
+      ]
+    },
+    "airtable": {
+      "title": "Airtable",
+      "tags": [
+        "Spreadsheet-database hybrid",
+        "Colorful",
+        "friendly",
+        "structured data aesthetic"
+      ]
+    },
+    "algolia": {
+      "title": "Algolia",
+      "tags": [
+        "Search and discovery API",
+        "Midnight-navy bands",
+        "tightly tracked Sora headlines",
+        "electric-blue gradient CTAs"
+      ]
+    },
+    "anthropic": {
+      "title": "Anthropic",
+      "tags": [
+        "AI safety lab",
+        "Warm ivory paper",
+        "sans lead-ins running into serif sentences",
+        "oat-toned pills"
+      ]
+    },
+    "basecamp": {
+      "title": "Basecamp",
+      "tags": [
+        "Project management",
+        "Document-like pages on rotating pastel canvases",
+        "yellow marker highlights"
+      ]
+    },
+    "bitbucket": {
+      "title": "Bitbucket",
+      "tags": [
+        "Git code hosting",
+        "One saturated Atlassian blue",
+        "Charlie Display headlines",
+        "pill CTAs",
+        "angled color bands"
+      ]
+    },
+    "chase": {
+      "title": "Chase",
+      "tags": [
+        "Consumer banking",
+        "Saturated Chase Blue",
+        "separate account-opening green",
+        "Open Sans throughout"
+      ]
+    },
+    "circleci": {
+      "title": "CircleCI",
+      "tags": [
+        "CI/CD platform",
+        "Cool-grey bands with deep navy panels",
+        "light Inter headlines"
+      ]
+    },
+    "claude": {
+      "title": "Claude",
+      "tags": [
+        "Anthropic's AI assistant",
+        "Warm terracotta accent",
+        "clean editorial layout"
+      ]
+    },
+    "clickhouse": {
+      "title": "ClickHouse",
+      "tags": [
+        "Fast analytics database",
+        "Yellow-accented",
+        "technical documentation style"
+      ]
+    },
+    "cohere": {
+      "title": "Cohere",
+      "tags": [
+        "Enterprise AI platform",
+        "Vibrant gradients",
+        "data-rich dashboard aesthetic"
+      ]
+    },
+    "composio": {
+      "title": "Composio",
+      "tags": [
+        "Tool integration platform",
+        "Modern dark with colorful integration icons"
+      ]
+    },
+    "cursor": {
+      "title": "Cursor",
+      "tags": [
+        "AI-first code editor",
+        "Sleek dark interface",
+        "gradient accents"
+      ]
+    },
+    "databricks": {
+      "title": "Databricks",
+      "tags": [
+        "Data and AI platform",
+        "White and warm-stone bands",
+        "deep navy-teal sections",
+        "DM Sans and DM Mono"
+      ]
+    },
+    "deepseek": {
+      "title": "DeepSeek",
+      "tags": [
+        "Open-weight LLM lab",
+        "Glass prompt box in a pale blue sky",
+        "thin Montserrat headlines"
+      ]
+    },
+    "deloitte": {
+      "title": "Deloitte",
+      "tags": [
+        "Global consultancy",
+        "Charcoal navigation",
+        "photographic hero scrims",
+        "decisive teal accent"
+      ]
+    },
+    "docker": {
+      "title": "Docker",
+      "tags": [
+        "Container platform",
+        "Warm off-white with near-black and electric-blue bands",
+        "GT Planar type"
+      ]
+    },
+    "expo": {
+      "title": "Expo",
+      "tags": [
+        "React Native platform",
+        "Dark theme",
+        "tight letter-spacing",
+        "code-centric"
+      ]
+    },
+    "figma": {
+      "title": "Figma",
+      "tags": [
+        "Collaborative design tool",
+        "Vibrant multi-color",
+        "playful yet professional"
+      ]
+    },
+    "gamma": {
+      "title": "Gamma",
+      "tags": [
+        "AI presentations",
+        "Starry navy night to bright sky gradients",
+        "rounded ES Build display type"
+      ]
+    },
+    "gemini": {
+      "title": "Gemini",
+      "tags": [
+        "Google's AI assistant",
+        "Warm off-white chat shell",
+        "floating prompt pill",
+        "soft sky-blue glow"
+      ]
+    },
+    "gitbook": {
+      "title": "GitBook",
+      "tags": [
+        "Documentation platform",
+        "Paper-white pages",
+        "warm near-black pills",
+        "hot-orange headline highlight"
+      ]
+    },
+    "github": {
+      "title": "GitHub",
+      "tags": [
+        "Code hosting platform",
+        "Graph-paper grid framing",
+        "light and pure-black themes",
+        "Mona Sans headlines"
+      ]
+    },
+    "gitlab": {
+      "title": "GitLab",
+      "tags": [
+        "DevSecOps platform",
+        "Square-cornered graphite and paper-white bands",
+        "GitLab Sans",
+        "gradient accents"
+      ]
+    },
+    "hashicorp": {
+      "title": "HashiCorp",
+      "tags": [
+        "Infrastructure automation",
+        "Enterprise-clean",
+        "black and white"
+      ]
+    },
+    "huggingface": {
+      "title": "Hugging Face",
+      "tags": [
+        "AI model hub",
+        "Developer-dense white hub",
+        "black pill buttons",
+        "IBM Plex Mono repo names"
+      ]
+    },
+    "ibm": {
+      "title": "IBM",
+      "tags": [
+        "Enterprise technology",
+        "Carbon design system",
+        "structured blue palette"
+      ]
+    },
+    "intercom": {
+      "title": "Intercom",
+      "tags": [
+        "Customer messaging",
+        "Friendly blue palette",
+        "conversational UI patterns"
+      ]
+    },
+    "jenkins": {
+      "title": "Jenkins",
+      "tags": [
+        "Open-source automation server",
+        "Document-first white pages",
+        "charcoal top bar",
+        "cerulean footer"
+      ]
+    },
+    "langchain": {
+      "title": "LangChain",
+      "tags": [
+        "Agent engineering platform",
+        "Near-black canvas lit in ice blue",
+        "ultra-light headlines",
+        "monospaced UI voice"
+      ]
+    },
+    "loom": {
+      "title": "Loom",
+      "tags": [
+        "Async video messaging",
+        "Crisp white paper",
+        "confident cobalt blue",
+        "pillowy rounded surfaces"
+      ]
+    },
+    "lovable": {
+      "title": "Lovable",
+      "tags": [
+        "AI full-stack builder",
+        "Playful gradients",
+        "friendly dev aesthetic"
+      ]
+    },
+    "mastercard": {
+      "title": "Mastercard",
+      "tags": [
+        "Global payments network",
+        "Warm cream canvas",
+        "orbital pill shapes",
+        "editorial warmth"
+      ]
+    },
+    "mckinsey": {
+      "title": "McKinsey",
+      "tags": [
+        "Management consulting",
+        "Light oversized headlines",
+        "full-bleed photography",
+        "zero-radius corners"
+      ]
+    },
+    "mercury": {
+      "title": "Mercury",
+      "tags": [
+        "Startup banking platform",
+        "Ink-violet night world",
+        "indigo action pill",
+        "light custom sans"
+      ]
+    },
+    "miro": {
+      "title": "Miro",
+      "tags": [
+        "Visual collaboration",
+        "Bright yellow accent",
+        "infinite canvas aesthetic"
+      ]
+    },
+    "mistral.ai": {
+      "title": "Mistral AI",
+      "tags": [
+        "Open-weight LLM provider",
+        "French-engineered minimalism",
+        "purple-toned"
+      ]
+    },
+    "monday": {
+      "title": "monday.com",
+      "tags": [
+        "Work OS",
+        "Heavy Poppins display",
+        "electric-indigo CTA",
+        "multi-status accent palette"
+      ]
+    },
+    "mongodb": {
+      "title": "MongoDB",
+      "tags": [
+        "Document database",
+        "Green leaf branding",
+        "developer documentation focus"
+      ]
+    },
+    "nerdwallet": {
+      "title": "NerdWallet",
+      "tags": [
+        "Personal finance comparison platform",
+        "Deep spruce green",
+        "mint washes",
+        "near-square corners"
+      ]
+    },
+    "netlify": {
+      "title": "Netlify",
+      "tags": [
+        "Web deployment platform",
+        "Large rounded white stages",
+        "tight Systemia headlines",
+        "electric-cyan pill"
+      ]
+    },
+    "notion": {
+      "title": "Notion",
+      "tags": [
+        "All-in-one workspace",
+        "Warm minimalism",
+        "serif headings",
+        "soft surfaces"
+      ]
+    },
+    "nuxt": {
+      "title": "Nuxt",
+      "tags": [
+        "Vue framework",
+        "Dark-native neutrals",
+        "Outfit display type",
+        "single mint-green accent"
+      ]
+    },
+    "ollama": {
+      "title": "Ollama",
+      "tags": [
+        "Run LLMs locally",
+        "Terminal-first",
+        "monochrome simplicity"
+      ]
+    },
+    "openai": {
+      "title": "OpenAI",
+      "tags": [
+        "AI research and products",
+        "Editorial near-monochrome stage",
+        "black ink on paper white",
+        "full-bleed imagery"
+      ]
+    },
+    "opencode.ai": {
+      "title": "OpenCode AI",
+      "tags": [
+        "AI coding platform",
+        "Developer-centric dark theme"
+      ]
+    },
+    "oracle": {
+      "title": "Oracle",
+      "tags": [
+        "Enterprise cloud and database software",
+        "Warm neutral ladder",
+        "charcoal-only actions",
+        "red saved for the wordmark"
+      ]
+    },
+    "palantir": {
+      "title": "Palantir",
+      "tags": [
+        "Data and defense software",
+        "Stark dark industrial system",
+        "technical monospace details"
+      ]
+    },
+    "paypal": {
+      "title": "PayPal",
+      "tags": [
+        "Digital payments",
+        "Monochrome-first",
+        "colossal weight-900 headlines",
+        "full-bleed color moments"
+      ]
+    },
+    "planetscale": {
+      "title": "PlanetScale",
+      "tags": [
+        "Serverless database",
+        "Plain-text manual look",
+        "single 16px monospace size",
+        "ASCII diagrams"
+      ]
+    },
+    "posthog": {
+      "title": "PostHog",
+      "tags": [
+        "Product analytics",
+        "Playful hedgehog branding",
+        "developer-friendly dark UI"
+      ]
+    },
+    "prisma": {
+      "title": "Prisma",
+      "tags": [
+        "TypeScript ORM and database",
+        "Soft white cards on paper grain",
+        "near-black pills",
+        "Sora display"
+      ]
+    },
+    "raycast": {
+      "title": "Raycast",
+      "tags": [
+        "Productivity launcher",
+        "Sleek dark chrome",
+        "vibrant gradient accents"
+      ]
+    },
+    "replicate": {
+      "title": "Replicate",
+      "tags": [
+        "Run ML models via API",
+        "Clean white canvas",
+        "code-forward"
+      ]
+    },
+    "replit": {
+      "title": "Replit",
+      "tags": [
+        "AI app builder and IDE",
+        "Warm cream canvas",
+        "glowing prompt box",
+        "orange actions",
+        "peach bento tiles"
+      ]
+    },
+    "resend": {
+      "title": "Resend",
+      "tags": [
+        "Email API for developers",
+        "Minimal dark theme",
+        "monospace accents"
+      ]
+    },
+    "retool": {
+      "title": "Retool",
+      "tags": [
+        "Internal-tools builder",
+        "Warm charcoal and bone",
+        "light Saans headlines",
+        "bone pill buttons",
+        "hairline grids"
+      ]
+    },
+    "sanity": {
+      "title": "Sanity",
+      "tags": [
+        "Headless content platform with a dark-first editorial marketing surfac",
+        "112px display type",
+        "IBM Plex Mono technical eyebrows",
+        "and a single coral-red accent reserved for the highest-priority CTA."
+      ]
+    },
+    "sentry": {
+      "title": "Sentry",
+      "tags": [
+        "Error monitoring",
+        "Dark dashboard",
+        "data-dense",
+        "pink-purple accent"
+      ]
+    },
+    "sketch": {
+      "title": "Sketch",
+      "tags": [
+        "Mac design tool",
+        "Reckless serif over Inter",
+        "soft grey canvases",
+        "glossy black pills with pastel halos"
+      ]
+    },
+    "slack": {
+      "title": "Slack-inspired",
+      "tags": [
+        "workplace messaging",
+        "aubergine",
+        "cream lavender",
+        "humanist sans",
+        "pill actions",
+        "pastel gradients",
+        "product mockups"
+      ]
+    },
+    "snowflake": {
+      "title": "Snowflake",
+      "tags": [
+        "Data cloud",
+        "White and cool-grey bands",
+        "one sky-blue action color",
+        "heavy Texta display type"
+      ]
+    },
+    "squareup": {
+      "title": "Square",
+      "tags": [
+        "Commerce platform",
+        "High-contrast display serif",
+        "geometric sans",
+        "Square Blue pill CTAs"
+      ]
+    },
+    "storybook": {
+      "title": "Storybook",
+      "tags": [
+        "UI component workshop",
+        "Midnight-navy home with pink and blue glows",
+        "bright white catalog pages"
+      ]
+    },
+    "stripe": {
+      "title": "Stripe",
+      "tags": [
+        "Payment infrastructure",
+        "Signature purple gradients",
+        "weight-300 elegance"
+      ]
+    },
+    "supabase": {
+      "title": "Supabase",
+      "tags": [
+        "Open-source Firebase alternative",
+        "Dark emerald theme",
+        "code-first"
+      ]
+    },
+    "superhuman": {
+      "title": "Superhuman",
+      "tags": [
+        "Fast email client",
+        "Premium dark UI",
+        "keyboard-first",
+        "purple glow"
+      ]
+    },
+    "svelte": {
+      "title": "Svelte",
+      "tags": [
+        "Web framework",
+        "Editorial near-white paper",
+        "DM Serif Display headlines",
+        "manual-like reading pages"
+      ]
+    },
+    "tailwindcss": {
+      "title": "Tailwind CSS",
+      "tags": [
+        "Utility-first CSS framework",
+        "White drafting sheet with faint rules",
+        "huge tight Inter headlines"
+      ]
+    },
+    "todoist": {
+      "title": "Todoist",
+      "tags": [
+        "Task manager",
+        "Warm off-white page",
+        "Graphik headlines",
+        "single tactile red action"
+      ]
+    },
+    "together.ai": {
+      "title": "Together AI",
+      "tags": [
+        "Open-source AI infrastructure",
+        "Technical",
+        "blueprint-style design"
+      ]
+    },
+    "vite": {
+      "title": "Vite",
+      "tags": [
+        "Frontend build tool",
+        "Dark hairline-ruled cells",
+        "grainy electric-violet texture"
+      ]
+    },
+    "voltagent": {
+      "title": "VoltAgent",
+      "tags": [
+        "AI agent framework",
+        "Void-black canvas",
+        "emerald accent",
+        "terminal-native"
+      ]
+    },
+    "warp": {
+      "title": "Warp",
+      "tags": [
+        "Modern terminal",
+        "Dark IDE-like interface",
+        "block-based command UI"
+      ]
+    },
+    "webflow": {
+      "title": "Webflow",
+      "tags": [
+        "Visual web builder",
+        "Blue-accented",
+        "polished marketing site aesthetic"
+      ]
+    },
+    "wise": {
+      "title": "Wise",
+      "tags": [
+        "International money transfer",
+        "Bright green accent",
+        "friendly and clear"
+      ]
+    },
+    "x.ai": {
+      "title": "xAI",
+      "tags": [
+        "Elon Musk's AI lab",
+        "Stark monochrome",
+        "futuristic minimalism"
+      ]
+    },
+    "zapier": {
+      "title": "Zapier",
+      "tags": [
+        "Automation platform",
+        "Warm orange",
+        "friendly illustration-driven"
+      ]
+    },
+    "pinterest": {
+      "title": "Pinterest",
+      "tags": [
+        "Visual discovery platform",
+        "Red accent",
+        "masonry grid",
+        "image-first"
+      ]
+    },
+    "apple": {
+      "title": "Apple",
+      "tags": [
+        "Consumer electronics",
+        "Premium white space",
+        "SF Pro",
+        "cinematic imagery"
+      ]
+    },
+    "airbnb": {
+      "title": "Airbnb",
+      "tags": [
+        "Travel marketplace",
+        "Warm coral accent",
+        "photography-driven",
+        "rounded UI"
+      ]
+    },
+    "nike": {
+      "title": "Nike",
+      "tags": [
+        "Athletic retail",
+        "Monochrome UI",
+        "massive uppercase Futura",
+        "full-bleed photography"
+      ]
+    },
+    "aljazeera": {
+      "title": "Al Jazeera",
+      "tags": [
+        "Global news network",
+        "Flat white paper",
+        "dense Roboto headlines",
+        "orange signature and live red"
+      ]
+    },
+    "dji": {
+      "title": "DJI",
+      "tags": [
+        "Drone and camera maker",
+        "Studio product tiles",
+        "engineering-blue pills",
+        "tight Open Sans"
+      ]
+    },
+    "ghost": {
+      "title": "Ghost",
+      "tags": [
+        "Open-source publishing",
+        "Bold Inter",
+        "white",
+        "slate and navy bands",
+        "small black 6px buttons"
+      ]
+    },
+    "hp": {
+      "title": "HP",
+      "tags": [
+        "PC and printer maker",
+        "Pure white canvas",
+        "HP Electric Blue signal CTA",
+        "geometric Forma DJR Micro",
+        "blue chevron decorations"
+      ]
+    },
+    "jobright": {
+      "title": "Jobright",
+      "tags": [
+        "AI job-hunting platform",
+        "Spring-mint green",
+        "black pill buttons",
+        "condensed Titillium headlines"
+      ]
+    },
+    "meta": {
+      "title": "Meta",
+      "tags": [
+        "Tech retail store",
+        "Photography-first",
+        "binary light/dark surfaces",
+        "Meta Blue CTAs"
+      ]
+    },
+    "mydealz": {
+      "title": "mydealz",
+      "tags": [
+        "German deals community",
+        "Dense white-card feed",
+        "hot and cold voting pill",
+        "brand green"
+      ]
+    },
+    "oura": {
+      "title": "Oura",
+      "tags": [
+        "Smart ring wellness brand",
+        "Warm paper cream",
+        "editorial serif",
+        "earth-tone accents"
+      ]
+    },
+    "playstation": {
+      "title": "PlayStation",
+      "tags": [
+        "Gaming console retail",
+        "Three-surface channel layout",
+        "cyan hover-scale interaction"
+      ]
+    },
+    "revolut": {
+      "title": "Revolut",
+      "tags": [
+        "Digital banking",
+        "Sleek dark interface",
+        "gradient cards",
+        "fintech precision"
+      ]
+    },
+    "ysl": {
+      "title": "Saint Laurent",
+      "tags": [
+        "Luxury fashion house",
+        "Severe black-on-white storefront",
+        "small uppercase Helvetica",
+        "square corners"
+      ]
+    },
+    "shopify": {
+      "title": "Shopify",
+      "tags": [
+        "E-commerce platform",
+        "Dark-first cinematic",
+        "neon green accent",
+        "ultra-light display type"
+      ]
+    },
+    "spotify": {
+      "title": "Spotify",
+      "tags": [
+        "Music streaming",
+        "Vibrant green on dark",
+        "bold type",
+        "album-art-driven"
+      ]
+    },
+    "starbucks": {
+      "title": "Starbucks",
+      "tags": [
+        "Coffee retail flagship",
+        "Four-tier earth-green system",
+        "warm cream canvas",
+        "proprietary SoDoSans typography"
+      ]
+    },
+    "threads": {
+      "title": "Threads",
+      "tags": [
+        "Social app by Meta",
+        "Monochrome content-first shell",
+        "black pill buttons",
+        "hairline post rows"
+      ]
+    },
+    "uber": {
+      "title": "Uber",
+      "tags": [
+        "Mobility platform",
+        "Bold black and white",
+        "tight type",
+        "urban energy"
+      ]
+    },
+    "vodafone": {
+      "title": "Vodafone",
+      "tags": [
+        "Global telecom brand",
+        "Monumental uppercase display",
+        "Vodafone Red chapter bands"
+      ]
+    },
+    "wired": {
+      "title": "WIRED",
+      "tags": [
+        "Tech magazine",
+        "Paper-white broadsheet density",
+        "custom serif",
+        "ink-blue links"
+      ]
+    },
+    "arc": {
+      "title": "Arc",
+      "tags": [
+        "Web browser",
+        "Single-page farewell letter",
+        "handwritten signature band",
+        "soft Exposure serif"
+      ]
+    },
+    "bmw": {
+      "title": "BMW",
+      "tags": [
+        "Luxury automotive",
+        "Dark premium surfaces",
+        "precise German engineering aesthetic"
+      ]
+    },
+    "bmw-m": {
+      "title": "BMW M",
+      "tags": [
+        "Performance automotive",
+        "Motorsport-inspired contrast",
+        "M color accents",
+        "precision-driven layout"
+      ]
+    },
+    "bugatti": {
+      "title": "Bugatti",
+      "tags": [
+        "Luxury hypercar",
+        "Cinema-black canvas",
+        "monochrome austerity",
+        "monumental display type"
+      ]
+    },
+    "character": {
+      "title": "Character.AI",
+      "tags": [
+        "AI companion chat",
+        "Quiet zinc-grey shell",
+        "single near-black pill CTA",
+        "floating sign-up card"
+      ]
+    },
+    "clay": {
+      "title": "Clay",
+      "tags": [
+        "Creative agency",
+        "Organic shapes",
+        "soft gradients",
+        "art-directed layout"
+      ]
+    },
+    "dell-1996": {
+      "title": "Dell (1996)",
+      "tags": [
+        "Catalog-era enterprise web",
+        "Literal black page frame",
+        "flat color-block \"ribbon cards\"",
+        "chunky Helvetica-Black titles over Times Roman body",
+        "and hand-cut GIF stickers (NEW! bursts",
+        "award seals",
+        "beveled product photos)."
+      ]
+    },
+    "dribbble": {
+      "title": "Dribbble",
+      "tags": [
+        "Designer showcase and hiring",
+        "Gallery-first white pages",
+        "Mona Sans",
+        "near-black pills",
+        "pink accents"
+      ]
+    },
+    "elevenlabs": {
+      "title": "ElevenLabs",
+      "tags": [
+        "AI voice platform",
+        "Dark cinematic UI",
+        "audio-waveform aesthetics"
+      ]
+    },
+    "ferrari": {
+      "title": "Ferrari",
+      "tags": [
+        "Luxury automotive",
+        "Chiaroscuro black-white editorial",
+        "Ferrari Red with extreme sparseness"
+      ]
+    },
+    "framer": {
+      "title": "Framer",
+      "tags": [
+        "Website builder",
+        "Bold black and blue",
+        "motion-first",
+        "design-forward"
+      ]
+    },
+    "lamborghini": {
+      "title": "Lamborghini",
+      "tags": [
+        "Luxury automotive",
+        "True black cathedral",
+        "gold accent",
+        "LamboType custom Neo-Grotesk"
+      ]
+    },
+    "midjourney": {
+      "title": "Midjourney",
+      "tags": [
+        "AI image generation",
+        "Midnight-indigo landing in JetBrains Mono",
+        "glass pill buttons",
+        "near-white app shell"
+      ]
+    },
+    "minimax": {
+      "title": "Minimax",
+      "tags": [
+        "AI model provider",
+        "Bold dark interface with neon accents"
+      ]
+    },
+    "nintendo-2001": {
+      "title": "Nintendo.com (2001)",
+      "tags": [
+        "Y2K \"console chrome\" web",
+        "Brushed-periwinkle beveled metal panels",
+        "a halftone-dotted carbon nav glowing amber",
+        "outlined Arial-Black box-art wordmarks over circuit-board hero fields",
+        "and a pixel Mario welcome bubble."
+      ]
+    },
+    "nvidia": {
+      "title": "NVIDIA",
+      "tags": [
+        "GPU computing",
+        "Green-black energy",
+        "technical power aesthetic"
+      ]
+    },
+    "renault": {
+      "title": "Renault",
+      "tags": [
+        "French automotive",
+        "Vivid aurora gradients",
+        "NouvelR proprietary typeface",
+        "zero-radius buttons"
+      ]
+    },
+    "runwayml": {
+      "title": "Runway",
+      "tags": [
+        "AI creative-tools platform with an editorial film-festival aesthetic",
+        "cinematic dark heroes",
+        "paper-white reading bands",
+        "single proprietary sans",
+        "and pure black pill CTAs."
+      ]
+    },
+    "spacex": {
+      "title": "SpaceX",
+      "tags": [
+        "Space technology",
+        "Stark black and white",
+        "full-bleed imagery",
+        "futuristic"
+      ]
+    },
+    "suno": {
+      "title": "Suno",
+      "tags": [
+        "AI music creation",
+        "Near-black listening room",
+        "ivory pill buttons",
+        "Editorial New serif"
+      ]
+    },
+    "tesla": {
+      "title": "Tesla",
+      "tags": [
+        "Electric vehicles",
+        "Radical subtraction",
+        "cinematic full-viewport photography",
+        "Universal Sans"
+      ]
+    },
+    "theverge": {
+      "title": "The Verge",
+      "tags": [
+        "Tech editorial media",
+        "Acid-mint and ultraviolet accents",
+        "Manuka display type"
+      ]
+    }
+  },
+  "decks": {
+    "8-bit-orbit": {
+      "tags": [
+        "retro-tech",
+        "playful",
+        "cyberpunk",
+        "energetic",
+        "geeky",
+        "neon",
+        "rebellious",
+        "sci-fi",
+        "gaming pitch",
+        "hackathon demo",
+        "web3 / crypto deck",
+        "indie product launch",
+        "developer tools",
+        "synthwave brand",
+        "medium"
+      ],
+      "sourceDensity": "medium",
+      "previews": [
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/8-bit-orbit-1.png",
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/8-bit-orbit-5.png",
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/8-bit-orbit-6.png"
+      ]
+    },
+    "biennale-yellow": {
+      "tags": [
+        "editorial",
+        "atmospheric",
+        "warm",
+        "cultural-institution",
+        "poster-like",
+        "literary",
+        "considered",
+        "contemplative",
+        "warm-modern",
+        "Dutch-editorial",
+        "exhibition or biennale",
+        "arts institution programme",
+        "design or typography conference",
+        "literary or curatorial publication",
+        "studio annual report",
+        "museum season announcement",
+        "medium"
+      ],
+      "sourceDensity": "medium",
+      "previews": [
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/biennale-yellow-1.png",
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/biennale-yellow-5.png",
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/biennale-yellow-8.png"
+      ]
+    },
+    "block-frame": {
+      "tags": [
+        "bold",
+        "playful",
+        "graphic",
+        "fresh",
+        "confident",
+        "pop",
+        "design-led",
+        "creative agency pitch",
+        "indie SaaS launch",
+        "designer portfolio",
+        "brand redesign",
+        "modern startup deck",
+        "high"
+      ],
+      "sourceDensity": "high",
+      "previews": [
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/block-frame-1.png",
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/block-frame-4.png",
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/block-frame-8.png"
+      ]
+    },
+    "blue-professional": {
+      "tags": [
+        "professional",
+        "modern",
+        "calm",
+        "trustworthy",
+        "clean",
+        "considered",
+        "polished",
+        "neutral",
+        "B2B SaaS pitch",
+        "consulting deliverable",
+        "internal review",
+        "advisory pitch",
+        "investor update",
+        "medium"
+      ],
+      "sourceDensity": "medium",
+      "previews": [
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/blue-professional-1.png",
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/blue-professional-6.png",
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/blue-professional-8.png"
+      ]
+    },
+    "bold-poster": {
+      "tags": [
+        "bold",
+        "editorial",
+        "loud",
+        "confident",
+        "dramatic",
+        "graphic",
+        "sharp",
+        "intentional",
+        "brand manifesto",
+        "creative-led pitch",
+        "magazine / editorial",
+        "founder vision deck",
+        "art / culture",
+        "low"
+      ],
+      "sourceDensity": "low",
+      "previews": [
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/bold-poster-1.png",
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/bold-poster-4.png",
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/bold-poster-8.png"
+      ]
+    },
+    "broadside": {
+      "tags": [
+        "editorial",
+        "dramatic",
+        "loud",
+        "newspaper",
+        "graphic",
+        "punchy",
+        "literary",
+        "considered",
+        "brand manifesto",
+        "founder vision deck",
+        "magazine / cultural pitch",
+        "design talk",
+        "bilingual EN/CN deck",
+        "campaign launch",
+        "medium"
+      ],
+      "sourceDensity": "medium",
+      "previews": [
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/broadside-1.png",
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/broadside-13.png",
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/broadside-4.png"
+      ]
+    },
+    "capsule": {
+      "tags": [
+        "playful",
+        "modern",
+        "warm",
+        "fresh",
+        "fun",
+        "upbeat",
+        "graphic",
+        "approachable",
+        "cool",
+        "lifestyle brand",
+        "creator portfolio",
+        "DTC product launch",
+        "wellness or beauty pitch",
+        "Y2K-tinged brand work",
+        "medium"
+      ],
+      "sourceDensity": "medium",
+      "previews": [
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/capsule-1.png",
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/capsule-4.png",
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/capsule-8.png"
+      ]
+    },
+    "cartesian": {
+      "tags": [
+        "quiet",
+        "considered",
+        "elegant",
+        "warm-minimal",
+        "classical",
+        "literary",
+        "restrained",
+        "confident-quiet",
+        "investment thesis",
+        "white paper",
+        "advisory deliverable",
+        "research report",
+        "book / longform pitch",
+        "gallery / cultural",
+        "low"
+      ],
+      "sourceDensity": "low",
+      "previews": [
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/cartesian-1.png",
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/cartesian-4.png",
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/cartesian-8.png"
+      ]
+    },
+    "cobalt-grid": {
+      "tags": [
+        "editorial",
+        "design-research",
+        "studious",
+        "modernist",
+        "tech-print",
+        "monochrome",
+        "considered",
+        "literary",
+        "quietly-modern",
+        "design trend or research report",
+        "studio annual or seasonal bulletin",
+        "creative agency capabilities deck",
+        "art or architecture publication",
+        "academic / curatorial publication",
+        "newsletter or zine pitch",
+        "medium"
+      ],
+      "sourceDensity": "medium",
+      "previews": [
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/cobalt-grid-1.png",
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/cobalt-grid-3.png",
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/cobalt-grid-5.png"
+      ]
+    },
+    "coral": {
+      "tags": [
+        "bold",
+        "warm",
+        "modern",
+        "confident",
+        "graphic",
+        "punchy",
+        "magazine",
+        "fashion / beauty pitch",
+        "fitness brand",
+        "F&B brand deck",
+        "lifestyle launch",
+        "creative agency",
+        "medium"
+      ],
+      "sourceDensity": "medium",
+      "previews": [
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/coral-1.png",
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/coral-4.png",
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/coral-8.png"
+      ]
+    },
+    "creative-mode": {
+      "tags": [
+        "creative",
+        "confident",
+        "playful",
+        "design-led",
+        "graphic",
+        "expressive",
+        "modern",
+        "creative agency pitch",
+        "design studio deck",
+        "ad shop credentials",
+        "brand creative review",
+        "concept presentation",
+        "medium-high"
+      ],
+      "sourceDensity": "medium-high",
+      "previews": [
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/creative-mode-1.png",
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/creative-mode-4.png",
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/creative-mode-6.png"
+      ]
+    },
+    "daisy-days": {
+      "tags": [
+        "cheerful",
+        "playful",
+        "warm",
+        "sunny",
+        "wholesome",
+        "friendly",
+        "soft",
+        "encouraging",
+        "approachable",
+        "lighthearted",
+        "education / classroom",
+        "kids product launch",
+        "wellness program",
+        "community workshop",
+        "creator portfolio (craft / illustration)",
+        "team kickoff",
+        "wedding / baby shower planning",
+        "medium"
+      ],
+      "sourceDensity": "medium",
+      "previews": [
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/daisy-days-1.png",
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/daisy-days-4.png",
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/daisy-days-8.png"
+      ]
+    },
+    "editorial-forest": {
+      "tags": [
+        "editorial",
+        "quiet",
+        "considered",
+        "warm",
+        "intentional",
+        "literary",
+        "thoughtful",
+        "low-pressure",
+        "quarterly review",
+        "internal readout",
+        "studio update",
+        "creative agency deck",
+        "research recap",
+        "medium"
+      ],
+      "sourceDensity": "medium",
+      "previews": [
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/editorial-forest-1.png",
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/editorial-forest-2.png",
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/editorial-forest-5.png"
+      ]
+    },
+    "editorial-tri-tone": {
+      "tags": [
+        "editorial",
+        "warm",
+        "intentional",
+        "moody",
+        "literary",
+        "considered",
+        "stylish",
+        "editorial / magazine pitch",
+        "fashion brand deck",
+        "lifestyle media",
+        "literary / cultural",
+        "art direction review",
+        "medium"
+      ],
+      "sourceDensity": "medium",
+      "previews": [
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/editorial-tri-tone-1.png",
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/editorial-tri-tone-3.png",
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/editorial-tri-tone-4.png"
+      ]
+    },
+    "emerald-editorial": {
+      "tags": [
+        "editorial",
+        "considered",
+        "confident",
+        "magazine-cover",
+        "literary",
+        "authoritative",
+        "warm",
+        "designed",
+        "leadership presentation",
+        "quarterly review",
+        "strategy readout",
+        "planning office deck",
+        "executive briefing",
+        "medium"
+      ],
+      "sourceDensity": "medium",
+      "previews": [
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/emerald-editorial-1.png",
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/emerald-editorial-3.png",
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/emerald-editorial-6.png"
+      ]
+    },
+    "grove": {
+      "tags": [
+        "organic",
+        "considered",
+        "warm",
+        "literary",
+        "natural",
+        "classical",
+        "patient",
+        "sustainability brand",
+        "wellness brand",
+        "outdoor / nature product",
+        "winery or restaurant",
+        "literary or arts deck",
+        "advisory deliverable",
+        "bilingual EN/CN deck",
+        "medium"
+      ],
+      "sourceDensity": "medium",
+      "previews": [
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/grove-1.png",
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/grove-4.png",
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/grove-8.png"
+      ]
+    },
+    "long-table": {
+      "tags": [
+        "warm",
+        "intimate",
+        "modern",
+        "friendly",
+        "small-batch",
+        "social",
+        "hospitality",
+        "playful",
+        "considered",
+        "magazine-friendly",
+        "modern-editorial",
+        "supper club or dinner series",
+        "event or community gathering",
+        "small hospitality / restaurant brand",
+        "creative studio open house",
+        "membership or subscription pitch",
+        "wine or food brand catalogue",
+        "modern lifestyle brand",
+        "medium"
+      ],
+      "sourceDensity": "medium",
+      "previews": [
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/long-table-1.png",
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/long-table-3.png",
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/long-table-7.png"
+      ]
+    },
+    "mat": {
+      "tags": [
+        "warm-modern",
+        "considered",
+        "tactile",
+        "mid-century",
+        "warm",
+        "design-led",
+        "intentional",
+        "design studio credentials",
+        "architecture / interior brand",
+        "ceramics or craft brand",
+        "furniture pitch",
+        "advisory deliverable",
+        "bilingual EN/CN deck",
+        "medium"
+      ],
+      "sourceDensity": "medium",
+      "previews": [
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/mat-1.png",
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/mat-4.png",
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/mat-8.png"
+      ]
+    },
+    "monochrome": {
+      "tags": [
+        "restrained",
+        "literary",
+        "archival",
+        "ledger",
+        "considered",
+        "neutral",
+        "honest",
+        "user research synthesis",
+        "white paper",
+        "longform report",
+        "academic deck",
+        "policy brief",
+        "advisory deliverable",
+        "bilingual EN/CN deck",
+        "high"
+      ],
+      "sourceDensity": "high",
+      "previews": [
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/monochrome-1.png",
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/monochrome-12.png",
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/monochrome-4.png"
+      ]
+    },
+    "neo-grid-bold": {
+      "tags": [
+        "confident",
+        "punchy",
+        "editorial",
+        "modern",
+        "bold",
+        "minimal",
+        "design-led",
+        "graphic",
+        "product launch",
+        "design review",
+        "founder pitch",
+        "brand deck",
+        "consulting findings",
+        "conference talk",
+        "high"
+      ],
+      "sourceDensity": "high",
+      "previews": [
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/neo-grid-bold-1.png",
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/neo-grid-bold-3.png",
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/neo-grid-bold-8.png"
+      ]
+    },
+    "peoples-platform": {
+      "tags": [
+        "activist",
+        "loud",
+        "graphic",
+        "honest",
+        "punchy",
+        "direct",
+        "expressive",
+        "warm-bold",
+        "cultural commentary",
+        "manifesto",
+        "community / civic deck",
+        "design talk",
+        "campaign pitch",
+        "founder vision",
+        "medium-high"
+      ],
+      "sourceDensity": "medium-high",
+      "previews": [
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/peoples-platform-1.png",
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/peoples-platform-4.png",
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/peoples-platform-8.png"
+      ]
+    },
+    "pin-and-paper": {
+      "tags": [
+        "crafted",
+        "handmade",
+        "warm",
+        "thoughtful",
+        "literary",
+        "intimate",
+        "grounded",
+        "research findings with personality",
+        "qualitative report",
+        "founder reflection",
+        "creator essay deck",
+        "workshop debrief",
+        "medium"
+      ],
+      "sourceDensity": "medium",
+      "previews": [
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/pin-and-paper-1.png",
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/pin-and-paper-11.png",
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/pin-and-paper-3.png"
+      ]
+    },
+    "pink-script": {
+      "tags": [
+        "nocturnal",
+        "moody",
+        "intentional",
+        "luxe",
+        "expressive",
+        "literary",
+        "sultry",
+        "considered",
+        "magazine",
+        "fashion brand deck",
+        "creator personal brand",
+        "after-hours product (nightlife / dating / spirits)",
+        "luxury launch",
+        "editorial feature",
+        "low"
+      ],
+      "sourceDensity": "low",
+      "previews": [
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/pink-script-1.png",
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/pink-script-4.png",
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/pink-script-8.png"
+      ]
+    },
+    "playful": {
+      "tags": [
+        "warm",
+        "approachable",
+        "indie",
+        "friendly",
+        "upbeat",
+        "informal",
+        "welcoming",
+        "creator portfolio",
+        "indie product launch",
+        "lifestyle brand",
+        "small-business pitch",
+        "newsletter / community",
+        "medium"
+      ],
+      "sourceDensity": "medium",
+      "previews": [
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/playful-1.png",
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/playful-6.png",
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/playful-8.png"
+      ]
+    },
+    "raw-grid": {
+      "tags": [
+        "raw",
+        "punchy",
+        "energetic",
+        "confident",
+        "direct",
+        "modern",
+        "no-nonsense",
+        "graphic",
+        "startup pitch",
+        "accelerator demo day",
+        "founder pitch",
+        "indie product launch",
+        "brand deck",
+        "creator portfolio",
+        "high"
+      ],
+      "sourceDensity": "high",
+      "previews": [
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/raw-grid-1.png",
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/raw-grid-4.png",
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/raw-grid-8.png"
+      ]
+    },
+    "retro-windows": {
+      "tags": [
+        "nostalgic",
+        "retro",
+        "geeky",
+        "playful",
+        "winking",
+        "fun",
+        "retro gaming pitch",
+        "Y2K brand",
+        "creator portfolio (90s aesthetic)",
+        "tech-history talk",
+        "shitpost-but-make-it-fancy deck",
+        "medium"
+      ],
+      "sourceDensity": "medium",
+      "previews": [
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/retro-windows-1.png",
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/retro-windows-4.png",
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/retro-windows-8.png"
+      ]
+    },
+    "retro-zine": {
+      "tags": [
+        "crafted",
+        "lo-fi",
+        "underground",
+        "warm-retro",
+        "scrappy",
+        "warm",
+        "intentional",
+        "DIY",
+        "indie zine / publication",
+        "music or arts brand",
+        "creator portfolio",
+        "small-batch / craft launch",
+        "cultural / community deck",
+        "medium"
+      ],
+      "sourceDensity": "medium",
+      "previews": [
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/retro-zine-1.png",
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/retro-zine-4.png",
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/retro-zine-8.png"
+      ]
+    },
+    "sakura-chroma": {
+      "tags": [
+        "retro",
+        "playful",
+        "kawaii-tech",
+        "warm",
+        "tactile",
+        "product-catalogue",
+        "confident",
+        "80s-Japanese-tech",
+        "product launch or catalogue",
+        "indie hardware or analog studio brand",
+        "music label or release schedule",
+        "creative studio annual report",
+        "magazine or zine pitch",
+        "vintage-flavored brand campaign",
+        "medium"
+      ],
+      "sourceDensity": "medium",
+      "previews": [
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/sakura-chroma-1.png",
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/sakura-chroma-3.png",
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/sakura-chroma-4.png"
+      ]
+    },
+    "scatterbrain": {
+      "tags": [
+        "playful",
+        "creative",
+        "warm",
+        "messy-on-purpose",
+        "workshop",
+        "informal",
+        "expressive",
+        "human",
+        "brainstorm / workshop",
+        "creative agency credentials",
+        "design-thinking session",
+        "ideation pitch",
+        "art-direction review",
+        "high"
+      ],
+      "sourceDensity": "high",
+      "previews": [
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/scatterbrain-1.png",
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/scatterbrain-4.png",
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/scatterbrain-8.png"
+      ]
+    },
+    "signal": {
+      "tags": [
+        "institutional",
+        "trustworthy",
+        "considered",
+        "weighty",
+        "sober",
+        "polished",
+        "established",
+        "literary",
+        "investor deck",
+        "consulting deliverable",
+        "board presentation",
+        "legal / policy brief",
+        "academic deck",
+        "advisory pitch",
+        "bilingual EN/CN deck",
+        "high"
+      ],
+      "sourceDensity": "high",
+      "previews": [
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/signal-1.png",
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/signal-18.png",
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/signal-8.png"
+      ]
+    },
+    "soft-editorial": {
+      "tags": [
+        "literary",
+        "elegant",
+        "quiet",
+        "warm-classical",
+        "considered",
+        "warm",
+        "magazine",
+        "editorial feature",
+        "longform brand story",
+        "gallery or museum",
+        "literary pitch",
+        "advisory deliverable",
+        "wedding / lifestyle media",
+        "low"
+      ],
+      "sourceDensity": "low",
+      "previews": [
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/soft-editorial-10.png",
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/soft-editorial-4.png",
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/soft-editorial-6.png"
+      ]
+    },
+    "stencil-tablet": {
+      "tags": [
+        "archival",
+        "earthy",
+        "tactile",
+        "considered",
+        "graphic",
+        "weighty",
+        "literary",
+        "museum / cultural institution",
+        "art / architecture brand",
+        "longform research",
+        "heritage / craft brand",
+        "manifesto",
+        "medium"
+      ],
+      "sourceDensity": "medium",
+      "previews": [
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/stencil-tablet-1.png",
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/stencil-tablet-3.png",
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/stencil-tablet-8.png"
+      ]
+    },
+    "studio": {
+      "tags": [
+        "electric",
+        "bold",
+        "graphic",
+        "design-led",
+        "high-contrast",
+        "loud",
+        "modern",
+        "intentional",
+        "design studio credentials",
+        "creative agency pitch",
+        "brand showcase",
+        "art-direction review",
+        "fashion / sneaker brand",
+        "bilingual EN/CN deck",
+        "medium"
+      ],
+      "sourceDensity": "medium",
+      "previews": [
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/studio-1.png",
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/studio-4.png",
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/studio-8.png"
+      ]
+    },
+    "vellum": {
+      "tags": [
+        "scholarly",
+        "literary",
+        "considered",
+        "quiet",
+        "intellectual",
+        "patient",
+        "intelligent",
+        "research findings",
+        "white paper or longform report",
+        "academic or university deck",
+        "advisory deliverable",
+        "literary or editorial pitch",
+        "founder reflection / vision deck",
+        "bilingual EN/CN deck",
+        "low"
+      ],
+      "sourceDensity": "low",
+      "previews": [
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/vellum-1.png",
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/vellum-4.png",
+        "https://raw.githubusercontent.com/zarazhangrui/beautiful-html-templates/e5e204fb1f3b06290846e7dcd7aceddabeceec8c/screenshots/vellum-8.png"
+      ]
+    }
+  },
+  "knowledge": {
+    "charts.csv": {
+      "1": {
+        "title": "Line Chart",
+        "tags": [
+          "Trend Over Time",
+          "trend",
+          "time-series",
+          "line",
+          "growth",
+          "timeline",
+          "progress",
+          "accessible chart",
+          "keyboard accessible chart"
+        ]
+      },
+      "2": {
+        "title": "Bar Chart (Horizontal or Vertical)",
+        "tags": [
+          "Compare Categories",
+          "compare",
+          "categories",
+          "bar",
+          "comparison",
+          "ranking",
+          "accessible chart",
+          "keyboard accessible chart"
+        ]
+      },
+      "3": {
+        "title": "Pie Chart or Donut",
+        "tags": [
+          "Part-to-Whole",
+          "part-to-whole",
+          "pie",
+          "donut",
+          "percentage",
+          "proportion",
+          "share",
+          "accessible chart",
+          "keyboard accessible chart"
+        ]
+      },
+      "4": {
+        "title": "Scatter Plot or Bubble Chart",
+        "tags": [
+          "Correlation / Distribution",
+          "correlation",
+          "distribution",
+          "scatter",
+          "relationship",
+          "pattern",
+          "cluster",
+          "accessible chart",
+          "keyboard accessible chart"
+        ]
+      },
+      "5": {
+        "title": "Heat Map or Choropleth",
+        "tags": [
+          "Heatmap / Intensity",
+          "heatmap",
+          "heat-map",
+          "intensity",
+          "density",
+          "matrix",
+          "calendar",
+          "accessible chart",
+          "keyboard accessible chart"
+        ]
+      },
+      "6": {
+        "title": "Choropleth Map or Bubble Map",
+        "tags": [
+          "Geographic Data",
+          "geographic",
+          "map",
+          "location",
+          "region",
+          "geo",
+          "spatial",
+          "choropleth",
+          "accessible chart",
+          "keyboard accessible chart"
+        ]
+      },
+      "7": {
+        "title": "Funnel Chart or Sankey",
+        "tags": [
+          "Funnel / Flow",
+          "funnel",
+          "flow",
+          "conversion",
+          "drop-off",
+          "pipeline",
+          "stages",
+          "accessible chart",
+          "keyboard accessible chart"
+        ]
+      },
+      "8": {
+        "title": "Gauge Chart or Bullet Chart",
+        "tags": [
+          "Performance vs Target",
+          "performance",
+          "target",
+          "kpi",
+          "gauge",
+          "goal",
+          "threshold",
+          "progress",
+          "accessible chart",
+          "keyboard accessible chart"
+        ]
+      },
+      "9": {
+        "title": "Line with Confidence Band",
+        "tags": [
+          "Time-Series Forecast",
+          "forecast",
+          "prediction",
+          "confidence",
+          "band",
+          "projection",
+          "estimate",
+          "accessible chart",
+          "keyboard accessible chart"
+        ]
+      },
+      "10": {
+        "title": "Line Chart with Highlights",
+        "tags": [
+          "Anomaly Detection",
+          "anomaly",
+          "outlier",
+          "spike",
+          "alert",
+          "detection",
+          "monitoring",
+          "deviation",
+          "accessible chart",
+          "keyboard accessible chart"
+        ]
+      },
+      "11": {
+        "title": "Treemap",
+        "tags": [
+          "Hierarchical / Nested Data",
+          "hierarchy",
+          "nested",
+          "treemap",
+          "parent",
+          "children",
+          "breakdown",
+          "drill",
+          "accessible chart",
+          "keyboard accessible chart"
+        ]
+      },
+      "12": {
+        "title": "Sankey Diagram",
+        "tags": [
+          "Flow / Process Data",
+          "flow",
+          "process",
+          "sankey",
+          "distribution",
+          "source",
+          "target",
+          "transfer",
+          "accessible chart",
+          "keyboard accessible chart"
+        ]
+      },
+      "13": {
+        "title": "Waterfall Chart",
+        "tags": [
+          "Cumulative Changes",
+          "waterfall",
+          "cumulative",
+          "variance",
+          "incremental",
+          "bridge",
+          "delta",
+          "accessible chart",
+          "keyboard accessible chart"
+        ]
+      },
+      "14": {
+        "title": "Radar / Spider Chart",
+        "tags": [
+          "Multi-Variable Comparison",
+          "radar",
+          "spider",
+          "multi-variable",
+          "attributes",
+          "dimensions",
+          "comparison",
+          "accessible chart",
+          "keyboard accessible chart"
+        ]
+      },
+      "15": {
+        "title": "Candlestick Chart",
+        "tags": [
+          "Stock / Trading OHLC",
+          "stock",
+          "trading",
+          "ohlc",
+          "candlestick",
+          "finance",
+          "price",
+          "volume",
+          "accessible chart",
+          "keyboard accessible chart"
+        ]
+      },
+      "16": {
+        "title": "Network Graph",
+        "tags": [
+          "Relationship / Connection Data",
+          "network",
+          "graph",
+          "nodes",
+          "edges",
+          "connections",
+          "relationships",
+          "force",
+          "accessible chart",
+          "keyboard accessible chart"
+        ]
+      },
+      "17": {
+        "title": "Box Plot",
+        "tags": [
+          "Distribution / Statistical",
+          "distribution",
+          "statistical",
+          "spread",
+          "median",
+          "outlier",
+          "quartile",
+          "boxplot",
+          "accessible chart",
+          "keyboard accessible chart"
+        ]
+      },
+      "18": {
+        "title": "Bullet Chart",
+        "tags": [
+          "Performance vs Target (Compact)",
+          "bullet",
+          "compact",
+          "kpi",
+          "dashboard",
+          "target",
+          "benchmark",
+          "range",
+          "accessible chart",
+          "keyboard accessible chart"
+        ]
+      },
+      "19": {
+        "title": "Waffle Chart",
+        "tags": [
+          "Proportional / Percentage",
+          "waffle",
+          "percentage",
+          "proportion",
+          "progress",
+          "filled",
+          "grid",
+          "accessible chart",
+          "keyboard accessible chart"
+        ]
+      },
+      "20": {
+        "title": "Sunburst Chart",
+        "tags": [
+          "Hierarchical Proportional",
+          "sunburst",
+          "hierarchy",
+          "nested",
+          "proportion",
+          "radial",
+          "circle",
+          "accessible chart",
+          "keyboard accessible chart"
+        ]
+      },
+      "21": {
+        "title": "Decomposition Tree",
+        "tags": [
+          "Root Cause Analysis",
+          "root cause",
+          "decomposition",
+          "tree",
+          "hierarchy",
+          "drill-down",
+          "ai-split",
+          "attribution",
+          "accessible chart",
+          "keyboard accessible chart"
+        ]
+      },
+      "22": {
+        "title": "3D Scatter / Surface Plot",
+        "tags": [
+          "3D Spatial Data",
+          "3d",
+          "spatial",
+          "immersive",
+          "terrain",
+          "molecular",
+          "volumetric",
+          "point-cloud",
+          "accessible chart",
+          "keyboard accessible chart"
+        ]
+      },
+      "23": {
+        "title": "Streaming Area Chart",
+        "tags": [
+          "Real-Time Streaming",
+          "streaming",
+          "real-time",
+          "ticker",
+          "live",
+          "velocity",
+          "pulse",
+          "monitoring",
+          "accessible chart",
+          "keyboard accessible chart"
+        ]
+      },
+      "24": {
+        "title": "Word Cloud with Sentiment",
+        "tags": [
+          "Sentiment / Emotion",
+          "sentiment",
+          "emotion",
+          "nlp",
+          "opinion",
+          "feeling",
+          "text-analysis",
+          "accessible chart",
+          "keyboard accessible chart"
+        ]
+      },
+      "25": {
+        "title": "Process Map / Graph",
+        "tags": [
+          "Process Mining",
+          "process",
+          "mining",
+          "variants",
+          "path",
+          "bottleneck",
+          "log",
+          "event",
+          "accessible chart",
+          "keyboard accessible chart"
+        ]
+      }
+    },
+    "styles.csv": {
+      "1": {
+        "title": "Minimalism & Swiss Style",
+        "tags": [
+          "General",
+          "Clean",
+          "simple",
+          "spacious",
+          "functional",
+          "white space",
+          "high contrast",
+          "geometric",
+          "sans-serif",
+          "grid-based",
+          "essential"
+        ]
+      },
+      "2": {
+        "title": "Neumorphism",
+        "tags": [
+          "General",
+          "Soft UI",
+          "embossed",
+          "debossed",
+          "convex",
+          "concave",
+          "light source",
+          "subtle depth",
+          "rounded (12-16px)",
+          "monochromatic"
+        ]
+      },
+      "3": {
+        "title": "Glassmorphism",
+        "tags": [
+          "General",
+          "Frosted glass",
+          "transparent",
+          "blurred background",
+          "layered",
+          "vibrant background",
+          "light source",
+          "depth",
+          "multi-layer"
+        ]
+      },
+      "4": {
+        "title": "Brutalism",
+        "tags": [
+          "General",
+          "Raw",
+          "unpolished",
+          "stark",
+          "high contrast",
+          "plain text",
+          "default fonts",
+          "visible borders",
+          "asymmetric",
+          "anti-design"
+        ]
+      },
+      "5": {
+        "title": "3D & Hyperrealism",
+        "tags": [
+          "General",
+          "Depth",
+          "realistic textures",
+          "3D models",
+          "spatial navigation",
+          "tactile",
+          "skeuomorphic elements",
+          "rich detail",
+          "immersive"
+        ]
+      },
+      "6": {
+        "title": "Vibrant & Block-based",
+        "tags": [
+          "General",
+          "Bold",
+          "energetic",
+          "playful",
+          "block layout",
+          "geometric shapes",
+          "high color contrast",
+          "duotone",
+          "modern"
+        ]
+      },
+      "7": {
+        "title": "Dark Mode (OLED)",
+        "tags": [
+          "General",
+          "Dark theme",
+          "low light",
+          "high contrast",
+          "deep black",
+          "midnight blue",
+          "eye-friendly",
+          "OLED",
+          "night mode",
+          "power efficient"
+        ]
+      },
+      "8": {
+        "title": "Accessible & Ethical",
+        "tags": [
+          "General",
+          "Accessible",
+          "inclusive interface",
+          "high contrast",
+          "large text (16px+)",
+          "keyboard navigation",
+          "screen reader friendly",
+          "accessibility standards aware",
+          "focus state",
+          "semantic"
+        ]
+      },
+      "9": {
+        "title": "Claymorphism",
+        "tags": [
+          "General",
+          "Soft 3D",
+          "chunky",
+          "playful",
+          "toy-like",
+          "bubbly",
+          "thick borders (3-4px)",
+          "double shadows",
+          "rounded (16-24px)"
+        ]
+      },
+      "10": {
+        "title": "Aurora UI",
+        "tags": [
+          "General",
+          "Vibrant gradients",
+          "smooth blend",
+          "Northern Lights effect",
+          "mesh gradient",
+          "luminous",
+          "atmospheric",
+          "abstract"
+        ]
+      },
+      "11": {
+        "title": "Retro-Futurism",
+        "tags": [
+          "General",
+          "Vintage sci-fi",
+          "80s aesthetic",
+          "neon glow",
+          "geometric patterns",
+          "CRT scanlines",
+          "pixel art",
+          "cyberpunk",
+          "synthwave"
+        ]
+      },
+      "12": {
+        "title": "Flat Design",
+        "tags": [
+          "General",
+          "2D",
+          "minimalist",
+          "bold colors",
+          "no shadows",
+          "clean lines",
+          "simple shapes",
+          "typography-focused",
+          "modern",
+          "icon-heavy"
+        ]
+      },
+      "13": {
+        "title": "Skeuomorphism",
+        "tags": [
+          "General",
+          "Realistic",
+          "texture",
+          "depth",
+          "3D appearance",
+          "real-world metaphors",
+          "shadows",
+          "gradients",
+          "tactile",
+          "detailed",
+          "material"
+        ]
+      },
+      "14": {
+        "title": "Liquid Glass",
+        "tags": [
+          "Platform/Material",
+          "dynamic material",
+          "optical glass",
+          "translucency",
+          "lensing",
+          "refraction",
+          "fluid morphing",
+          "system navigation"
+        ]
+      },
+      "15": {
+        "title": "Motion-Driven",
+        "tags": [
+          "General",
+          "Animation-heavy",
+          "microinteractions",
+          "smooth transitions",
+          "scroll effects",
+          "parallax",
+          "entrance anim",
+          "page transitions"
+        ]
+      },
+      "16": {
+        "title": "Micro-interactions",
+        "tags": [
+          "General",
+          "Small animations",
+          "gesture-based",
+          "tactile feedback",
+          "subtle animations",
+          "contextual interactions",
+          "responsive"
+        ]
+      },
+      "17": {
+        "title": "Inclusive Design",
+        "tags": [
+          "General",
+          "Accessible",
+          "color-blind friendly",
+          "high contrast",
+          "haptic feedback",
+          "voice interaction",
+          "screen reader",
+          "enhanced contrast targets",
+          "universal"
+        ]
+      },
+      "18": {
+        "title": "Zero Interface",
+        "tags": [
+          "General",
+          "Minimal visible UI",
+          "voice-first",
+          "gesture-based",
+          "AI-driven",
+          "invisible controls",
+          "predictive",
+          "context-aware",
+          "ambient"
+        ]
+      },
+      "19": {
+        "title": "Soft UI Evolution",
+        "tags": [
+          "General",
+          "Evolved soft UI",
+          "better contrast",
+          "modern aesthetics",
+          "subtle depth",
+          "accessibility-focused",
+          "improved shadows",
+          "hybrid"
+        ]
+      },
+      "20": {
+        "title": "Hero-Centric Design",
+        "tags": [
+          "Landing Page",
+          "Large hero section",
+          "compelling headline",
+          "high-contrast CTA",
+          "product showcase",
+          "value proposition",
+          "hero image/video",
+          "dramatic visual"
+        ]
+      },
+      "21": {
+        "title": "Conversion-Optimized",
+        "tags": [
+          "Landing Page",
+          "Form-focused",
+          "minimalist design",
+          "single CTA focus",
+          "high contrast",
+          "urgency elements",
+          "trust signals",
+          "social proof",
+          "clear value"
+        ]
+      },
+      "22": {
+        "title": "Feature-Rich Showcase",
+        "tags": [
+          "Landing Page",
+          "Multiple feature sections",
+          "grid layout",
+          "benefit cards",
+          "visual feature demonstrations",
+          "interactive elements",
+          "problem-solution pairs"
+        ]
+      },
+      "23": {
+        "title": "Minimal & Direct",
+        "tags": [
+          "Landing Page",
+          "Minimal text",
+          "white space heavy",
+          "single column layout",
+          "direct messaging",
+          "clean typography",
+          "visual-centric",
+          "fast-loading"
+        ]
+      },
+      "24": {
+        "title": "Social Proof-Focused",
+        "tags": [
+          "Landing Page",
+          "Testimonials prominent",
+          "client logos displayed",
+          "case studies sections",
+          "reviews/ratings",
+          "user avatars",
+          "success metrics",
+          "credibility markers"
+        ]
+      },
+      "25": {
+        "title": "Interactive Product Demo",
+        "tags": [
+          "Landing Page",
+          "Embedded product mockup/video",
+          "interactive elements",
+          "product walkthrough",
+          "step-by-step guides",
+          "hover-to-reveal features",
+          "embedded demos"
+        ]
+      },
+      "26": {
+        "title": "Trust & Authority",
+        "tags": [
+          "Landing Page",
+          "Certificates/badges displayed",
+          "expert credentials",
+          "case studies with metrics",
+          "before/after comparisons",
+          "industry recognition",
+          "security badges"
+        ]
+      },
+      "27": {
+        "title": "Storytelling-Driven",
+        "tags": [
+          "Landing Page",
+          "Narrative flow",
+          "visual story progression",
+          "section transitions",
+          "consistent character/brand voice",
+          "emotional messaging",
+          "journey visualization"
+        ]
+      },
+      "28": {
+        "title": "Data-Dense Dashboard",
+        "tags": [
+          "BI/Analytics",
+          "Multiple charts/widgets",
+          "data tables",
+          "KPI cards",
+          "minimal padding",
+          "grid layout",
+          "space-efficient",
+          "maximum data visibility"
+        ]
+      },
+      "29": {
+        "title": "Heat Map & Heatmap Style",
+        "tags": [
+          "BI/Analytics",
+          "Color-coded grid/matrix",
+          "data intensity visualization",
+          "geographical heat maps",
+          "correlation matrices",
+          "cell-based representation",
+          "gradient coloring"
+        ]
+      },
+      "30": {
+        "title": "Executive Dashboard",
+        "tags": [
+          "BI/Analytics",
+          "High-level KPIs",
+          "large key metrics",
+          "minimal detail",
+          "summary view",
+          "trend indicators",
+          "at-a-glance insights",
+          "executive summary"
+        ]
+      },
+      "31": {
+        "title": "Real-Time Monitoring",
+        "tags": [
+          "BI/Analytics",
+          "Live data updates",
+          "status indicators",
+          "alert notifications",
+          "streaming data visualization",
+          "active monitoring",
+          "streaming charts"
+        ]
+      },
+      "32": {
+        "title": "Drill-Down Analytics",
+        "tags": [
+          "BI/Analytics",
+          "Hierarchical data exploration",
+          "expandable sections",
+          "interactive drill-down paths",
+          "summary-to-detail flow",
+          "context preservation"
+        ]
+      },
+      "33": {
+        "title": "Comparative Analysis Dashboard",
+        "tags": [
+          "BI/Analytics",
+          "Side-by-side comparisons",
+          "period-over-period metrics",
+          "A/B test results",
+          "regional comparisons",
+          "performance benchmarks"
+        ]
+      },
+      "34": {
+        "title": "Predictive Analytics",
+        "tags": [
+          "BI/Analytics",
+          "Forecast lines",
+          "confidence intervals",
+          "trend projections",
+          "scenario modeling",
+          "AI-driven insights",
+          "anomaly detection visualization"
+        ]
+      },
+      "35": {
+        "title": "User Behavior Analytics",
+        "tags": [
+          "BI/Analytics",
+          "Funnel visualization",
+          "user flow diagrams",
+          "conversion tracking",
+          "engagement metrics",
+          "user journey mapping",
+          "cohort analysis"
+        ]
+      },
+      "36": {
+        "title": "Financial Dashboard",
+        "tags": [
+          "BI/Analytics",
+          "Revenue metrics",
+          "profit/loss visualization",
+          "budget tracking",
+          "financial ratios",
+          "portfolio performance",
+          "cash flow",
+          "audit trail"
+        ]
+      },
+      "37": {
+        "title": "Sales Intelligence Dashboard",
+        "tags": [
+          "BI/Analytics",
+          "Deal pipeline",
+          "sales metrics",
+          "territory performance",
+          "sales rep leaderboard",
+          "win-loss analysis",
+          "quota tracking",
+          "forecast accuracy"
+        ]
+      },
+      "38": {
+        "title": "Neubrutalism",
+        "tags": [
+          "General",
+          "Bold borders",
+          "black outlines",
+          "primary colors",
+          "thick shadows",
+          "no gradients",
+          "flat colors",
+          "45° shadows",
+          "playful",
+          "Gen Z"
+        ]
+      },
+      "39": {
+        "title": "Bento Box Grid",
+        "tags": [
+          "General",
+          "Modular cards",
+          "asymmetric grid",
+          "varied sizes",
+          "Apple-style",
+          "dashboard tiles",
+          "negative space",
+          "clean hierarchy",
+          "cards"
+        ]
+      },
+      "40": {
+        "title": "Y2K Aesthetic",
+        "tags": [
+          "General",
+          "Neon pink",
+          "chrome",
+          "metallic",
+          "bubblegum",
+          "iridescent",
+          "glossy",
+          "retro-futurism",
+          "2000s",
+          "futuristic nostalgia"
+        ]
+      },
+      "41": {
+        "title": "Cyberpunk UI",
+        "tags": [
+          "General",
+          "Neon",
+          "dark mode",
+          "terminal",
+          "HUD",
+          "sci-fi",
+          "glitch",
+          "dystopian",
+          "futuristic",
+          "matrix",
+          "tech noir"
+        ]
+      },
+      "42": {
+        "title": "Organic Biophilic",
+        "tags": [
+          "General",
+          "Nature",
+          "organic shapes",
+          "green",
+          "sustainable",
+          "rounded",
+          "flowing",
+          "wellness",
+          "earthy",
+          "natural textures"
+        ]
+      },
+      "43": {
+        "title": "AI-Native UI",
+        "tags": [
+          "General",
+          "Chatbot",
+          "conversational",
+          "voice",
+          "assistant",
+          "agentic",
+          "ambient",
+          "minimal chrome",
+          "streaming text",
+          "AI interactions"
+        ]
+      },
+      "44": {
+        "title": "Memphis Design",
+        "tags": [
+          "General",
+          "80s",
+          "geometric",
+          "playful",
+          "postmodern",
+          "shapes",
+          "patterns",
+          "squiggles",
+          "triangles",
+          "neon",
+          "abstract"
+        ]
+      },
+      "45": {
+        "title": "Vaporwave",
+        "tags": [
+          "General",
+          "Synthwave",
+          "retro-futuristic",
+          "80s-90s",
+          "neon",
+          "glitch",
+          "nostalgic",
+          "sunset gradient",
+          "dreamy",
+          "aesthetic"
+        ]
+      },
+      "46": {
+        "title": "Dimensional Layering",
+        "tags": [
+          "General",
+          "Depth",
+          "overlapping",
+          "z-index",
+          "layers",
+          "3D",
+          "shadows",
+          "elevation",
+          "floating",
+          "cards",
+          "spatial hierarchy"
+        ]
+      },
+      "47": {
+        "title": "Exaggerated Minimalism",
+        "tags": [
+          "General",
+          "Bold minimalism",
+          "oversized typography",
+          "high contrast",
+          "negative space",
+          "loud minimal",
+          "statement design"
+        ]
+      },
+      "48": {
+        "title": "Kinetic Typography",
+        "tags": [
+          "General",
+          "Motion text",
+          "animated type",
+          "moving letters",
+          "dynamic",
+          "typing effect",
+          "morphing",
+          "scroll-triggered text"
+        ]
+      },
+      "49": {
+        "title": "Parallax Storytelling",
+        "tags": [
+          "General",
+          "Scroll-driven",
+          "narrative",
+          "layered scrolling",
+          "immersive",
+          "progressive disclosure",
+          "cinematic",
+          "scroll-triggered"
+        ]
+      },
+      "50": {
+        "title": "Swiss Modernism 2.0",
+        "tags": [
+          "General",
+          "Grid system",
+          "Helvetica",
+          "modular",
+          "asymmetric",
+          "international style",
+          "rational",
+          "clean",
+          "mathematical spacing"
+        ]
+      },
+      "51": {
+        "title": "HUD / Sci-Fi FUI",
+        "tags": [
+          "General",
+          "Futuristic",
+          "technical",
+          "wireframe",
+          "neon",
+          "data",
+          "transparency",
+          "iron man",
+          "sci-fi",
+          "interface"
+        ]
+      },
+      "52": {
+        "title": "Pixel Art",
+        "tags": [
+          "General",
+          "Retro",
+          "8-bit",
+          "16-bit",
+          "gaming",
+          "blocky",
+          "nostalgic",
+          "pixelated",
+          "arcade"
+        ]
+      },
+      "53": {
+        "title": "Bento Grids (Legacy)",
+        "tags": [
+          "General",
+          "Apple-style",
+          "modular",
+          "cards",
+          "organized",
+          "clean",
+          "hierarchy",
+          "grid",
+          "rounded",
+          "soft"
+        ]
+      },
+      "55": {
+        "title": "Spatial UI (VisionOS)",
+        "tags": [
+          "General",
+          "Glass",
+          "depth",
+          "immersion",
+          "spatial",
+          "translucent",
+          "gaze",
+          "gesture",
+          "apple",
+          "vision-pro"
+        ]
+      },
+      "56": {
+        "title": "E-Ink / Paper",
+        "tags": [
+          "General",
+          "Paper-like",
+          "matte",
+          "high contrast",
+          "texture",
+          "reading",
+          "calm",
+          "slow tech",
+          "monochrome"
+        ]
+      },
+      "57": {
+        "title": "Gen Z Chaos / Maximalism",
+        "tags": [
+          "General",
+          "Chaos",
+          "clutter",
+          "stickers",
+          "raw",
+          "collage",
+          "mixed media",
+          "loud",
+          "internet culture",
+          "ironic"
+        ]
+      },
+      "58": {
+        "title": "Biomimetic / Organic 2.0",
+        "tags": [
+          "General",
+          "Nature-inspired",
+          "cellular",
+          "fluid",
+          "breathing",
+          "generative",
+          "algorithms",
+          "life-like"
+        ]
+      },
+      "59": {
+        "title": "Anti-Polish / Raw Aesthetic",
+        "tags": [
+          "General",
+          "Hand-drawn",
+          "collage",
+          "scanned textures",
+          "unfinished",
+          "imperfect",
+          "authentic",
+          "human",
+          "sketch",
+          "raw marks",
+          "creative process"
+        ]
+      },
+      "60": {
+        "title": "Tactile Digital / Deformable UI",
+        "tags": [
+          "General",
+          "Jelly buttons",
+          "chrome",
+          "clay",
+          "squishy",
+          "deformable",
+          "bouncy",
+          "physical",
+          "tactile feedback",
+          "press response"
+        ]
+      },
+      "61": {
+        "title": "Nature Distilled",
+        "tags": [
+          "General",
+          "Muted earthy",
+          "skin tones",
+          "wood",
+          "soil",
+          "sand",
+          "terracotta",
+          "warmth",
+          "organic materials",
+          "handmade warmth"
+        ]
+      },
+      "62": {
+        "title": "Interactive Cursor Design",
+        "tags": [
+          "General",
+          "Custom cursor",
+          "cursor as tool",
+          "hover effects",
+          "cursor feedback",
+          "pointer transformation",
+          "cursor trail",
+          "magnetic cursor"
+        ]
+      },
+      "63": {
+        "title": "Voice-First Multimodal",
+        "tags": [
+          "General",
+          "Voice UI",
+          "multimodal",
+          "audio feedback",
+          "conversational",
+          "hands-free",
+          "ambient",
+          "contextual",
+          "speech recognition"
+        ]
+      },
+      "64": {
+        "title": "3D Product Preview",
+        "tags": [
+          "General",
+          "360 product view",
+          "rotatable",
+          "zoomable",
+          "touch-to-spin",
+          "AR preview",
+          "product configurator",
+          "interactive 3D model"
+        ]
+      },
+      "65": {
+        "title": "Gradient Mesh / Aurora Evolved",
+        "tags": [
+          "General",
+          "Complex gradients",
+          "mesh gradients",
+          "multi-color blend",
+          "aurora effect",
+          "flowing colors",
+          "iridescent",
+          "holographic",
+          "prismatic"
+        ]
+      },
+      "66": {
+        "title": "Editorial Grid / Magazine",
+        "tags": [
+          "General",
+          "Magazine layout",
+          "asymmetric grid",
+          "editorial typography",
+          "pull quotes",
+          "drop caps",
+          "column layout",
+          "print-inspired"
+        ]
+      },
+      "67": {
+        "title": "Chromatic Aberration / RGB Split",
+        "tags": [
+          "General",
+          "RGB split",
+          "color fringing",
+          "glitch",
+          "retro tech",
+          "VHS",
+          "analog error",
+          "distortion",
+          "lens effect"
+        ]
+      },
+      "68": {
+        "title": "Vintage Analog / Retro Film",
+        "tags": [
+          "General",
+          "Film grain",
+          "VHS",
+          "cassette tape",
+          "polaroid",
+          "analog warmth",
+          "faded colors",
+          "light leaks",
+          "vintage photography"
+        ]
+      },
+      "69": {
+        "title": "Bauhaus (包豪斯)",
+        "tags": [
+          "Mobile",
+          "bauhaus",
+          "geometric",
+          "constructivist",
+          "primary colors",
+          "hard shadow",
+          "bold",
+          "tactile",
+          "functional",
+          "poster",
+          "mechanical"
+        ]
+      },
+      "70": {
+        "title": "Minimalist Monochrome",
+        "tags": [
+          "Mobile",
+          "monochrome",
+          "black white",
+          "editorial",
+          "austere",
+          "typographic",
+          "sharp",
+          "zero radius",
+          "high contrast",
+          "brutalist",
+          "pocket editorial"
+        ]
+      },
+      "71": {
+        "title": "Modern Dark (Cinema Mobile)",
+        "tags": [
+          "Mobile",
+          "dark mode",
+          "cinematic",
+          "ambient light",
+          "glassmorphism",
+          "deep black",
+          "indigo",
+          "glow",
+          "blur",
+          "atmospheric",
+          "reanimated"
+        ]
+      },
+      "72": {
+        "title": "SaaS Mobile (High-Tech Boutique)",
+        "tags": [
+          "Mobile",
+          "saas",
+          "electric blue",
+          "gradient",
+          "fintech",
+          "spring animation",
+          "dual font",
+          "glassmorphism",
+          "boutique",
+          "premium",
+          "calistoga"
+        ]
+      },
+      "73": {
+        "title": "Terminal CLI (Mobile)",
+        "tags": [
+          "Mobile",
+          "terminal",
+          "cli",
+          "matrix green",
+          "monospace",
+          "hacker",
+          "ascii",
+          "command line",
+          "developer",
+          "web3",
+          "crypto"
+        ]
+      },
+      "74": {
+        "title": "Kinetic Brutalism (Mobile)",
+        "tags": [
+          "Mobile",
+          "kinetic",
+          "brutalism",
+          "motion",
+          "marquee",
+          "acid yellow",
+          "uppercase",
+          "oversized",
+          "aggressive typography",
+          "street",
+          "zine"
+        ]
+      },
+      "75": {
+        "title": "Flat Design Mobile (Touch-First)",
+        "tags": [
+          "Mobile",
+          "flat",
+          "2D",
+          "no shadow",
+          "color blocking",
+          "geometric",
+          "bold",
+          "poster",
+          "icon",
+          "touch-first",
+          "minimal"
+        ]
+      },
+      "76": {
+        "title": "Material 3 Expressive (Mobile)",
+        "tags": [
+          "Mobile",
+          "material 3 expressive",
+          "vibrant color",
+          "spring motion",
+          "adaptive components",
+          "flexible typography",
+          "contrasting shapes",
+          "android"
+        ]
+      },
+      "77": {
+        "title": "Neo Brutalism (Mobile)",
+        "tags": [
+          "Mobile",
+          "neo brutalism",
+          "pop art",
+          "stickers",
+          "thick borders",
+          "cream background",
+          "hot red",
+          "vivid yellow",
+          "soft violet",
+          "hard offset shadow",
+          "mechanical press"
+        ]
+      },
+      "78": {
+        "title": "Bold Typography (Mobile Poster)",
+        "tags": [
+          "Mobile",
+          "bold typography",
+          "editorial",
+          "poster",
+          "broadsheet",
+          "vermillion",
+          "negative space",
+          "edge-to-edge type",
+          "underline CTA",
+          "near-black",
+          "warm white"
+        ]
+      },
+      "79": {
+        "title": "Academia (Scholarly Mobile)",
+        "tags": [
+          "Mobile",
+          "academia",
+          "library",
+          "mahogany",
+          "parchment",
+          "brass",
+          "crimson",
+          "serif",
+          "drop cap",
+          "arch-top",
+          "vignette"
+        ]
+      },
+      "80": {
+        "title": "Cyberpunk Mobile HUD",
+        "tags": [
+          "Mobile",
+          "cyberpunk",
+          "neon",
+          "glitch",
+          "chamfered",
+          "orbitron",
+          "jetbrains",
+          "scanlines",
+          "crt",
+          "hud",
+          "matrix"
+        ]
+      },
+      "82": {
+        "title": "Claymorphism (Mobile)",
+        "tags": [
+          "Mobile",
+          "claymorphism",
+          "clay",
+          "3d",
+          "soft",
+          "bubbly",
+          "candy",
+          "playful",
+          "rounded",
+          "squish",
+          "tactile"
+        ]
+      },
+      "83": {
+        "title": "Enterprise SaaS (Mobile)",
+        "tags": [
+          "Mobile",
+          "enterprise",
+          "saas",
+          "b2b",
+          "professional",
+          "indigo",
+          "violet",
+          "gradient",
+          "polished",
+          "trustworthy",
+          "clean"
+        ]
+      },
+      "84": {
+        "title": "Sketch Hand-Drawn (Mobile)",
+        "tags": [
+          "Mobile",
+          "sketch",
+          "hand-drawn",
+          "handwriting",
+          "wobbly",
+          "imperfect",
+          "paper",
+          "kalam",
+          "organic",
+          "collage",
+          "post-it"
+        ]
+      },
+      "85": {
+        "title": "Neumorphism (Mobile)",
+        "tags": [
+          "Mobile",
+          "neumorphism",
+          "soft ui",
+          "dual shadow",
+          "extruded",
+          "inset",
+          "clay surface",
+          "monochromatic",
+          "cool grey",
+          "haptic",
+          "ceramic"
+        ]
+      },
+      "86": {
+        "title": "Fluent 2",
+        "tags": [
+          "Platform/System",
+          "fluent 2",
+          "microsoft",
+          "enterprise",
+          "calm",
+          "rounded",
+          "tokenized",
+          "cross-platform",
+          "copilot"
+        ]
+      },
+      "87": {
+        "title": "Shopify Polaris",
+        "tags": [
+          "Platform/System",
+          "shopify polaris",
+          "merchant admin",
+          "commerce",
+          "checkout",
+          "web components",
+          "app home"
+        ]
+      },
+      "88": {
+        "title": "Adobe Spectrum",
+        "tags": [
+          "Platform/System",
+          "adobe spectrum",
+          "creative tools",
+          "enterprise",
+          "content creation",
+          "tokenized",
+          "cross-platform"
+        ]
+      },
+      "89": {
+        "title": "Spectrum 2",
+        "tags": [
+          "Platform/System",
+          "spectrum 2",
+          "adobe",
+          "expressive",
+          "approachable",
+          "adaptive",
+          "inclusive",
+          "creative tools"
+        ]
+      },
+      "90": {
+        "title": "Apple Native Experience",
+        "tags": [
+          "Platform/System",
+          "apple native experience",
+          "native app",
+          "iOS",
+          "iPadOS",
+          "macOS",
+          "SwiftUI",
+          "UIKit",
+          "AppKit",
+          "Human Interface Guidelines",
+          "platform-aware"
+        ]
+      }
+    },
+    "landing.csv": {
+      "1": {
+        "title": "Hero + Features + CTA",
+        "tags": [
+          "hero",
+          "hero-centric",
+          "hero-centric design",
+          "features",
+          "feature-rich",
+          "feature-rich showcase",
+          "cta",
+          "call-to-action"
+        ]
+      },
+      "2": {
+        "title": "Hero + Testimonials + CTA",
+        "tags": [
+          "hero",
+          "testimonials",
+          "social-proof",
+          "social-proof-focused",
+          "social proof focused",
+          "trust",
+          "reviews",
+          "cta",
+          "carousel accessibility",
+          "keyboard accessible carousel"
+        ]
+      },
+      "3": {
+        "title": "Product Demo + Features",
+        "tags": [
+          "demo",
+          "product-demo",
+          "features",
+          "showcase",
+          "interactive",
+          "interactive-product-demo",
+          "interactive product demo"
+        ]
+      },
+      "4": {
+        "title": "Minimal Single Column",
+        "tags": [
+          "minimal",
+          "simple",
+          "direct",
+          "minimal & direct",
+          "minimal-direct",
+          "single-column",
+          "clean"
+        ]
+      },
+      "5": {
+        "title": "Funnel (3-Step Conversion)",
+        "tags": [
+          "funnel",
+          "conversion",
+          "conversion-optimized",
+          "conversion optimized",
+          "steps",
+          "wizard",
+          "onboarding"
+        ]
+      },
+      "6": {
+        "title": "Comparison Table + CTA",
+        "tags": [
+          "comparison",
+          "table",
+          "compare",
+          "versus",
+          "cta"
+        ]
+      },
+      "7": {
+        "title": "Lead Magnet + Form",
+        "tags": [
+          "lead",
+          "form",
+          "signup",
+          "capture",
+          "email",
+          "magnet"
+        ]
+      },
+      "8": {
+        "title": "Pricing Page + CTA",
+        "tags": [
+          "pricing",
+          "plans",
+          "tiers",
+          "comparison",
+          "cta"
+        ]
+      },
+      "9": {
+        "title": "Video-First Hero",
+        "tags": [
+          "video",
+          "hero",
+          "media",
+          "visual",
+          "engaging"
+        ]
+      },
+      "10": {
+        "title": "Scroll-Triggered Storytelling",
+        "tags": [
+          "storytelling",
+          "scroll",
+          "narrative",
+          "story",
+          "immersive"
+        ]
+      },
+      "11": {
+        "title": "AI Personalization Landing",
+        "tags": [
+          "ai",
+          "personalization",
+          "smart",
+          "recommendation",
+          "dynamic"
+        ]
+      },
+      "12": {
+        "title": "Waitlist/Coming Soon",
+        "tags": [
+          "waitlist",
+          "coming-soon",
+          "launch",
+          "early-access",
+          "notify",
+          "countdown accessibility",
+          "pause animation",
+          "reduced motion final state",
+          "verified waitlist count"
+        ]
+      },
+      "13": {
+        "title": "Comparison Table Focus",
+        "tags": [
+          "comparison",
+          "table",
+          "versus",
+          "compare",
+          "features"
+        ]
+      },
+      "14": {
+        "title": "Pricing-Focused Landing",
+        "tags": [
+          "pricing",
+          "price",
+          "cost",
+          "plans",
+          "subscription"
+        ]
+      },
+      "15": {
+        "title": "App Store Style Landing",
+        "tags": [
+          "app",
+          "mobile",
+          "download",
+          "store",
+          "install",
+          "carousel accessibility",
+          "keyboard accessible carousel",
+          "pause auto rotation",
+          "reduced motion final state",
+          "single pointer buttons"
+        ]
+      },
+      "16": {
+        "title": "FAQ/Documentation Landing",
+        "tags": [
+          "faq",
+          "documentation",
+          "help",
+          "support",
+          "questions",
+          "faq/documentation",
+          "knowledge base"
+        ]
+      },
+      "17": {
+        "title": "Immersive/Interactive Experience",
+        "tags": [
+          "immersive",
+          "interactive",
+          "experience",
+          "3d",
+          "animation",
+          "immersive/interactive experience"
+        ]
+      },
+      "18": {
+        "title": "Event/Conference Landing",
+        "tags": [
+          "event",
+          "conference",
+          "meetup",
+          "registration",
+          "schedule",
+          "hero-centric design",
+          "hero-centric",
+          "countdown accessibility",
+          "pause animation",
+          "reduced motion final state"
+        ]
+      },
+      "19": {
+        "title": "Product Review/Ratings Focused",
+        "tags": [
+          "reviews",
+          "ratings",
+          "testimonials",
+          "social-proof",
+          "social-proof-focused",
+          "stars"
+        ]
+      },
+      "20": {
+        "title": "Community/Forum Landing",
+        "tags": [
+          "community",
+          "forum",
+          "social",
+          "members",
+          "discussion",
+          "verified member count",
+          "live update accessibility",
+          "pause updates",
+          "reduced motion final state"
+        ]
+      },
+      "21": {
+        "title": "Before-After Transformation",
+        "tags": [
+          "before-after",
+          "transformation",
+          "results",
+          "comparison",
+          "accessible drag interaction",
+          "drag single pointer alternative",
+          "keyboard drag alternative"
+        ]
+      },
+      "22": {
+        "title": "Marketplace / Directory",
+        "tags": [
+          "marketplace",
+          "directory",
+          "search",
+          "listing",
+          "carousel accessibility",
+          "keyboard accessible carousel",
+          "pause auto rotation",
+          "reduced motion final state",
+          "marketplace carousel",
+          "keyboard carousel controls"
+        ]
+      },
+      "23": {
+        "title": "Newsletter / Content First",
+        "tags": [
+          "newsletter",
+          "content",
+          "writer",
+          "blog",
+          "subscribe",
+          "minimal & direct",
+          "minimal-direct",
+          "verified subscriber count",
+          "dated social proof"
+        ]
+      },
+      "24": {
+        "title": "Webinar Registration",
+        "tags": [
+          "webinar",
+          "registration",
+          "event",
+          "training",
+          "live",
+          "webinar ticker accessibility",
+          "pause ticker",
+          "verified seat availability",
+          "verified live status",
+          "reduced motion final state"
+        ]
+      },
+      "25": {
+        "title": "Enterprise Gateway",
+        "tags": [
+          "enterprise",
+          "corporate",
+          "gateway",
+          "solutions",
+          "portal",
+          "trust",
+          "authority",
+          "trust & authority",
+          "carousel accessibility",
+          "keyboard accessible carousel"
+        ]
+      },
+      "26": {
+        "title": "Portfolio Grid",
+        "tags": [
+          "portfolio",
+          "grid",
+          "showcase",
+          "gallery",
+          "masonry",
+          "portfolio grid + visuals"
+        ]
+      },
+      "27": {
+        "title": "Horizontal Scroll Journey",
+        "tags": [
+          "horizontal",
+          "scroll",
+          "journey",
+          "gallery",
+          "storytelling",
+          "panoramic",
+          "storytelling-driven"
+        ]
+      },
+      "28": {
+        "title": "Bento Grid Showcase",
+        "tags": [
+          "bento",
+          "grid",
+          "features",
+          "modular",
+          "apple-style",
+          "showcase",
+          "feature-rich showcase"
+        ]
+      },
+      "29": {
+        "title": "Interactive 3D Configurator",
+        "tags": [
+          "3d",
+          "configurator",
+          "customizer",
+          "interactive",
+          "product",
+          "interactive product demo",
+          "accessible drag interaction",
+          "drag single pointer alternative",
+          "keyboard drag alternative"
+        ]
+      },
+      "30": {
+        "title": "AI-Driven Dynamic Landing",
+        "tags": [
+          "ai",
+          "dynamic",
+          "personalized",
+          "adaptive",
+          "generative"
+        ]
+      },
+      "31": {
+        "title": "Feature-Rich Showcase",
+        "tags": [
+          "feature-rich",
+          "feature-rich showcase",
+          "features",
+          "showcase",
+          "product showcase"
+        ]
+      },
+      "32": {
+        "title": "Hero-Centric Design",
+        "tags": [
+          "hero-centric",
+          "hero-centric design",
+          "hero-first",
+          "hero above fold"
+        ]
+      },
+      "33": {
+        "title": "Trust & Authority + Conversion",
+        "tags": [
+          "trust & authority",
+          "trust",
+          "authority",
+          "conversion",
+          "credibility",
+          "enterprise",
+          "carousel accessibility",
+          "keyboard accessible carousel",
+          "pause auto rotation",
+          "reduced motion final state"
+        ]
+      },
+      "34": {
+        "title": "Real-Time / Operations Landing",
+        "tags": [
+          "real-time",
+          "real-time monitor",
+          "operations",
+          "dashboard",
+          "telemetry",
+          "live data",
+          "live ticker accessibility",
+          "pause live updates",
+          "verified live status",
+          "reduced motion final state"
+        ]
+      }
+    },
+    "motion.csv": {
+      "1": {
+        "title": "Hover Micro-interaction (Subtle)",
+        "tags": [
+          "Hover Micro-interaction",
+          "Subtle",
+          "hover",
+          "button",
+          "opacity",
+          "lift",
+          "press feedback"
+        ]
+      },
+      "2": {
+        "title": "Hover Micro-interaction (Standard)",
+        "tags": [
+          "Hover Micro-interaction",
+          "Standard",
+          "hover",
+          "card",
+          "scale",
+          "tilt",
+          "cursor feedback"
+        ]
+      },
+      "3": {
+        "title": "Hover Micro-interaction (Complex)",
+        "tags": [
+          "Hover Micro-interaction",
+          "Complex",
+          "hover",
+          "magnetic",
+          "cursor follow",
+          "3d tilt",
+          "removable event listener cleanup"
+        ]
+      },
+      "4": {
+        "title": "Scroll Reveal (Subtle)",
+        "tags": [
+          "Scroll Reveal",
+          "Subtle",
+          "scroll",
+          "fade in",
+          "reveal",
+          "on view"
+        ]
+      },
+      "5": {
+        "title": "Scroll Reveal (Standard)",
+        "tags": [
+          "Scroll Reveal",
+          "Standard",
+          "scroll",
+          "slide up",
+          "staggered section",
+          "reveal"
+        ]
+      },
+      "6": {
+        "title": "Scroll Reveal (Complex)",
+        "tags": [
+          "Scroll Reveal",
+          "Complex",
+          "scroll",
+          "pin",
+          "scrub",
+          "storytelling",
+          "scrollytelling"
+        ]
+      },
+      "7": {
+        "title": "Stagger List (Subtle)",
+        "tags": [
+          "Stagger List",
+          "Subtle",
+          "list",
+          "stagger",
+          "cards",
+          "grid entrance"
+        ]
+      },
+      "8": {
+        "title": "Stagger List (Standard)",
+        "tags": [
+          "Stagger List",
+          "Standard",
+          "grid",
+          "bento",
+          "cards",
+          "staggered scale"
+        ]
+      },
+      "9": {
+        "title": "Stagger List (Complex)",
+        "tags": [
+          "Stagger List",
+          "Complex",
+          "stagger",
+          "wave",
+          "text reveal",
+          "split text"
+        ]
+      },
+      "10": {
+        "title": "Page Transition (Subtle)",
+        "tags": [
+          "Page Transition",
+          "Subtle",
+          "route change",
+          "fade",
+          "page transition"
+        ]
+      },
+      "11": {
+        "title": "Page Transition (Standard)",
+        "tags": [
+          "Page Transition",
+          "Standard",
+          "route change",
+          "slide",
+          "overlay wipe"
+        ]
+      },
+      "12": {
+        "title": "Page Transition (Complex)",
+        "tags": [
+          "Page Transition",
+          "Complex",
+          "shared element",
+          "morph",
+          "hero transition"
+        ]
+      },
+      "13": {
+        "title": "Parallax Scroll (Subtle)",
+        "tags": [
+          "Parallax Scroll",
+          "Subtle",
+          "parallax",
+          "background",
+          "depth",
+          "scroll speed"
+        ]
+      },
+      "14": {
+        "title": "Parallax Scroll (Standard)",
+        "tags": [
+          "Parallax Scroll",
+          "Standard",
+          "multi-layer parallax",
+          "depth",
+          "hero background"
+        ]
+      },
+      "15": {
+        "title": "Loading / Skeleton (Subtle)",
+        "tags": [
+          "Loading / Skeleton",
+          "Subtle",
+          "loading",
+          "skeleton",
+          "shimmer",
+          "pulse",
+          "stop animation offscreen",
+          "visibility pause",
+          "reduced motion final state"
+        ]
+      },
+      "16": {
+        "title": "Loading / Skeleton (Standard)",
+        "tags": [
+          "Loading / Skeleton",
+          "Standard",
+          "progress",
+          "spinner",
+          "morphing loader",
+          "stop animation offscreen",
+          "visibility pause",
+          "timer cleanup",
+          "reduced motion final state"
+        ]
+      },
+      "17": {
+        "title": "Carousel / Auto-Rotation (Standard)",
+        "tags": [
+          "Carousel / Auto-Rotation",
+          "Standard",
+          "carousel",
+          "auto-rotate",
+          "pause",
+          "focus",
+          "hover",
+          "reduced-motion",
+          "stop animation offscreen",
+          "visibility pause",
+          "timer cleanup",
+          "final state"
+        ]
+      },
+      "18": {
+        "title": "Ambient / Continuous Decoration (Subtle)",
+        "tags": [
+          "Ambient / Continuous Decoration",
+          "Subtle",
+          "ambient",
+          "continuous decoration",
+          "breathing",
+          "glow",
+          "pulse",
+          "status indicator",
+          "living widget",
+          "always-on",
+          "amplitude period"
+        ]
+      },
+      "19": {
+        "title": "Ambient / Continuous Decoration (Standard)",
+        "tags": [
+          "Ambient / Continuous Decoration",
+          "Standard",
+          "ambient",
+          "continuous decoration",
+          "status orb",
+          "liquid fill",
+          "layered drift",
+          "living orb",
+          "always-on",
+          "speed layering"
+        ]
+      },
+      "20": {
+        "title": "Ambient / Continuous Decoration (Complex)",
+        "tags": [
+          "Ambient / Continuous Decoration",
+          "Complex",
+          "ambient",
+          "continuous decoration",
+          "nebula",
+          "filament",
+          "clusters",
+          "particles",
+          "depth cues",
+          "living backdrop",
+          "always-on"
+        ]
+      }
+    },
+    "ux-guidelines.csv": {
+      "1": {
+        "title": "Smooth Scroll",
+        "tags": [
+          "Navigation",
+          "Web"
+        ]
+      },
+      "2": {
+        "title": "Sticky Navigation",
+        "tags": [
+          "Navigation",
+          "Web"
+        ]
+      },
+      "3": {
+        "title": "Active State",
+        "tags": [
+          "Navigation",
+          "All"
+        ]
+      },
+      "4": {
+        "title": "Back Button",
+        "tags": [
+          "Navigation",
+          "Mobile"
+        ]
+      },
+      "5": {
+        "title": "Deep Linking",
+        "tags": [
+          "Navigation",
+          "All"
+        ]
+      },
+      "6": {
+        "title": "Breadcrumbs",
+        "tags": [
+          "Navigation",
+          "Web"
+        ]
+      },
+      "7": {
+        "title": "Excessive Motion",
+        "tags": [
+          "Animation",
+          "All"
+        ]
+      },
+      "8": {
+        "title": "Duration Timing",
+        "tags": [
+          "Animation",
+          "All"
+        ]
+      },
+      "9": {
+        "title": "Reduced Motion",
+        "tags": [
+          "Animation",
+          "All"
+        ]
+      },
+      "10": {
+        "title": "Loading States",
+        "tags": [
+          "Animation",
+          "All"
+        ]
+      },
+      "11": {
+        "title": "Hover vs Tap",
+        "tags": [
+          "Animation",
+          "All"
+        ]
+      },
+      "12": {
+        "title": "Continuous Animation",
+        "tags": [
+          "Animation",
+          "All"
+        ]
+      },
+      "13": {
+        "title": "Transform Performance",
+        "tags": [
+          "Animation",
+          "Web"
+        ]
+      },
+      "14": {
+        "title": "Easing Functions",
+        "tags": [
+          "Animation",
+          "All"
+        ]
+      },
+      "15": {
+        "title": "Z-Index Management",
+        "tags": [
+          "Layout",
+          "Web"
+        ]
+      },
+      "16": {
+        "title": "Overflow Hidden",
+        "tags": [
+          "Layout",
+          "Web"
+        ]
+      },
+      "17": {
+        "title": "Fixed Positioning",
+        "tags": [
+          "Layout",
+          "Web"
+        ]
+      },
+      "18": {
+        "title": "Stacking Context",
+        "tags": [
+          "Layout",
+          "Web"
+        ]
+      },
+      "19": {
+        "title": "Content Jumping",
+        "tags": [
+          "Layout",
+          "Web"
+        ]
+      },
+      "20": {
+        "title": "Viewport Units",
+        "tags": [
+          "Layout",
+          "Web"
+        ]
+      },
+      "21": {
+        "title": "Container Width",
+        "tags": [
+          "Layout",
+          "Web"
+        ]
+      },
+      "22": {
+        "title": "Touch Target Size",
+        "tags": [
+          "Touch",
+          "Mobile"
+        ]
+      },
+      "23": {
+        "title": "Touch Spacing",
+        "tags": [
+          "Touch",
+          "Mobile"
+        ]
+      },
+      "24": {
+        "title": "Gesture Conflicts",
+        "tags": [
+          "Touch",
+          "Mobile"
+        ]
+      },
+      "25": {
+        "title": "Tap Delay",
+        "tags": [
+          "Touch",
+          "Mobile"
+        ]
+      },
+      "26": {
+        "title": "Pull to Refresh",
+        "tags": [
+          "Touch",
+          "Mobile"
+        ]
+      },
+      "27": {
+        "title": "Haptic Feedback",
+        "tags": [
+          "Touch",
+          "Mobile"
+        ]
+      },
+      "28": {
+        "title": "Focus States",
+        "tags": [
+          "Interaction",
+          "All"
+        ]
+      },
+      "29": {
+        "title": "Hover States",
+        "tags": [
+          "Interaction",
+          "Web"
+        ]
+      },
+      "30": {
+        "title": "Active States",
+        "tags": [
+          "Interaction",
+          "All"
+        ]
+      },
+      "31": {
+        "title": "Disabled States",
+        "tags": [
+          "Interaction",
+          "All"
+        ]
+      },
+      "32": {
+        "title": "Loading Buttons",
+        "tags": [
+          "Interaction",
+          "All"
+        ]
+      },
+      "33": {
+        "title": "Error Feedback",
+        "tags": [
+          "Interaction",
+          "All"
+        ]
+      },
+      "34": {
+        "title": "Success Feedback",
+        "tags": [
+          "Interaction",
+          "All"
+        ]
+      },
+      "35": {
+        "title": "Confirmation Dialogs",
+        "tags": [
+          "Interaction",
+          "All"
+        ]
+      },
+      "36": {
+        "title": "Color Contrast",
+        "tags": [
+          "Accessibility",
+          "All"
+        ]
+      },
+      "37": {
+        "title": "Color Only",
+        "tags": [
+          "Accessibility",
+          "All"
+        ]
+      },
+      "38": {
+        "title": "Alt Text",
+        "tags": [
+          "Accessibility",
+          "All"
+        ]
+      },
+      "39": {
+        "title": "Heading Hierarchy",
+        "tags": [
+          "Accessibility",
+          "Web"
+        ]
+      },
+      "40": {
+        "title": "ARIA Labels",
+        "tags": [
+          "Accessibility",
+          "All"
+        ]
+      },
+      "41": {
+        "title": "Keyboard Navigation",
+        "tags": [
+          "Accessibility",
+          "Web"
+        ]
+      },
+      "42": {
+        "title": "Screen Reader",
+        "tags": [
+          "Accessibility",
+          "All"
+        ]
+      },
+      "43": {
+        "title": "Form Labels",
+        "tags": [
+          "Accessibility",
+          "All"
+        ]
+      },
+      "44": {
+        "title": "Error Messages",
+        "tags": [
+          "Accessibility",
+          "All"
+        ]
+      },
+      "45": {
+        "title": "Skip Links",
+        "tags": [
+          "Accessibility",
+          "Web"
+        ]
+      },
+      "46": {
+        "title": "Image Optimization",
+        "tags": [
+          "Performance",
+          "All"
+        ]
+      },
+      "47": {
+        "title": "Lazy Loading",
+        "tags": [
+          "Performance",
+          "All"
+        ]
+      },
+      "48": {
+        "title": "Code Splitting",
+        "tags": [
+          "Performance",
+          "Web"
+        ]
+      },
+      "49": {
+        "title": "Caching",
+        "tags": [
+          "Performance",
+          "Web"
+        ]
+      },
+      "50": {
+        "title": "Font Loading",
+        "tags": [
+          "Performance",
+          "Web"
+        ]
+      },
+      "51": {
+        "title": "Third Party Scripts",
+        "tags": [
+          "Performance",
+          "Web"
+        ]
+      },
+      "52": {
+        "title": "Bundle Size",
+        "tags": [
+          "Performance",
+          "Web"
+        ]
+      },
+      "53": {
+        "title": "Render Blocking",
+        "tags": [
+          "Performance",
+          "Web"
+        ]
+      },
+      "54": {
+        "title": "Input Labels",
+        "tags": [
+          "Forms",
+          "All"
+        ]
+      },
+      "55": {
+        "title": "Error Placement",
+        "tags": [
+          "Forms",
+          "All"
+        ]
+      },
+      "56": {
+        "title": "Inline Validation",
+        "tags": [
+          "Forms",
+          "All"
+        ]
+      },
+      "57": {
+        "title": "Input Types",
+        "tags": [
+          "Forms",
+          "All"
+        ]
+      },
+      "58": {
+        "title": "Autofill Support",
+        "tags": [
+          "Forms",
+          "Web"
+        ]
+      },
+      "59": {
+        "title": "Required Indicators",
+        "tags": [
+          "Forms",
+          "All"
+        ]
+      },
+      "60": {
+        "title": "Password Visibility",
+        "tags": [
+          "Forms",
+          "All"
+        ]
+      },
+      "61": {
+        "title": "Submit Feedback",
+        "tags": [
+          "Forms",
+          "All"
+        ]
+      },
+      "62": {
+        "title": "Input Affordance",
+        "tags": [
+          "Forms",
+          "All"
+        ]
+      },
+      "63": {
+        "title": "Mobile Keyboards",
+        "tags": [
+          "Forms",
+          "Mobile"
+        ]
+      },
+      "64": {
+        "title": "Mobile First",
+        "tags": [
+          "Responsive",
+          "Web"
+        ]
+      },
+      "65": {
+        "title": "Breakpoint Testing",
+        "tags": [
+          "Responsive",
+          "Web"
+        ]
+      },
+      "66": {
+        "title": "Touch Friendly",
+        "tags": [
+          "Responsive",
+          "Web"
+        ]
+      },
+      "67": {
+        "title": "Readable Font Size",
+        "tags": [
+          "Responsive",
+          "All"
+        ]
+      },
+      "68": {
+        "title": "Viewport Meta",
+        "tags": [
+          "Responsive",
+          "Web"
+        ]
+      },
+      "69": {
+        "title": "Horizontal Scroll",
+        "tags": [
+          "Responsive",
+          "Web"
+        ]
+      },
+      "70": {
+        "title": "Image Scaling",
+        "tags": [
+          "Responsive",
+          "Web"
+        ]
+      },
+      "71": {
+        "title": "Table Handling",
+        "tags": [
+          "Responsive",
+          "Web"
+        ]
+      },
+      "72": {
+        "title": "Line Height",
+        "tags": [
+          "Typography",
+          "All"
+        ]
+      },
+      "73": {
+        "title": "Line Length",
+        "tags": [
+          "Typography",
+          "Web"
+        ]
+      },
+      "74": {
+        "title": "Font Size Scale",
+        "tags": [
+          "Typography",
+          "All"
+        ]
+      },
+      "75": {
+        "title": "Font Loading",
+        "tags": [
+          "Typography",
+          "Web"
+        ]
+      },
+      "76": {
+        "title": "Contrast Readability",
+        "tags": [
+          "Typography",
+          "All"
+        ]
+      },
+      "77": {
+        "title": "Heading Clarity",
+        "tags": [
+          "Typography",
+          "All"
+        ]
+      },
+      "78": {
+        "title": "Loading Indicators",
+        "tags": [
+          "Feedback",
+          "All"
+        ]
+      },
+      "79": {
+        "title": "Empty States",
+        "tags": [
+          "Feedback",
+          "All"
+        ]
+      },
+      "80": {
+        "title": "Error Recovery",
+        "tags": [
+          "Feedback",
+          "All"
+        ]
+      },
+      "81": {
+        "title": "Progress Indicators",
+        "tags": [
+          "Feedback",
+          "All"
+        ]
+      },
+      "82": {
+        "title": "Toast Notifications",
+        "tags": [
+          "Feedback",
+          "All"
+        ]
+      },
+      "83": {
+        "title": "Confirmation Messages",
+        "tags": [
+          "Feedback",
+          "All"
+        ]
+      },
+      "84": {
+        "title": "Truncation",
+        "tags": [
+          "Content",
+          "All"
+        ]
+      },
+      "85": {
+        "title": "Date Formatting",
+        "tags": [
+          "Content",
+          "All"
+        ]
+      },
+      "86": {
+        "title": "Number Formatting",
+        "tags": [
+          "Content",
+          "All"
+        ]
+      },
+      "87": {
+        "title": "Placeholder Content",
+        "tags": [
+          "Content",
+          "All"
+        ]
+      },
+      "88": {
+        "title": "User Freedom",
+        "tags": [
+          "Onboarding",
+          "All"
+        ]
+      },
+      "89": {
+        "title": "Autocomplete",
+        "tags": [
+          "Search",
+          "Web"
+        ]
+      },
+      "90": {
+        "title": "No Results",
+        "tags": [
+          "Search",
+          "Web"
+        ]
+      },
+      "91": {
+        "title": "Bulk Actions",
+        "tags": [
+          "Data Entry",
+          "Web"
+        ]
+      },
+      "92": {
+        "title": "Disclaimer",
+        "tags": [
+          "AI Interaction",
+          "All"
+        ]
+      },
+      "93": {
+        "title": "Streaming",
+        "tags": [
+          "AI Interaction",
+          "All"
+        ]
+      },
+      "94": {
+        "title": "Gaze Hover",
+        "tags": [
+          "Spatial UI",
+          "VisionOS"
+        ]
+      },
+      "95": {
+        "title": "Depth Layering",
+        "tags": [
+          "Spatial UI",
+          "VisionOS"
+        ]
+      },
+      "96": {
+        "title": "Auto-Play Video",
+        "tags": [
+          "Sustainability",
+          "Web"
+        ]
+      },
+      "97": {
+        "title": "Asset Weight",
+        "tags": [
+          "Sustainability",
+          "Web"
+        ]
+      },
+      "98": {
+        "title": "Feedback Loop",
+        "tags": [
+          "AI Interaction",
+          "All"
+        ]
+      },
+      "99": {
+        "title": "Motion Sensitivity",
+        "tags": [
+          "Accessibility",
+          "All"
+        ]
+      },
+      "100": {
+        "title": "Focus Not Obscured (Minimum)",
+        "tags": [
+          "Accessibility",
+          "Web"
+        ]
+      },
+      "101": {
+        "title": "Focus Not Obscured (Enhanced)",
+        "tags": [
+          "Accessibility",
+          "Web"
+        ]
+      },
+      "102": {
+        "title": "Focus Appearance",
+        "tags": [
+          "Accessibility",
+          "Web"
+        ]
+      },
+      "103": {
+        "title": "Dragging Movements",
+        "tags": [
+          "Accessibility",
+          "All"
+        ]
+      },
+      "104": {
+        "title": "Target Size (Minimum)",
+        "tags": [
+          "Accessibility",
+          "Web"
+        ]
+      },
+      "105": {
+        "title": "Consistent Help",
+        "tags": [
+          "Accessibility",
+          "All"
+        ]
+      },
+      "106": {
+        "title": "Redundant Entry",
+        "tags": [
+          "Forms",
+          "All"
+        ]
+      },
+      "107": {
+        "title": "Accessible Authentication (Minimum)",
+        "tags": [
+          "Security / Accessibility",
+          "All"
+        ]
+      },
+      "108": {
+        "title": "Auto-Rotating Content Controls",
+        "tags": [
+          "Animation",
+          "All"
+        ]
+      },
+      "109": {
+        "title": "Focusable Error Summary",
+        "tags": [
+          "Forms / Accessibility",
+          "Web"
+        ]
+      },
+      "110": {
+        "title": "Heading Line Balance",
+        "tags": [
+          "Typography",
+          "Web"
+        ]
+      },
+      "111": {
+        "title": "Long Token Wrapping",
+        "tags": [
+          "Layout",
+          "Web"
+        ]
+      },
+      "112": {
+        "title": "Text Reflow and Spacing",
+        "tags": [
+          "Accessibility",
+          "Web"
+        ]
+      },
+      "113": {
+        "title": "Essential Text Truncation",
+        "tags": [
+          "Content",
+          "All"
+        ]
+      },
+      "114": {
+        "title": "Compact Label Semantics",
+        "tags": [
+          "Content",
+          "All"
+        ]
+      },
+      "115": {
+        "title": "Chip Collection Reflow",
+        "tags": [
+          "Layout",
+          "All"
+        ]
+      },
+      "116": {
+        "title": "Compact Label Overflow",
+        "tags": [
+          "Content",
+          "All"
+        ]
+      },
+      "117": {
+        "title": "Compact Control Semantics",
+        "tags": [
+          "Accessibility",
+          "Web"
+        ]
+      },
+      "118": {
+        "title": "Contextual Live Badge Updates",
+        "tags": [
+          "Accessibility",
+          "Web"
+        ]
+      },
+      "119": {
+        "title": "Cancellable State Transitions",
+        "tags": [
+          "Animation",
+          "Web"
+        ]
+      },
+      "120": {
+        "title": "IME Composition Enter",
+        "tags": [
+          "Forms",
+          "Web"
+        ]
+      },
+      "121": {
+        "title": "Map Attribution Visible",
+        "tags": [
+          "Maps",
+          "Web"
+        ]
+      },
+      "122": {
+        "title": "Map Text Alternative",
+        "tags": [
+          "Maps",
+          "Web"
+        ]
+      },
+      "123": {
+        "title": "Map Keyboard and Non-Drag Navigation",
+        "tags": [
+          "Maps",
+          "Web"
+        ]
+      },
+      "124": {
+        "title": "Map Symbology Not Color Alone",
+        "tags": [
+          "Maps",
+          "Web"
+        ]
+      },
+      "125": {
+        "title": "Normalized Choropleth Map",
+        "tags": [
+          "Maps",
+          "Web"
+        ]
+      },
+      "126": {
+        "title": "Perceptual Map Color Ramps",
+        "tags": [
+          "Maps",
+          "Web"
+        ]
+      },
+      "127": {
+        "title": "Safe Map Popup Content",
+        "tags": [
+          "Maps",
+          "Web"
+        ]
+      },
+      "128": {
+        "title": "Cluster Dense Map Points",
+        "tags": [
+          "Maps",
+          "Web"
+        ]
+      },
+      "129": {
+        "title": "Large Geodata as Vector Tiles",
+        "tags": [
+          "Maps",
+          "Web"
+        ]
+      },
+      "130": {
+        "title": "Map Camera Reduced Motion",
+        "tags": [
+          "Maps",
+          "Web"
+        ]
+      },
+      "131": {
+        "title": "Clear Errors After Correction",
+        "tags": [
+          "Forms",
+          "All"
+        ]
+      },
+      "132": {
+        "title": "Premature Validation",
+        "tags": [
+          "Forms",
+          "All"
+        ]
+      },
+      "133": {
+        "title": "Preserve Input After Failed Submit",
+        "tags": [
+          "Forms",
+          "All"
+        ]
+      },
+      "134": {
+        "title": "Submit Button Not Pre-Disabled",
+        "tags": [
+          "Forms",
+          "All"
+        ]
+      },
+      "135": {
+        "title": "Unsaved Changes Warning",
+        "tags": [
+          "Forms",
+          "All"
+        ]
+      },
+      "136": {
+        "title": "Forgiving Input Formats",
+        "tags": [
+          "Forms",
+          "All"
+        ]
+      },
+      "137": {
+        "title": "Never Block Paste",
+        "tags": [
+          "Forms",
+          "All"
+        ]
+      },
+      "138": {
+        "title": "Persistent Error Messages",
+        "tags": [
+          "Feedback",
+          "All"
+        ]
+      },
+      "139": {
+        "title": "Actionable Error Messages",
+        "tags": [
+          "Feedback",
+          "All"
+        ]
+      },
+      "140": {
+        "title": "Undo for Reversible Actions",
+        "tags": [
+          "Interaction",
+          "All"
+        ]
+      },
+      "141": {
+        "title": "Modal Dialog Focus",
+        "tags": [
+          "Accessibility",
+          "Web"
+        ]
+      }
+    },
+    "app-interface.csv": {
+      "1": {
+        "title": "Icon Button Labels",
+        "tags": [
+          "Accessibility",
+          "iOS/Android/React Native",
+          "icon button accessibilityLabel"
+        ]
+      },
+      "2": {
+        "title": "Form Control Labels",
+        "tags": [
+          "Accessibility",
+          "iOS/Android/React Native",
+          "form input label accessibilityLabel"
+        ]
+      },
+      "3": {
+        "title": "Role & Traits",
+        "tags": [
+          "Accessibility",
+          "iOS/Android/React Native",
+          "accessibilityRole accessibilityTraits"
+        ]
+      },
+      "4": {
+        "title": "Dynamic Updates",
+        "tags": [
+          "Accessibility",
+          "iOS/Android/React Native",
+          "accessibilityLiveRegion announce"
+        ]
+      },
+      "5": {
+        "title": "Decorative Icons",
+        "tags": [
+          "Accessibility",
+          "iOS/Android/React Native",
+          "accessible={false} importantForAccessibility"
+        ]
+      },
+      "6": {
+        "title": "Touch Target Size",
+        "tags": [
+          "Touch",
+          "iOS/Android/React Native",
+          "touch target size platform runtime arbitration iOS 44pt Android 4"
+        ]
+      },
+      "7": {
+        "title": "Touch Spacing",
+        "tags": [
+          "Touch",
+          "iOS/Android/React Native",
+          "touch spacing gap 8px"
+        ]
+      },
+      "8": {
+        "title": "Gesture Conflicts",
+        "tags": [
+          "Touch",
+          "iOS/Android/React Native",
+          "scroll swipe back gesture"
+        ]
+      },
+      "9": {
+        "title": "Back Behavior",
+        "tags": [
+          "Navigation",
+          "iOS/Android/React Native",
+          "back handler navigation stack"
+        ]
+      },
+      "10": {
+        "title": "Bottom Tabs",
+        "tags": [
+          "Navigation",
+          "iOS/Android/React Native",
+          "tab bar max items"
+        ]
+      },
+      "11": {
+        "title": "Modal Escape",
+        "tags": [
+          "Navigation",
+          "iOS/Android/React Native",
+          "modal dismiss close affordance"
+        ]
+      },
+      "12": {
+        "title": "Preserve Screen State",
+        "tags": [
+          "State",
+          "iOS/Android/React Native",
+          "navigation preserve state"
+        ]
+      },
+      "13": {
+        "title": "Loading Indicators",
+        "tags": [
+          "Feedback",
+          "iOS/Android/React Native",
+          "activity indicator skeleton"
+        ]
+      },
+      "14": {
+        "title": "Success Feedback",
+        "tags": [
+          "Feedback",
+          "iOS/Android/React Native",
+          "toast checkmark banner"
+        ]
+      },
+      "15": {
+        "title": "Error Feedback",
+        "tags": [
+          "Feedback",
+          "iOS/Android/React Native",
+          "inline error banner"
+        ]
+      },
+      "16": {
+        "title": "Inline Validation",
+        "tags": [
+          "Forms",
+          "iOS/Android/React Native",
+          "onBlur validation"
+        ]
+      },
+      "17": {
+        "title": "Keyboard Type",
+        "tags": [
+          "Forms",
+          "iOS/Android/React Native",
+          "keyboardType returnKeyType"
+        ]
+      },
+      "18": {
+        "title": "Auto Focus & Next",
+        "tags": [
+          "Forms",
+          "iOS/Android/React Native",
+          "autoFocus blurOnSubmit onSubmitEditing"
+        ]
+      },
+      "19": {
+        "title": "Password Visibility",
+        "tags": [
+          "Forms",
+          "iOS/Android/React Native",
+          "secureTextEntry toggle"
+        ]
+      },
+      "20": {
+        "title": "Virtualize Long Lists",
+        "tags": [
+          "Performance",
+          "iOS/Android/React Native",
+          "FlatList SectionList virtualization"
+        ]
+      },
+      "21": {
+        "title": "Image Size & Cache",
+        "tags": [
+          "Performance",
+          "iOS/Android/React Native",
+          "Image resize cache"
+        ]
+      },
+      "22": {
+        "title": "Debounce High-Freq Events",
+        "tags": [
+          "Performance",
+          "iOS/Android/React Native",
+          "debounce scroll search"
+        ]
+      },
+      "23": {
+        "title": "Duration & Easing",
+        "tags": [
+          "Animation",
+          "iOS/Android/React Native",
+          "animation duration easing"
+        ]
+      },
+      "24": {
+        "title": "Respect Reduced Motion",
+        "tags": [
+          "Animation",
+          "iOS/Android/React Native",
+          "reduced motion accessibility"
+        ]
+      },
+      "25": {
+        "title": "Limited Continuous Motion",
+        "tags": [
+          "Animation",
+          "iOS/Android/React Native",
+          "loop animation loader"
+        ]
+      },
+      "26": {
+        "title": "Base Font Size",
+        "tags": [
+          "Typography",
+          "iOS/Android/React Native",
+          "fontScale dynamic type"
+        ]
+      },
+      "27": {
+        "title": "Dynamic Type Support",
+        "tags": [
+          "Typography",
+          "iOS/Android/React Native",
+          "allowFontScaling adjustsFontSizeToFit"
+        ]
+      },
+      "28": {
+        "title": "Safe Area Insets",
+        "tags": [
+          "Safe Areas",
+          "iOS/Android/React Native",
+          "safe area insets notch gesture"
+        ]
+      },
+      "29": {
+        "title": "Light/Dark Contrast",
+        "tags": [
+          "Theming",
+          "iOS/Android/React Native",
+          "dark mode contrast tokens"
+        ]
+      },
+      "30": {
+        "title": "No Gesture-Only Actions",
+        "tags": [
+          "Anti-Pattern",
+          "iOS/Android/React Native",
+          "gesture only hidden controls"
+        ]
+      },
+      "31": {
+        "title": "Dragging Alternatives",
+        "tags": [
+          "Accessibility",
+          "iOS/Android/React Native",
+          "accessible drag interaction drag single pointer alternative keybo"
+        ]
+      },
+      "32": {
+        "title": "Authentication Reuse",
+        "tags": [
+          "Forms",
+          "iOS/Android/React Native",
+          "password manager passkey paste redundant entry"
+        ]
+      }
+    },
+    "ui-reasoning.csv": {
+      "1": {
+        "title": "SaaS (General)",
+        "tags": []
+      },
+      "2": {
+        "title": "Micro SaaS",
+        "tags": []
+      },
+      "3": {
+        "title": "E-commerce",
+        "tags": []
+      },
+      "4": {
+        "title": "E-commerce Luxury",
+        "tags": []
+      },
+      "5": {
+        "title": "B2B Service",
+        "tags": []
+      },
+      "6": {
+        "title": "Financial Dashboard",
+        "tags": []
+      },
+      "7": {
+        "title": "Analytics Dashboard",
+        "tags": []
+      },
+      "8": {
+        "title": "Healthcare App",
+        "tags": []
+      },
+      "9": {
+        "title": "Educational App",
+        "tags": []
+      },
+      "10": {
+        "title": "Creative Agency",
+        "tags": []
+      },
+      "11": {
+        "title": "Portfolio/Personal",
+        "tags": []
+      },
+      "12": {
+        "title": "Gaming",
+        "tags": []
+      }
+    },
+    "stacks/angular.csv": {
+      "all": {
+        "title": "Angular stack guidance",
+        "tags": [
+          "implementation",
+          "engineering",
+          "stack",
+          "stacks angular"
+        ]
+      }
+    },
+    "stacks/astro.csv": {
+      "all": {
+        "title": "Astro stack guidance",
+        "tags": [
+          "implementation",
+          "engineering",
+          "stack",
+          "stacks astro"
+        ]
+      }
+    },
+    "stacks/avalonia.csv": {
+      "all": {
+        "title": "Avalonia stack guidance",
+        "tags": [
+          "implementation",
+          "engineering",
+          "stack",
+          "stacks avalonia"
+        ]
+      }
+    },
+    "stacks/flutter.csv": {
+      "all": {
+        "title": "Flutter stack guidance",
+        "tags": [
+          "implementation",
+          "engineering",
+          "stack",
+          "stacks flutter"
+        ]
+      }
+    },
+    "stacks/html-tailwind.csv": {
+      "all": {
+        "title": "Html Tailwind stack guidance",
+        "tags": [
+          "implementation",
+          "engineering",
+          "stack",
+          "stacks html tailwind"
+        ]
+      }
+    },
+    "stacks/javafx.csv": {
+      "all": {
+        "title": "Javafx stack guidance",
+        "tags": [
+          "implementation",
+          "engineering",
+          "stack",
+          "stacks javafx"
+        ]
+      }
+    },
+    "stacks/jetpack-compose.csv": {
+      "all": {
+        "title": "Jetpack Compose stack guidance",
+        "tags": [
+          "implementation",
+          "engineering",
+          "stack",
+          "stacks jetpack compose"
+        ]
+      }
+    },
+    "stacks/laravel.csv": {
+      "all": {
+        "title": "Laravel stack guidance",
+        "tags": [
+          "implementation",
+          "engineering",
+          "stack",
+          "stacks laravel"
+        ]
+      }
+    },
+    "stacks/nextjs.csv": {
+      "all": {
+        "title": "Nextjs stack guidance",
+        "tags": [
+          "implementation",
+          "engineering",
+          "stack",
+          "stacks nextjs"
+        ]
+      }
+    },
+    "stacks/nuxt-ui.csv": {
+      "all": {
+        "title": "Nuxt Ui stack guidance",
+        "tags": [
+          "implementation",
+          "engineering",
+          "stack",
+          "stacks nuxt ui"
+        ]
+      }
+    },
+    "stacks/nuxtjs.csv": {
+      "all": {
+        "title": "Nuxtjs stack guidance",
+        "tags": [
+          "implementation",
+          "engineering",
+          "stack",
+          "stacks nuxtjs"
+        ]
+      }
+    },
+    "stacks/pyside6-qss.csv": {
+      "all": {
+        "title": "Pyside6 Qss stack guidance",
+        "tags": [
+          "implementation",
+          "engineering",
+          "stack",
+          "stacks pyside6 qss"
+        ]
+      }
+    },
+    "stacks/react-native.csv": {
+      "all": {
+        "title": "React Native stack guidance",
+        "tags": [
+          "implementation",
+          "engineering",
+          "stack",
+          "stacks react native"
+        ]
+      }
+    },
+    "stacks/react.csv": {
+      "all": {
+        "title": "React stack guidance",
+        "tags": [
+          "implementation",
+          "engineering",
+          "stack",
+          "stacks react"
+        ]
+      }
+    },
+    "stacks/shadcn.csv": {
+      "all": {
+        "title": "Shadcn stack guidance",
+        "tags": [
+          "implementation",
+          "engineering",
+          "stack",
+          "stacks shadcn"
+        ]
+      }
+    },
+    "stacks/svelte.csv": {
+      "all": {
+        "title": "Svelte stack guidance",
+        "tags": [
+          "implementation",
+          "engineering",
+          "stack",
+          "stacks svelte"
+        ]
+      }
+    },
+    "stacks/swiftui.csv": {
+      "all": {
+        "title": "Swiftui stack guidance",
+        "tags": [
+          "implementation",
+          "engineering",
+          "stack",
+          "stacks swiftui"
+        ]
+      }
+    },
+    "stacks/threejs.csv": {
+      "all": {
+        "title": "Threejs stack guidance",
+        "tags": [
+          "implementation",
+          "engineering",
+          "stack",
+          "stacks threejs"
+        ]
+      }
+    },
+    "stacks/uno.csv": {
+      "all": {
+        "title": "Uno stack guidance",
+        "tags": [
+          "implementation",
+          "engineering",
+          "stack",
+          "stacks uno"
+        ]
+      }
+    },
+    "stacks/uwp.csv": {
+      "all": {
+        "title": "Uwp stack guidance",
+        "tags": [
+          "implementation",
+          "engineering",
+          "stack",
+          "stacks uwp"
+        ]
+      }
+    },
+    "stacks/vue.csv": {
+      "all": {
+        "title": "Vue stack guidance",
+        "tags": [
+          "implementation",
+          "engineering",
+          "stack",
+          "stacks vue"
+        ]
+      }
+    },
+    "stacks/winui.csv": {
+      "all": {
+        "title": "Winui stack guidance",
+        "tags": [
+          "implementation",
+          "engineering",
+          "stack",
+          "stacks winui"
+        ]
+      }
+    },
+    "stacks/wpf.csv": {
+      "all": {
+        "title": "Wpf stack guidance",
+        "tags": [
+          "implementation",
+          "engineering",
+          "stack",
+          "stacks wpf"
+        ]
+      }
+    }
+  }
+}

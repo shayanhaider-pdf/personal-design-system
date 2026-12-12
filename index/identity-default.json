@@ -1,0 +1,3 @@
+[
+{"id":"identity:personal","kind":"identity","title":"Personal default","category":"Default","medium":["any"],"status":"user-approved","summary":"Default personal visual language; project alternatives do not modify it.","tags":["white first","monochrome","Geist","lime","adaptive accent","Swiss","minimal"],"files":[{"path":"DESIGN.md","role":"policy"},{"path":"tokens.json","role":"policy"},{"path":"typeset.css","role":"policy"}],"record":{"path":"identities/index.json","key":"default"},"approved":true}
+]

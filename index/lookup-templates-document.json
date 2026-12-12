@@ -1,0 +1,6 @@
+[
+["ref:document-madr-decisions","Markdown Architectural Decision Records","candidate-reference","decision-record | direct technical decision | compact | context | decision | consequences | minimal and full variants","index/templates-document.json",2],
+["ref:document-quarto-margin","Quarto margin-layout report","candidate-reference","editorial-evidence-layout | editorial analytical | medium-to-high | main evidence column | margin notes and captions | wide exhibits","index/templates-document.json",3],
+["ref:document-quarto-report","Quarto HTML report","candidate-reference","evidence-report | analytical and technical | medium | prose with evidence | figures and tables | code in context | document hierarchy","index/templates-document.json",4],
+["ref:document-typst-basic-report","Typst basic-report","candidate-reference","print-report-and-manual | technical | medium | compact first page | short manual | optional report outline","index/templates-document.json",5]
+]
