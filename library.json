@@ -150,6 +150,30 @@
         "Decision memos"
       ],
       "notes": "Original static compositions with illustrative content; no provider/backend, no new framework or editor runtime. Read relevant existing production workflow for actual artifacts."
+    },
+    {
+      "id": "approved-external-identities",
+      "type": "visual-identity-library",
+      "status": "user-approved-reference-library",
+      "source": "https://github.com/VoltAgent/awesome-design-md",
+      "upstreamCommit": "f263c872e7ca1d41581cfee762df0017ce9018cc",
+      "license": "MIT",
+      "path": "vendor/awesome-design-md",
+      "catalogue": "identities/index.json",
+      "referenceCount": 130,
+      "notes": "Immutable pinned upstream; use only approved manifest entries. Hosted previews are linked, not archived. Explicit project selection only."
+    },
+    {
+      "id": "approved-ui-ux-knowledge",
+      "type": "design-knowledge-library",
+      "status": "user-approved-reference-library",
+      "source": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "upstreamCommit": "95b29e8302d486bb41278b3e0d3602637d7e059a",
+      "license": "MIT",
+      "path": "vendor/ui-ux-pro-max-skill",
+      "catalogue": "knowledge/index.json",
+      "reviewCount": 381,
+      "notes": "Approved source selectors and illustrative bundles; original source preserved, no automatic skill installation or unreviewed-row approval."
     }
   ],
   "presentationSelection": {
