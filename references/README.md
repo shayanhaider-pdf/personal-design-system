@@ -64,3 +64,7 @@ For exact versions, consult `originalIntake` in `catalogue.json` and retrieve th
 ## User-selected full-application references
 
 - [Jellyfin — personal media server](applications/jellyfin/README.md) (`app-jellyfin`): media/content library and playback experience; cross-listed under full applications and web/HTML. Original prompt and exact server revision retained. The server source is GPL v2 and the web UI is in a separate repository. Retrieve the relevant source only at implementation time; do not install or adapt during catalogue intake.
+
+## External identity and knowledge collections
+
+The approved identity and knowledge indexes are separate from this cross-output composition catalogue: [identities](../identities/index.json), [knowledge](../knowledge/index.json). Use them with [the design workflow](../workflow/design-workflow.md); do not duplicate full-deck or component records, treat external identities as templates, or overwrite originals.

@@ -1,3 +1,9 @@
 [submodule "templates/presentations/beautiful-html-templates"]
 	path = templates/presentations/beautiful-html-templates
 	url = https://github.com/zarazhangrui/beautiful-html-templates.git
+[submodule "vendor/awesome-design-md"]
+	path = vendor/awesome-design-md
+	url = https://github.com/VoltAgent/awesome-design-md.git
+[submodule "vendor/ui-ux-pro-max-skill"]
+	path = vendor/ui-ux-pro-max-skill
+	url = https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git

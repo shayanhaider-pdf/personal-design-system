@@ -32,3 +32,11 @@ Approved: monochromatic, white-first design; adaptive accents with lime as the d
 
 This addition fills gaps around the existing presentation libraries and dashboard rather than importing another competing runtime. New references are candidates, not approval of upstream styles or a change to DESIGN.md/tokens.json.
 
+
+## Approved external identities and design intelligence
+
+- [Design workflow](workflow/design-workflow.md) and [adaptation checklist](workflow/adaptation.md): short medium-specific consultation, original examples, option critique, project identity selection, full component adaptation, final quality gate.
+- [130 approved alternative identities](identities/index.json) from Awesome DESIGN.md. Originals are pinned in `vendor/awesome-design-md`; hosted previews remain links because the pinned Git tree does not contain the preview HTML. Only manifest entries are approved; upstream archives may contain additional non-approved entries.
+- [381 approved UI UX Pro Max review cards](knowledge/index.json): 375 source selectors (including 23 whole-stack references), six illustrative bundles. Original dataset and scripts are retained in a pinned submodule; only approved selectors guide design. Additional rows are retained as upstream material, not automatically approved. No upstream skill installed or executed.
+- To retrieve source in a trusted clone: `git submodule update --init vendor/awesome-design-md vendor/ui-ux-pro-max-skill`. The two upstream MIT licenses are preserved in their respective submodules; independently hosted brand assets may have separate rights. Do not overwrite or redistribute unverified brand assets. Keep adapted outputs separate.
+- Default tokens and all existing templates remain intact. Use selected source files only. The actual workflow skill and Impeccable adapter live in personal-agent-skills.

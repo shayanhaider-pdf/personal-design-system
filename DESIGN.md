@@ -1,5 +1,7 @@
 # Design handbook — v0.5 draft
 
+This handbook defines the personal default visual identity. Explicit project-specific alternatives follow [the design workflow](workflow/design-workflow.md); they do not amend this handbook or tokens.
+
 ## Approved direction
 - Combine white-first Swiss-style clarity with Graphite-style soft rounding.
 - Maintain light mode only. Do not build, test or maintain a dark variant or theme switcher unless explicitly requested.

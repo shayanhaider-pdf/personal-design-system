@@ -1,0 +1,627 @@
+{
+  "schemaVersion": 1,
+  "upstream": {
+    "repository": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+    "revision": "95b29e8302d486bb41278b3e0d3602637d7e059a",
+    "license": "MIT",
+    "checkout": "vendor/ui-ux-pro-max-skill",
+    "dataRoot": "src/ui-ux-pro-max/data"
+  },
+  "approval": "All 381 initial review cards accepted; 375 source selectors plus six illustrative bundles. Approval is for reference use, not global policy or executing upstream tools. Additional unreviewed rows are archived but not approved.",
+  "datasets": [
+    {
+      "file": "charts.csv",
+      "categories": {
+        "Composition": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ]
+      }
+    },
+    {
+      "file": "styles.csv",
+      "categories": {
+        "Composition": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90
+        ]
+      }
+    },
+    {
+      "file": "landing.csv",
+      "categories": {
+        "Composition": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34
+        ]
+      }
+    },
+    {
+      "file": "motion.csv",
+      "categories": {
+        "Interaction": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ]
+      }
+    },
+    {
+      "file": "ux-guidelines.csv",
+      "categories": {
+        "Composition": [
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          84,
+          85,
+          86,
+          87,
+          110,
+          111,
+          113,
+          114,
+          115,
+          116
+        ],
+        "Interaction": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          112,
+          117,
+          118,
+          119,
+          120,
+          121,
+          122,
+          123,
+          124,
+          125,
+          126,
+          127,
+          128,
+          129,
+          130,
+          131,
+          132,
+          133,
+          134,
+          135,
+          136,
+          137,
+          138,
+          139,
+          140,
+          141
+        ],
+        "Engineering": [
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          96,
+          97
+        ]
+      }
+    },
+    {
+      "file": "app-interface.csv",
+      "categories": {
+        "Composition": [
+          26,
+          27
+        ],
+        "Engineering": [
+          12,
+          20,
+          21,
+          22
+        ],
+        "Interaction": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          23,
+          24,
+          25,
+          28,
+          29,
+          30,
+          31,
+          32
+        ]
+      }
+    },
+    {
+      "file": "ui-reasoning.csv",
+      "categories": {
+        "Engineering": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      }
+    },
+    {
+      "file": "stacks/angular.csv",
+      "categories": {
+        "Engineering": "all"
+      },
+      "reviewScope": "whole stack reference; individual implementation rules still require verification"
+    },
+    {
+      "file": "stacks/astro.csv",
+      "categories": {
+        "Engineering": "all"
+      },
+      "reviewScope": "whole stack reference; individual implementation rules still require verification"
+    },
+    {
+      "file": "stacks/avalonia.csv",
+      "categories": {
+        "Engineering": "all"
+      },
+      "reviewScope": "whole stack reference; individual implementation rules still require verification"
+    },
+    {
+      "file": "stacks/flutter.csv",
+      "categories": {
+        "Engineering": "all"
+      },
+      "reviewScope": "whole stack reference; individual implementation rules still require verification"
+    },
+    {
+      "file": "stacks/html-tailwind.csv",
+      "categories": {
+        "Engineering": "all"
+      },
+      "reviewScope": "whole stack reference; individual implementation rules still require verification"
+    },
+    {
+      "file": "stacks/javafx.csv",
+      "categories": {
+        "Engineering": "all"
+      },
+      "reviewScope": "whole stack reference; individual implementation rules still require verification"
+    },
+    {
+      "file": "stacks/jetpack-compose.csv",
+      "categories": {
+        "Engineering": "all"
+      },
+      "reviewScope": "whole stack reference; individual implementation rules still require verification"
+    },
+    {
+      "file": "stacks/laravel.csv",
+      "categories": {
+        "Engineering": "all"
+      },
+      "reviewScope": "whole stack reference; individual implementation rules still require verification"
+    },
+    {
+      "file": "stacks/nextjs.csv",
+      "categories": {
+        "Engineering": "all"
+      },
+      "reviewScope": "whole stack reference; individual implementation rules still require verification"
+    },
+    {
+      "file": "stacks/nuxt-ui.csv",
+      "categories": {
+        "Engineering": "all"
+      },
+      "reviewScope": "whole stack reference; individual implementation rules still require verification"
+    },
+    {
+      "file": "stacks/nuxtjs.csv",
+      "categories": {
+        "Engineering": "all"
+      },
+      "reviewScope": "whole stack reference; individual implementation rules still require verification"
+    },
+    {
+      "file": "stacks/pyside6-qss.csv",
+      "categories": {
+        "Engineering": "all"
+      },
+      "reviewScope": "whole stack reference; individual implementation rules still require verification"
+    },
+    {
+      "file": "stacks/react-native.csv",
+      "categories": {
+        "Engineering": "all"
+      },
+      "reviewScope": "whole stack reference; individual implementation rules still require verification"
+    },
+    {
+      "file": "stacks/react.csv",
+      "categories": {
+        "Engineering": "all"
+      },
+      "reviewScope": "whole stack reference; individual implementation rules still require verification"
+    },
+    {
+      "file": "stacks/shadcn.csv",
+      "categories": {
+        "Engineering": "all"
+      },
+      "reviewScope": "whole stack reference; individual implementation rules still require verification"
+    },
+    {
+      "file": "stacks/svelte.csv",
+      "categories": {
+        "Engineering": "all"
+      },
+      "reviewScope": "whole stack reference; individual implementation rules still require verification"
+    },
+    {
+      "file": "stacks/swiftui.csv",
+      "categories": {
+        "Engineering": "all"
+      },
+      "reviewScope": "whole stack reference; individual implementation rules still require verification"
+    },
+    {
+      "file": "stacks/threejs.csv",
+      "categories": {
+        "Engineering": "all"
+      },
+      "reviewScope": "whole stack reference; individual implementation rules still require verification"
+    },
+    {
+      "file": "stacks/uno.csv",
+      "categories": {
+        "Engineering": "all"
+      },
+      "reviewScope": "whole stack reference; individual implementation rules still require verification"
+    },
+    {
+      "file": "stacks/uwp.csv",
+      "categories": {
+        "Engineering": "all"
+      },
+      "reviewScope": "whole stack reference; individual implementation rules still require verification"
+    },
+    {
+      "file": "stacks/vue.csv",
+      "categories": {
+        "Engineering": "all"
+      },
+      "reviewScope": "whole stack reference; individual implementation rules still require verification"
+    },
+    {
+      "file": "stacks/winui.csv",
+      "categories": {
+        "Engineering": "all"
+      },
+      "reviewScope": "whole stack reference; individual implementation rules still require verification"
+    },
+    {
+      "file": "stacks/wpf.csv",
+      "categories": {
+        "Engineering": "all"
+      },
+      "reviewScope": "whole stack reference; individual implementation rules still require verification"
+    }
+  ],
+  "illustrativeBundles": [
+    {
+      "title": "Spacing scale and density",
+      "category": "Composition",
+      "source": "ux-guidelines.csv",
+      "status": "approved-illustrative-review-bundle",
+      "note": "Not an upstream row; consult relevant approved original rows."
+    },
+    {
+      "title": "Compact toolbar and labels",
+      "category": "Composition",
+      "source": "ux-guidelines.csv",
+      "status": "approved-illustrative-review-bundle",
+      "note": "Not an upstream row; consult relevant approved original rows."
+    },
+    {
+      "title": "Table and sidebar composition",
+      "category": "Composition",
+      "source": "ux-guidelines.csv",
+      "status": "approved-illustrative-review-bundle",
+      "note": "Not an upstream row; consult relevant approved original rows."
+    },
+    {
+      "title": "Responsive card grid",
+      "category": "Composition",
+      "source": "ux-guidelines.csv",
+      "status": "approved-illustrative-review-bundle",
+      "note": "Not an upstream row; consult relevant approved original rows."
+    },
+    {
+      "title": "Status and semantic signals",
+      "category": "Composition",
+      "source": "ux-guidelines.csv",
+      "status": "approved-illustrative-review-bundle",
+      "note": "Not an upstream row; consult relevant approved original rows."
+    },
+    {
+      "title": "Accessible chart labelling",
+      "category": "Composition",
+      "source": "ux-guidelines.csv",
+      "status": "approved-illustrative-review-bundle",
+      "note": "Not an upstream row; consult relevant approved original rows."
+    }
+  ]
+}

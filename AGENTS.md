@@ -1,5 +1,10 @@
 # Applying the Personal Design System
 
+## Workflow and authority
+
+For substantial visual work follow [design consultation and composition](workflow/design-workflow.md), including medium-specific success questions, original examples, pre-selection Impeccable critique, a different-examples action, prototype approval and final critique. The personal rules below are the default identity. An explicitly selected approved alternative identity applies only to that project and supersedes personal aesthetic defaults as described in the workflow; do not change root tokens. Preserve user constraints, information economy, existing format rules and accessibility. Adapt borrowed elements against [all identity dimensions](workflow/adaptation.md). Use approved [identity metadata](identities/index.json) and [knowledge selectors](knowledge/index.json) selectively. Never read every upstream spec or enable upstream skills as a side effect.
+
+
 Before creating a visual artifact, read DESIGN.md and tokens.json. For document/prose typography, consult typeset.css; use Geist for body/headings and Geist Mono for code as the working reference. Apply relative hierarchy, not the web prose line-height or sizes indiscriminately to dashboards/slides.
 Use approved principles as requirements. Treat candidate token values as a reference, not universally approved rules. Identify any newly proposed choices.
 Use light mode only. Do not create dark variants, theme switching or dark-mode tests unless explicitly requested.
