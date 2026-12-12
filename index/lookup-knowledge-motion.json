@@ -1,0 +1,22 @@
+[
+["knowledge:motion.csv:1","Hover Micro-interaction (Subtle)","approved-reference","Interaction | motion | Hover Micro-interaction | Subtle | hover | button | opacity","index/knowledge-motion-01.json",2],
+["knowledge:motion.csv:10","Page Transition (Subtle)","approved-reference","Interaction | motion | Page Transition | Subtle | route change | fade | page transition","index/knowledge-motion-01.json",3],
+["knowledge:motion.csv:11","Page Transition (Standard)","approved-reference","Interaction | motion | Page Transition | Standard | route change | slide | overlay wipe","index/knowledge-motion-01.json",4],
+["knowledge:motion.csv:12","Page Transition (Complex)","approved-reference","Interaction | motion | Page Transition | Complex | shared element | morph | hero transition","index/knowledge-motion-01.json",5],
+["knowledge:motion.csv:13","Parallax Scroll (Subtle)","approved-reference","Interaction | motion | Parallax Scroll | Subtle | parallax | background | depth","index/knowledge-motion-01.json",6],
+["knowledge:motion.csv:14","Parallax Scroll (Standard)","approved-reference","Interaction | motion | Parallax Scroll | Standard | multi-layer parallax | depth | hero background","index/knowledge-motion-01.json",7],
+["knowledge:motion.csv:15","Loading / Skeleton (Subtle)","approved-reference","Interaction | motion | Loading / Skeleton | Subtle | loading | skeleton | shimmer","index/knowledge-motion-01.json",8],
+["knowledge:motion.csv:16","Loading / Skeleton (Standard)","approved-reference","Interaction | motion | Loading / Skeleton | Standard | progress | spinner | morphing loader","index/knowledge-motion-01.json",9],
+["knowledge:motion.csv:17","Carousel / Auto-Rotation (Standard)","approved-reference","Interaction | motion | Carousel / Auto-Rotation | Standard | carousel | auto-rotate | pause","index/knowledge-motion-01.json",10],
+["knowledge:motion.csv:18","Ambient / Continuous Decoration (Subtle)","approved-reference","Interaction | motion | Ambient / Continuous Decoration | Subtle | ambient | continuous decoration | breathing","index/knowledge-motion-01.json",11],
+["knowledge:motion.csv:19","Ambient / Continuous Decoration (Standard)","approved-reference","Interaction | motion | Ambient / Continuous Decoration | Standard | ambient | continuous decoration | status orb","index/knowledge-motion-01.json",12],
+["knowledge:motion.csv:2","Hover Micro-interaction (Standard)","approved-reference","Interaction | motion | Hover Micro-interaction | Standard | hover | card | scale","index/knowledge-motion-01.json",13],
+["knowledge:motion.csv:20","Ambient / Continuous Decoration (Complex)","approved-reference","Interaction | motion | Ambient / Continuous Decoration | Complex | ambient | continuous decoration | nebula","index/knowledge-motion-02.json",2],
+["knowledge:motion.csv:3","Hover Micro-interaction (Complex)","approved-reference","Interaction | motion | Hover Micro-interaction | Complex | hover | magnetic | cursor follow","index/knowledge-motion-02.json",3],
+["knowledge:motion.csv:4","Scroll Reveal (Subtle)","approved-reference","Interaction | motion | Scroll Reveal | Subtle | scroll | fade in | reveal","index/knowledge-motion-02.json",4],
+["knowledge:motion.csv:5","Scroll Reveal (Standard)","approved-reference","Interaction | motion | Scroll Reveal | Standard | scroll | slide up | staggered section","index/knowledge-motion-02.json",5],
+["knowledge:motion.csv:6","Scroll Reveal (Complex)","approved-reference","Interaction | motion | Scroll Reveal | Complex | scroll | pin | scrub","index/knowledge-motion-02.json",6],
+["knowledge:motion.csv:7","Stagger List (Subtle)","approved-reference","Interaction | motion | Stagger List | Subtle | list | stagger | cards","index/knowledge-motion-02.json",7],
+["knowledge:motion.csv:8","Stagger List (Standard)","approved-reference","Interaction | motion | Stagger List | Standard | grid | bento | cards","index/knowledge-motion-02.json",8],
+["knowledge:motion.csv:9","Stagger List (Complex)","approved-reference","Interaction | motion | Stagger List | Complex | stagger | wave | text reveal","index/knowledge-motion-02.json",9]
+]

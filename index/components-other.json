@@ -1,0 +1,3 @@
+[
+{"id":"component:compact-agenda","kind":"component","title":"Compact Agenda","category":"Agenda","medium":["presentation","html"],"status":"user-approved","summary":"Compact agenda, divider and soft variants","tags":["PowerPoint","HTML presentations","section navigation when useful","dividers","soft","compact agenda","navigation"],"files":[{"path":"templates/presentations/agenda/agenda.css","role":"working-template"},{"path":"templates/presentations/agenda/demo.html","role":"working-template"},{"path":"templates/presentations/agenda/README.md","role":"instructions"}],"preview":"templates/presentations/agenda/demo.html","record":{"path":"library.json","key":"compact-agenda"},"approved":true}
+]

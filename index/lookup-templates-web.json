@@ -1,0 +1,12 @@
+[
+["ref:app-jellyfin","Jellyfin — Personal media server","user-selected-reference","full-application-reference | media-focused | variable | media server | movies | music | library","index/templates-web-01.json",2],
+["ref:web-alto-coffee","Alto Coffee","user-selected-reference","immersive-product-commerce-landing | cinematic, experiential, editorial | medium | landing-page | ecommerce | product-launch | scroll-storytelling","index/templates-web-01.json",3],
+["ref:web-assistant-artifacts","assistant-ui artifacts","candidate-reference","ai-artifact-workspace | creation and review | medium-to-high | conversation with output workspace | artifact review | content creation flow","index/templates-web-01.json",4],
+["ref:web-assistant-copilot","assistant-ui form copilot","candidate-reference","ai-copilot-workspace | functional product | medium | side-by-side form and conversation | task context | review before action","index/templates-web-01.json",5],
+["ref:web-astrowind-landing","AstroWind landing patterns","candidate-reference","landing-and-product-page | marketing | low-to-medium | product explanation | feature hierarchy | landing variants | portfolio structure","index/templates-web-01.json",6],
+["ref:web-grouped-fields","shadcn grouped fields","candidate-reference","forms-and-settings | plain task language | compact | labels and descriptions | grouped controls | field errors | responsive field composition","index/templates-web-01.json",7],
+["ref:web-onward-summit","Onward Summit","user-selected-reference","event-conference-landing | professional, energetic, event-focus | medium | landing-page | event | conference | registration","index/templates-web-01.json",8],
+["ref:web-starlight-docs","Starlight documentation","candidate-reference","documentation-site | explanatory | medium | sidebar navigation | reading column | local contents | grouped documentation links","index/templates-web-01.json",9],
+["ref:web-teal-treasury","Teal Treasury","user-selected-reference","interactive-saas-fintech-landing | professional, product-led, polished | medium-to-high | landing-page | saas | fintech | dashboard-demo","index/templates-web-01.json",10],
+["template:dashboard-01","Dashboard 01","selected-working-template","dashboard | analytics | operations | KPI | charts | table | sidebar","index/templates-web-02.json",2]
+]

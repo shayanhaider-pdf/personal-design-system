@@ -1,0 +1,6 @@
+[
+["ref:viz-mermaid-flowchart","Mermaid flowcharts","candidate-reference","system-and-process-diagram | technical | medium | system boundaries | service and data relations | meaningful branching","index/visualizations.json",2],
+["ref:viz-observable-plot","Observable Plot examples","candidate-reference","statistical-chart-reference | evidence-led | medium-to-high | statistical comparison | annotations | distribution graphics | direct labeling","index/visualizations.json",3],
+["ref:viz-vegalite-labeled-line","Labeled multiseries line chart","candidate-reference","interactive-trend-chart | analytical | compact | end labels | series selection | readable trend comparison","index/visualizations.json",4],
+["ref:viz-vegalite-small-multiples","Compact trellis bars","candidate-reference","small-multiple-chart | comparative | high | aligned repeated views | common scale | compact group comparison","index/visualizations.json",5]
+]
